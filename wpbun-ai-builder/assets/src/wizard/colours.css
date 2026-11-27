@@ -1,0 +1,139 @@
+/* ------------------------------------------------------------------ d. Colours */
+
+.wwz-brand {
+	display: grid;
+	grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+	align-items: start;
+	gap: 24px;
+}
+
+.wwz-colours {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.wwz-colour {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+/* The swatch: the colour fills the control, with the hex field's height, radius and border; no white frame. */
+.wpbun-wizard .wwz-colour__pick {
+	-webkit-appearance: none;
+	appearance: none;
+	flex-shrink: 0;
+	box-sizing: border-box;
+	width: 40px;
+	height: 36px;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	border: 1px solid var(--wea-line-field);
+	border-radius: var(--wea-r);
+	background: transparent;
+	box-shadow: var(--wea-shadow-sm);
+	cursor: pointer;
+}
+
+.wpbun-wizard .wwz-colour__pick::-webkit-color-swatch-wrapper {
+	padding: 0;
+}
+
+.wpbun-wizard .wwz-colour__pick::-webkit-color-swatch {
+	border: 0;
+	border-radius: calc(var(--wea-r) - 1px);
+}
+
+.wpbun-wizard .wwz-colour__pick::-moz-color-swatch {
+	border: 0;
+	border-radius: calc(var(--wea-r) - 1px);
+}
+
+.wpbun-wizard .wwz-colour__pick:focus-visible {
+	outline: 2px solid var(--wea-focus);
+	outline-offset: 2px;
+}
+
+.wpbun-wizard .wwz-colour__code {
+	max-width: 140px;
+	font-variant-numeric: tabular-nums;
+	text-transform: lowercase;
+}
+
+.wwz-colour__clear {
+	min-width: 0;
+}
+
+.wwz-detect {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.wwz-preview {
+	position: sticky;
+	top: 24px;
+	overflow: hidden;
+	border: 1px solid var(--wea-line);
+	border-radius: 12px;
+	background: var(--wwz-card);
+	box-shadow: var(--wea-shadow-pop);
+}
+
+.wwz-preview__bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	height: 36px;
+	padding: 0 14px;
+	border-bottom: 1px solid var(--wea-line);
+	background: var(--wea-subtle);
+}
+
+.wwz-preview__dots {
+	display: inline-flex;
+	gap: 6px;
+}
+
+.wwz-preview__dots span {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: var(--wea-line-field);
+}
+
+.wwz-preview__label {
+	overflow: hidden;
+	color: var(--wea-muted);
+	font-size: 13px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wwz-preview__state {
+	margin-left: auto;
+	color: var(--wea-muted);
+	font-size: 12px;
+}
+
+.wwz-preview__frame {
+	position: relative;
+	height: 560px;
+	overflow: hidden;
+	background: #ffffff;
+}
+
+/* The page is drawn at 1280 pixels and scaled down to the frame, as a screenshot would be. */
+.wwz-preview__frame iframe {
+	width: var(--wwz-frame-w, 1280px);
+	height: var(--wwz-frame-h, 1120px);
+	border: 0;
+	transform: scale(var(--wwz-scale, 0.5));
+	transform-origin: 0 0;
+	pointer-events: none;
+}
+

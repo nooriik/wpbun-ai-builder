@@ -1,0 +1,11 @@
+# Dependencies a tool may use, never committed.
+node_modules/
+
+# Zips and build output belong outside the repository.
+/dist/
+*.zip
+*.zip.sha256
+
+.DS_Store
+.idea/
+.vscode/

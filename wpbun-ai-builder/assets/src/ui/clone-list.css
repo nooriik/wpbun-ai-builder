@@ -1,0 +1,22 @@
+/* Round 11: the list of a website's pages to copy (ui/clone-list.js). */
+.wcl { display: grid; gap: 12px; }
+.wcl-modes { display: grid; gap: 8px; }
+.wcl-mode { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--wea-line, #d9dde3); border-radius: 8px; cursor: pointer; }
+.wcl-mode:has(input:checked) { border-color: var(--wea-main, #1f6feb); box-shadow: 0 0 0 1px var(--wea-main, #1f6feb); }
+.wcl-mode input { margin-top: 3px; }
+.wcl-mode__words { display: grid; gap: 2px; }
+.wcl-mode__title { font-weight: 600; }
+.wcl-mode__text, .wcl-row__path, .wcl-note { color: var(--wea-muted, #5b6472); font-size: 13px; }
+.wcl-list { display: grid; gap: 6px; max-height: 340px; overflow: auto; padding: 2px; }
+.wcl-group { border: 1px solid var(--wea-line, #d9dde3); border-radius: 8px; padding: 6px 12px; }
+.wcl-group__title { cursor: pointer; font-weight: 600; padding: 4px 0; }
+.wcl-group__rows { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 2px; }
+.wcl-row { display: flex; gap: 12px; align-items: baseline; justify-content: space-between; padding: 3px 0; }
+.wcl-row__label { display: flex; gap: 8px; align-items: baseline; min-width: 0; flex-wrap: wrap; }
+.wcl-row__path { overflow-wrap: anywhere; }
+.wcl-row__state { font-size: 13px; text-align: right; flex: 0 1 46%; color: var(--wea-muted, #5b6472); }
+.wcl-row[data-state="done"] .wcl-row__state { color: var(--wea-ok, #1a7f37); }
+.wcl-row[data-state="failed"] .wcl-row__state { color: var(--wea-bad, #b42318); }
+.wcl-foot { display: grid; gap: 8px; justify-items: start; }
+.wcl-status { margin: 0; }
+.wcl-note { margin: 0; }

@@ -1,0 +1,76 @@
+/*
+ * The colours, corners and font the plugin's own wp-admin screens share: the builder screens (admin.css, under
+ * .wpbun-ai) and Edit with AI (edit-screen.css, under .wpbun-edit-ai). Loaded before either. Change a value here
+ * and both screens follow. The values are those of the WPBun app.
+ */
+
+.wpbun-ai,
+.wpbun-edit-ai {
+	--wpbun-brand: #0057a5;
+	--wpbun-brand-hover: #004a8c;
+	--wpbun-brand-pressed: #003f78;
+	--wpbun-text: #111827;
+	--wpbun-body: #4b5563;
+	--wpbun-muted: #6b7280;
+	--wpbun-line: #e5e7eb;
+	--wpbun-line-strong: #d1d5db;
+	--wpbun-line-field: #d4d4d8;
+	--wpbun-canvas: #f4f4f5;
+	--wpbun-ok-bg: #f0fdf4;
+	--wpbun-ok-text: #166534;
+	--wpbun-ok: #15803d;
+	--wpbun-bad-bg: #fef2f2;
+	--wpbun-bad-text: #991b1b;
+	--wpbun-bad: #b91c1c;
+	--wpbun-warn-bg: #fffbeb;
+	--wpbun-warn-text: #92400e;
+	--wpbun-warn: #b45309;
+	--wpbun-info-bg: #eff6ff;
+	--wpbun-info-text: #1e40af;
+	--wpbun-radius-card: 12px;
+	--wpbun-radius-button: 8px;
+	--wpbun-radius-field: 6px;
+	--wpbun-font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/*
+ * The dark editor of Edit with AI: the dark theme of the WPBun AI Builder workspace, value for value
+ * (resources/css/app.css, the block under html[data-builder-theme="dark"]): page #191919, panels #1f1f1f, raised
+ * #303030, borders white at 12% and 20%, text white at 93%, 57% and 40%. Only names are added here; nothing uses
+ * them until edit-screen.css maps them under .wpbun-edit-ai[data-theme="dark"], so no other screen changes.
+ */
+.wpbun-edit-ai {
+	--wpbun-dark-page: #191919;
+	--wpbun-dark-panel: #1f1f1f;
+	--wpbun-dark-raised: #303030;
+	--wpbun-dark-hover: rgb(255 255 255 / 0.1);
+	--wpbun-dark-pressed: rgb(255 255 255 / 0.15);
+	--wpbun-dark-track: rgb(255 255 255 / 0.15);
+	--wpbun-dark-line: rgb(255 255 255 / 0.12);
+	--wpbun-dark-line-strong: rgb(255 255 255 / 0.2);
+	--wpbun-dark-text: rgb(255 255 255 / 0.93);
+	--wpbun-dark-body: #c2c2c2;
+	--wpbun-dark-muted: rgb(255 255 255 / 0.57);
+	--wpbun-dark-faint: rgb(255 255 255 / 0.4);
+	--wpbun-dark-separator: rgb(255 255 255 / 0.2);
+	--wpbun-dark-link: #9dc8f7;
+	--wpbun-dark-focus: #3d8bd9;
+	--wpbun-dark-tint: hsl(210 55.9% 24.6%);
+	--wpbun-dark-ok-bg: hsl(121.463 53.2468% 15.098%);
+	--wpbun-dark-ok-text: hsl(118.421 50.6667% 70.5882%);
+	--wpbun-dark-bad-bg: hsl(359.221 66.9565% 22.549%);
+	--wpbun-dark-bad-text: hsl(0 98.4% 75.1%);
+	--wpbun-dark-bad-line: hsl(0 46.5% 27.8%);
+	--wpbun-dark-warn-bg: hsl(35.2941 100% 13.3333%);
+	--wpbun-dark-warn-text: hsl(41.2174 96.6387% 53.3333%);
+	--wpbun-dark-ai: #c6bdfa;
+	--wpbun-dark-main: #ffffff;
+	--wpbun-dark-main-hover: #e5e5e5;
+	--wpbun-dark-main-pressed: #d4d4d4;
+	--wpbun-dark-main-text: #191919;
+	--wpbun-dark-overlay: rgb(0 0 0 / 0.65);
+	--wpbun-dark-shadow-dialog: 0 20px 50px rgb(0 0 0 / 0.6);
+	--wpbun-dark-select-line: #60a5fa;
+	--wpbun-dark-select-bg: rgba(96, 165, 250, 0.16);
+	--wpbun-dark-select-text: #93c5fd;
+}

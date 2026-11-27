@@ -1,0 +1,86 @@
+/*
+ * Popups in the block editor. Editing a popup (assets/src/popup/popup-editor.js puts the classes on the canvas):
+ * the page behind dimmed and the body as the panel a visitor sees, at the popup's width. A section of a page that
+ * is a popup is shown with a dashed edge, where the site keeps it hidden until it opens.
+ */
+.wpbun-popup-editing {
+	background: #4b5563 !important;
+	padding: 48px 16px !important;
+	min-height: 100vh;
+	box-sizing: border-box;
+}
+
+.wpbun-popup-editing .is-root-container {
+	box-sizing: border-box;
+	max-width: 560px;
+	margin: 0 auto !important;
+	padding: clamp(20px, 4vw, 40px);
+	border-radius: 12px;
+	background: var(--wp--preset--color--base, #fff);
+	color: var(--wp--preset--color--contrast, #111827);
+	box-shadow: 0 20px 50px rgba(17, 24, 39, 0.35);
+}
+
+.wpbun-popup-editing .editor-visual-editor__post-title-wrapper,
+.wpbun-popup-editing .edit-post-visual-editor__post-title-wrapper {
+	max-width: 560px;
+	margin: 0 auto 16px !important;
+	color: #fff;
+}
+
+.wpbun-popup-editing--small .is-root-container {
+	max-width: 400px;
+}
+
+.wpbun-popup-editing--large .is-root-container {
+	max-width: 860px;
+}
+
+.wpbun-popup-editing--corner .is-root-container {
+	max-width: 380px;
+	margin-right: 0 !important;
+}
+
+.wpbun-popup-editing--full .is-root-container,
+.wpbun-popup-editing--top .is-root-container,
+.wpbun-popup-editing--bottom .is-root-container {
+	max-width: none;
+	border-radius: 0;
+}
+
+.wpbun-popup-editing--flush .is-root-container {
+	padding: 0;
+}
+
+.editor-styles-wrapper .wpbun-popup {
+	display: block !important;
+	outline: 2px dashed #9ca3af;
+	outline-offset: 4px;
+}
+
+/* The Popup panel in the editor's sidebar: room between its settings. */
+.wpbun-popup-panel .components-base-control + .components-base-control,
+.wpbun-popup-panel .components-base-control + p,
+.wpbun-popup-panel p + .components-base-control,
+.wpbun-popup-panel .wpbun-popup-kinds {
+	margin-top: 16px;
+}
+
+/* A group of settings (Look, Opening, Where): set apart by a line and room under it, and in plain case, so it does
+   not read as one more field label (the labels are small capitals). */
+.wpbun-popup-panel h3 {
+	margin: 24px 0 12px;
+	padding-top: 16px;
+	border-top: 1px solid #e0e0e0;
+	color: #1e1e1e;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+.wpbun-popup-panel .wpbun-popup-panel__note {
+	margin: 4px 0 0;
+	color: #757575;
+}

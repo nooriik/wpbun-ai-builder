@@ -1,0 +1,27 @@
+/* ------------------------------------------------------------------ dialogs */
+
+.wpbun-wizard .wwz-overlay {
+	z-index: 150000;
+}
+
+.wwz-confirm__list {
+	margin-bottom: 12px;
+}
+
+.wwz-confirm__list li {
+	position: relative;
+	padding-left: 16px;
+	color: var(--wea-text);
+}
+
+.wwz-confirm__list li::before {
+	content: "";
+	position: absolute;
+	top: 8px;
+	left: 2px;
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: var(--wea-muted);
+}
+

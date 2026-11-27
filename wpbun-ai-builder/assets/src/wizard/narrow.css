@@ -1,0 +1,216 @@
+/* ------------------------------------------------------------------ smaller windows */
+
+@media (max-width: 1100px) {
+	.wwz-steps__label {
+		display: none;
+	}
+
+	.wwz-steps__item.is-now .wwz-steps__label {
+		display: inline;
+	}
+
+	.wwz-brand {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.wwz-preview {
+		position: relative;
+		top: 0;
+	}
+
+	.wwz-preview__frame {
+		height: 420px;
+	}
+}
+
+@media (max-width: 860px) {
+	.wwz-steps ol {
+		display: none;
+	}
+
+	.wwz-steps__small {
+		display: block;
+	}
+
+	.wwz-top__start {
+		flex: 0 1 auto;
+	}
+
+	.wwz-top__name {
+		display: none;
+	}
+
+	.wwz-top__sep {
+		display: none;
+	}
+
+	.wwz-steps {
+		flex: 1 1 auto;
+		text-align: center;
+	}
+
+	.wwz-done {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 28px;
+	}
+
+	.wwz-done__frame {
+		height: 300px;
+	}
+
+	.wpbun-wizard .wwz-modal__body {
+		grid-template-columns: minmax(0, 1fr);
+		overflow-y: auto;
+	}
+
+	.wwz-shots__view {
+		max-height: 55vh;
+	}
+
+	.wwz-plan {
+		overflow: visible;
+	}
+}
+
+@media (max-width: 640px) {
+	.wwz-top {
+		gap: 8px;
+		padding: 0 12px;
+	}
+
+	.wwz-top__brand {
+		display: none;
+	}
+
+	.wwz-exit__long {
+		display: none;
+	}
+
+	.wwz-exit__short {
+		display: inline;
+	}
+
+	.wpbun-wizard .wwz-exit {
+		min-width: 0;
+		padding: 0 10px;
+	}
+
+	.wwz-step {
+		padding: 24px 16px 0;
+	}
+
+	.wwz-foot {
+		margin: auto -16px 0;
+	}
+
+	.wwz-foot__inner {
+		padding: 12px 16px;
+	}
+
+	.wwz-next {
+		min-width: 0;
+	}
+
+	.wpbun-wizard .wwz-title {
+		font-size: 22px;
+		line-height: 28px;
+	}
+
+	.wpbun-wizard .wwz-title--big {
+		font-size: 26px;
+		line-height: 32px;
+	}
+
+	.wwz-card {
+		padding: 16px;
+	}
+
+	.wwz-row,
+	.wwz-row--three {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.wwz-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.wwz-search {
+		flex: 1 1 100%;
+	}
+
+	.wwz-logo {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.wwz-seg {
+		display: flex;
+	}
+
+	.wwz-seg__option {
+		flex: 1 1 auto;
+	}
+
+	.wwz-seg__option span {
+		width: 100%;
+		text-align: center;
+	}
+
+	.wwz-preview__frame {
+		height: 300px;
+	}
+
+	.wwz-pagerow {
+		padding: 12px;
+	}
+
+	.wwz-choice {
+		padding: 16px;
+	}
+
+	.wwz-tpl__more {
+		opacity: 1;
+	}
+
+	.wwz-banner {
+		margin: 12px 16px 0;
+	}
+
+	/* Dialog buttons one under the other, the main one first, each the full width. */
+	.wpbun-wizard .wea-modal__foot {
+		flex-direction: column-reverse;
+		align-items: stretch;
+		gap: 8px;
+	}
+
+	.wpbun-wizard .wea-modal__foot .wwz-foot__space {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wpbun-wizard *,
+	.wpbun-wizard *::before,
+	.wpbun-wizard *::after {
+		transition: none !important;
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+	}
+}
+
+/* Round 8, Start from scratch: the font pairing under the colours. Each option is set in a font like its pairing's
+   headings, so the choice reads at a glance (the site's own fonts are not loaded in wp-admin). */
+.wwz-pairing {
+	margin-top: 24px;
+	padding-top: 20px;
+	border-top: 1px solid var(--wea-line, #e5e7eb);
+}
+.wwz-pairing .wwz-card__title {
+	margin-bottom: 12px;
+}
+.wwz-pairing__option--classic span {
+	font-family: Georgia, "Times New Roman", serif;
+}
+.wwz-pairing__option--friendly span {
+	font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+}

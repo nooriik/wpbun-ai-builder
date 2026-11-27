@@ -1,0 +1,191 @@
+/* ------------------------------------------------------------------ the top bar */
+
+.wwz-top {
+	position: relative;
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 16px;
+	height: var(--wwz-top);
+	padding: 0 20px;
+	border-bottom: 1px solid var(--wea-line);
+	background: var(--wwz-card);
+}
+
+.wwz-top__start,
+.wwz-top__end {
+	display: flex;
+	flex: 1 1 0;
+	min-width: 0;
+	align-items: center;
+	gap: 12px;
+}
+
+.wwz-top__end {
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+.wwz-tile {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 8px;
+	background: linear-gradient(135deg, #0057a5, #7c3aed 60%, #ec4899);
+}
+
+.wwz-top__title {
+	display: flex;
+	min-width: 0;
+	align-items: baseline;
+	gap: 8px;
+	white-space: nowrap;
+}
+
+.wwz-top__brand {
+	color: var(--wea-text);
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.wwz-top__sep {
+	color: var(--wea-muted);
+}
+
+.wwz-top__name {
+	overflow: hidden;
+	color: var(--wea-muted);
+	font-weight: 500;
+	text-overflow: ellipsis;
+}
+
+.wwz-theme .wwz-theme__light,
+.wpbun-wizard[data-theme="light"] .wwz-theme .wwz-theme__dark {
+	display: none;
+}
+
+.wpbun-wizard[data-theme="light"] .wwz-theme .wwz-theme__light {
+	display: inline-flex;
+}
+
+.wwz-theme span {
+	display: inline-flex;
+}
+
+.wwz-exit__short {
+	display: none;
+}
+
+/* The steps: numbers in circles, the current one filled, the ones done with a tick. */
+.wwz-steps ol {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.wwz-steps__item {
+	display: flex;
+	align-items: center;
+}
+
+.wwz-steps__item + .wwz-steps__item::before {
+	content: "";
+	width: 20px;
+	height: 1px;
+	margin-right: 4px;
+	background: var(--wea-line-field);
+}
+
+.wwz-steps__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	height: 32px;
+	padding: 0 8px 0 4px;
+	border: 0;
+	border-radius: 9999px;
+	background: none;
+	color: var(--wea-muted);
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.wwz-steps__button:disabled {
+	cursor: default;
+}
+
+.wwz-steps__button:not(:disabled):hover {
+	background: var(--wea-hover);
+	color: var(--wea-text);
+}
+
+.wwz-steps__number {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border: 1px solid var(--wea-line-field);
+	border-radius: 50%;
+	font-size: 12px;
+	font-variant-numeric: tabular-nums;
+}
+
+.wwz-steps__number .wwz-icon {
+	display: none;
+}
+
+.wwz-steps__item.is-done .wwz-steps__number {
+	border-color: transparent;
+	background: var(--wea-tint);
+	color: var(--wea-link);
+}
+
+.wwz-steps__item.is-done .wwz-steps__digit {
+	display: none;
+}
+
+.wwz-steps__item.is-done .wwz-steps__number .wwz-icon {
+	display: block;
+	stroke-width: 2.5;
+}
+
+.wwz-steps__item.is-now .wwz-steps__button {
+	color: var(--wea-text);
+}
+
+.wwz-steps__item.is-now .wwz-steps__number {
+	border-color: transparent;
+	background: var(--wea-main);
+	color: var(--wea-main-text);
+}
+
+.wwz-steps__small {
+	display: none;
+	color: var(--wea-muted);
+	font-size: 13px;
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+.wwz-bar {
+	position: absolute;
+	right: 0;
+	bottom: -1px;
+	left: 0;
+	height: 2px;
+	overflow: hidden;
+}
+
+.wwz-bar__fill {
+	display: block;
+	width: 0;
+	height: 100%;
+	background: var(--wea-chip-edge);
+	transition: width 0.3s ease-out;
+}
+

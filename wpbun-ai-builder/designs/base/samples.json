@@ -1,0 +1,697 @@
+{
+    "hero-centred": {
+        "eyebrow": "Sample text",
+        "title": "Say what you do in a few words",
+        "text": "One or two sentences about the work and who it is for. Replace this with your own words.",
+        "primary": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "secondary": {
+            "label": "See our services",
+            "href": "/services/"
+        },
+        "photo": {
+            "src": "/images/feature-peaks.jpg",
+            "alt": "Mountain peaks in pink morning light"
+        }
+    },
+    "hero-split": {
+        "eyebrow": "Sample text",
+        "title": "A clear headline about your business",
+        "text": "Say who you help and what happens when they get in touch.",
+        "points": [
+            "A first reason to choose you",
+            "A second reason"
+        ],
+        "primary": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "secondary": {
+            "label": "See our services",
+            "href": "/services/"
+        },
+        "photo": {
+            "src": "/images/story-studio.jpg",
+            "alt": "A bright room with people at work"
+        }
+    },
+    "price-list": {
+        "eyebrow": "Sample text",
+        "title": "Menu",
+        "intro": "Write what you offer, in groups. Add a price only where you want one shown.",
+        "groups": [
+            {
+                "title": "First group",
+                "items": [
+                    {
+                        "name": "An item",
+                        "text": "A short description of it.",
+                        "price": "00"
+                    },
+                    {
+                        "name": "Another item",
+                        "text": "What makes it good.",
+                        "price": "00"
+                    }
+                ]
+            },
+            {
+                "title": "Second group",
+                "items": [
+                    {
+                        "name": "An item",
+                        "text": "A short description.",
+                        "price": "00"
+                    },
+                    {
+                        "name": "Another item",
+                        "text": "A short description.",
+                        "price": "00"
+                    }
+                ]
+            }
+        ],
+        "note": "Sample note: say whether prices include tax, or that the menu changes."
+    },
+    "team": {
+        "eyebrow": "Sample text",
+        "title": "The people you will meet",
+        "intro": "Sample text: one line about the team.",
+        "items": [
+            {
+                "name": "Your name",
+                "role": "Owner",
+                "text": "Say what this person does for your customers.",
+                "photo": {
+                    "src": "/images/story-studio.jpg",
+                    "alt": "A bright room with people at work"
+                }
+            },
+            {
+                "role": "Team member",
+                "text": "Say what this person does for your customers."
+            },
+            {
+                "role": "Team member",
+                "text": "Say what this person does for your customers."
+            }
+        ]
+    },
+    "visit": {
+        "eyebrow": "Visit us",
+        "title": "Where to find us",
+        "text": "Your address and opening hours show here, from your site details.",
+        "map": "Open in maps",
+        "primary": {
+            "label": "Contact us",
+            "href": "/contact/"
+        }
+    },
+    "area-list": {
+        "eyebrow": "Where we work",
+        "title": "The places we cover",
+        "text": "Say in a sentence how far you travel. The list comes from the areas you gave.",
+        "note": "Not on the list? Ask us. We tell you if we can come to you."
+    },
+    "link-list": {
+        "eyebrow": "Where we work",
+        "title": "The places we cover",
+        "text": "Say in a sentence where you work. Each place links to its own page.",
+        "note": "Not on the list? Ask us. We tell you if we can come to you.",
+        "groups": [
+            {
+                "links": [
+                    {
+                        "label": "First town",
+                        "href": "/contact/"
+                    },
+                    {
+                        "label": "Second town",
+                        "href": "/contact/"
+                    },
+                    {
+                        "label": "Third town"
+                    }
+                ]
+            }
+        ]
+    },
+    "sitemap": {
+        "text": "Every page of this website, in groups."
+    },
+    "gallery": {
+        "eyebrow": "Sample text",
+        "title": "A look inside",
+        "intro": "Sample text: one line about what the photos show.",
+        "photos": [
+            {
+                "src": "/images/story-studio.jpg",
+                "alt": "A bright room with people at work"
+            },
+            {
+                "src": "/images/feature-peaks.jpg",
+                "alt": "Mountain peaks in morning light"
+            },
+            {
+                "src": "/images/why-valley.jpg",
+                "alt": "Blue ridges over a misty valley"
+            },
+            {
+                "src": "/images/solution-dawn.jpg",
+                "alt": "Hills under a pastel dawn sky"
+            }
+        ]
+    },
+    "testimonials": {
+        "eyebrow": "Sample text",
+        "title": "What customers say",
+        "items": [
+            {
+                "quote": "Put a real review here, in the customer's own words.",
+                "name": "Customer name",
+                "detail": "Where they left it"
+            },
+            {
+                "quote": "A second real review, short and specific.",
+                "name": "Customer name",
+                "detail": ""
+            }
+        ]
+    },
+    "long-text": {
+        "eyebrow": "Sample text",
+        "title": "A title for a longer text",
+        "intro": "An opening line that says what this text is about and who it is for.",
+        "sections": [
+            {
+                "title": "A first heading",
+                "paragraphs": [
+                    "Write your text here. This layout suits a guide, an article or a policy: one narrow column that is easy to read.",
+                    "Add as many paragraphs as you need. A new paragraph, heading or list you add in the editor is spaced like the others."
+                ]
+            },
+            {
+                "title": "A second heading",
+                "paragraphs": [
+                    "Use a list when you have several short points:"
+                ],
+                "points": [
+                    "A first point",
+                    "A second point",
+                    "A third point"
+                ]
+            },
+            {
+                "title": "A third heading",
+                "paragraphs": [
+                    "Finish with what the reader should do next, or how to reach you with a question."
+                ]
+            }
+        ]
+    },
+    "post-list": {
+        "eyebrow": "Blog",
+        "title": "Latest posts",
+        "intro": "Your three newest posts show here by themselves.",
+        "count": 3,
+        "empty": "No posts yet. The first one will be here soon."
+    },
+    "empty-state": {
+        "code": "Error 404",
+        "title": "We could not find that page",
+        "text": "It may have moved, or the link has a typo. Start again from the home page.",
+        "primary": {
+            "label": "Go to the home page",
+            "href": "/"
+        },
+        "secondary": {
+            "label": "Contact us",
+            "href": "/contact/"
+        }
+    },
+    "search-box": {
+        "eyebrow": "Search",
+        "title": "Looking for something?",
+        "text": "Search every page and post of this site.",
+        "label": "Search this site",
+        "placeholder": "What are you looking for?",
+        "button": "Search"
+    },
+    "pillar-contents": {
+        "eyebrow": "Guide",
+        "title": "On this page",
+        "links": [
+            {
+                "label": "The first part of this page",
+                "href": "#part-one"
+            },
+            {
+                "label": "The second part of this page",
+                "href": "#part-two"
+            },
+            {
+                "label": "The third part of this page",
+                "href": "#part-three"
+            },
+            {
+                "label": "More on this topic",
+                "href": "#more"
+            }
+        ]
+    },
+    "pillar-back": {
+        "eyebrow": "Part of a guide",
+        "title": "Keep reading",
+        "hub": {
+            "label": "Back to the guide",
+            "href": "/"
+        },
+        "empty": "No other pages in this guide yet."
+    },
+    "listing-grid": {
+        "eyebrow": "Sample text",
+        "title": "Latest from us",
+        "intro": "The newest entries show here by themselves. Pick what to list in the block's settings.",
+        "type": "post",
+        "count": 6,
+        "columns": 3,
+        "order": "newest",
+        "empty": "Nothing to show yet. The first entry will be here soon.",
+        "all": {
+            "label": "See all",
+            "href": "/"
+        }
+    },
+    "listing-list": {
+        "eyebrow": "Sample text",
+        "title": "Latest from us",
+        "intro": "The newest entries show here by themselves, one a row.",
+        "type": "post",
+        "count": 5,
+        "order": "newest",
+        "empty": "Nothing to show yet. The first entry will be here soon.",
+        "all": {
+            "label": "See all",
+            "href": "/"
+        }
+    },
+    "listing-featured": {
+        "eyebrow": "Sample text",
+        "title": "New and recent",
+        "intro": "The newest entry is shown large, the next ones as cards.",
+        "type": "post",
+        "count": 3,
+        "order": "newest",
+        "empty": "Nothing to show yet. The first entry will be here soon.",
+        "all": {
+            "label": "See all",
+            "href": "/"
+        }
+    },
+    "carousel-quotes": {
+        "eyebrow": "Reviews",
+        "title": "What customers say",
+        "items": [
+            {
+                "quote": "Put a real review from a customer here, in their own words. Two or three sentences read best.",
+                "name": "Customer name",
+                "detail": "Town, or the job you did"
+            },
+            {
+                "quote": "Put a second real review here. Ask the customer before you use their name.",
+                "name": "Customer name",
+                "detail": "Town, or the job you did"
+            },
+            {
+                "quote": "Put a third real review here.",
+                "name": "Customer name",
+                "detail": "Town, or the job you did"
+            },
+            {
+                "quote": "Put a fourth real review here, or remove this card.",
+                "name": "Customer name",
+                "detail": "Town, or the job you did"
+            }
+        ]
+    },
+    "carousel-logos": {
+        "title": "Names you may know",
+        "logos": [
+            {
+                "name": "Customer name"
+            },
+            {
+                "name": "Partner name"
+            },
+            {
+                "name": "Brand you fit"
+            },
+            {
+                "name": "Trade body"
+            },
+            {
+                "name": "Customer name"
+            },
+            {
+                "name": "Partner name"
+            },
+            {
+                "name": "Brand you fit"
+            },
+            {
+                "name": "Trade body"
+            }
+        ]
+    },
+    "carousel-photos": {
+        "eyebrow": "Our work",
+        "title": "Recent jobs",
+        "intro": "Photos of finished work. Replace them with your own and describe each one in its alternative text.",
+        "photos": [
+            {
+                "src": "/images/story-studio.jpg",
+                "alt": "A bright room with people at work"
+            },
+            {
+                "src": "/images/feature-peaks.jpg",
+                "alt": "Mountain peaks in morning light"
+            },
+            {
+                "src": "/images/why-valley.jpg",
+                "alt": "Blue ridges over a misty valley"
+            },
+            {
+                "src": "/images/solution-dawn.jpg",
+                "alt": "Hills under a pastel dawn sky"
+            },
+            {
+                "src": "/images/story-studio.jpg",
+                "alt": "A bright room with people at work"
+            },
+            {
+                "src": "/images/feature-peaks.jpg",
+                "alt": "Mountain peaks in morning light"
+            }
+        ]
+    },
+    "carousel-cards": {
+        "eyebrow": "Sample text",
+        "title": "Latest from us",
+        "intro": "The newest entries show here by themselves, in a row that slides.",
+        "type": "post",
+        "count": 8,
+        "order": "newest",
+        "empty": "Nothing to show yet. The first entry will be here soon.",
+        "all": {
+            "label": "See all",
+            "href": "/"
+        }
+    },
+    "hero-card": {
+        "eyebrow": "Sample text",
+        "title": "Say what you do in a few words",
+        "text": "One or two sentences about the work and who it is for. Replace this with your own words.",
+        "primary": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "secondary": {
+            "label": "See our services",
+            "href": "/services/"
+        },
+        "chips": [
+            "A short point",
+            "A second point",
+            "A third point"
+        ]
+    },
+    "portrait-cards": {
+        "eyebrow": "Sample text",
+        "title": "Who it is for",
+        "intro": "One sentence about the people you work with.",
+        "items": [
+            {
+                "title": "First group",
+                "text": "One line about what they get."
+            },
+            {
+                "title": "Second group",
+                "text": "One line about what they get."
+            },
+            {
+                "title": "Third group",
+                "text": "One line about what they get."
+            },
+            {
+                "title": "Fourth group",
+                "text": "One line about what they get."
+            }
+        ]
+    },
+    "feature-rows": {
+        "eyebrow": "Sample text",
+        "title": "What you get",
+        "intro": "One or two sentences that introduce the points below.",
+        "items": [
+            {
+                "title": "The first point",
+                "text": "A sentence or two about it, in plain words."
+            },
+            {
+                "title": "The second point",
+                "text": "A sentence or two about it, in plain words."
+            },
+            {
+                "title": "The third point",
+                "text": "A sentence or two about it, in plain words."
+            }
+        ]
+    },
+    "cta-card": {
+        "eyebrow": "Sample text",
+        "title": "Ask for the one thing you want",
+        "text": "One sentence that says what happens next.",
+        "primary": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "secondary": {
+            "label": "See our services",
+            "href": "/services/"
+        }
+    },
+    "steps-round": {
+        "eyebrow": "Sample text",
+        "title": "How it works",
+        "intro": "One sentence about the steps.",
+        "items": [
+            {
+                "title": "The first step",
+                "text": "What happens first, in a sentence."
+            },
+            {
+                "title": "The second step",
+                "text": "What happens next, in a sentence."
+            },
+            {
+                "title": "The third step",
+                "text": "What the customer ends up with."
+            }
+        ]
+    },
+    "faq-open": {
+        "eyebrow": "Sample text",
+        "title": "Common questions",
+        "intro": "One sentence that says what the questions below cover.",
+        "items": [
+            {
+                "question": "A question customers often ask?",
+                "answer": "A clear answer in two or three sentences. Replace this with your own."
+            },
+            {
+                "question": "A second question?",
+                "answer": "A clear answer in two or three sentences. Replace this with your own."
+            },
+            {
+                "question": "A third question?",
+                "answer": "A clear answer in two or three sentences. Replace this with your own."
+            }
+        ]
+    },
+    "cta-gradient": {
+        "eyebrow": "Sample text",
+        "title": "Ready to get started?",
+        "text": "One sentence that says what happens next.",
+        "primary": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "secondary": {
+            "label": "See our services",
+            "href": "/services/"
+        }
+    },
+    "plan-cards": {
+        "eyebrow": "Sample text",
+        "title": "Plans",
+        "intro": "Write your plans here, one card for each.",
+        "plans": [
+            {
+                "name": "First plan",
+                "price": "00",
+                "text": "Who this plan is for, in one sentence.",
+                "points": [
+                    "A thing it includes",
+                    "Another thing it includes"
+                ],
+                "button": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                }
+            },
+            {
+                "name": "Second plan",
+                "price": "00",
+                "text": "Who this plan is for, in one sentence.",
+                "points": [
+                    "A thing it includes",
+                    "Another thing it includes",
+                    "One more"
+                ],
+                "button": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                }
+            }
+        ],
+        "note": "Sample note: say what a price covers."
+    },
+    "hero-photo": {
+        "eyebrow": "Sample text",
+        "title": "Say what you do in a few words",
+        "text": "One or two sentences about the work and who it is for. Replace this with your own words.",
+        "chips": [
+            "A short point",
+            "A second point",
+            "A third point"
+        ],
+        "primary": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "secondary": {
+            "label": "See our services",
+            "href": "/services/"
+        },
+        "photo": {
+            "src": "/images/home-evening.jpg",
+            "alt": "A stone-fronted house at dusk with its lights on"
+        }
+    },
+    "trust-strip": {
+        "items": [
+            {
+                "title": "A first point",
+                "text": "One short line that says more."
+            },
+            {
+                "title": "A second point",
+                "text": "One short line that says more."
+            },
+            {
+                "title": "A third point",
+                "text": "One short line that says more."
+            },
+            {
+                "title": "A fourth point",
+                "text": "One short line that says more."
+            }
+        ]
+    },
+    "service-cards": {
+        "eyebrow": "Sample text",
+        "title": "What we do",
+        "intro": "One sentence about your services. Each card opens the page of its service.",
+        "photo": {
+            "src": "/images/home-living.jpg",
+            "alt": "A living room with a table lamp beside leather sofas"
+        },
+        "items": [
+            {
+                "title": "First service",
+                "text": "One line about what it covers.",
+                "href": "/contact/",
+                "photo": {
+                    "src": "/images/home-kitchen.jpg",
+                    "alt": "A grey kitchen island under three glass pendant lights"
+                }
+            },
+            {
+                "title": "Second service",
+                "text": "One line about what it covers.",
+                "href": "/contact/",
+                "photo": {
+                    "src": "/images/home-pendants.jpg",
+                    "alt": "A bright kitchen with pendant lights over a marble island"
+                }
+            },
+            {
+                "title": "Third service",
+                "text": "One line about what it covers.",
+                "href": "/contact/",
+                "photo": {
+                    "src": "/images/home-shop.jpg",
+                    "alt": "A shop front at night with its windows lit"
+                }
+            },
+            {
+                "title": "Fourth service",
+                "text": "One line about what it covers.",
+                "href": "/contact/",
+                "photo": {
+                    "src": "/images/home-evening.jpg",
+                    "alt": "A stone-fronted house at dusk with its lights on"
+                }
+            }
+        ],
+        "all": {
+            "label": "All services",
+            "href": "/services/"
+        }
+    },
+    "offer-pair": {
+        "eyebrow": "Sample text",
+        "title": "Two ways to work with us",
+        "intro": "One sentence that says who each card is for.",
+        "items": [
+            {
+                "label": "For the first group",
+                "title": "Say what this group gets",
+                "text": "One or two sentences about what you do for these customers.",
+                "button": {
+                    "label": "Read more",
+                    "href": "/services/"
+                },
+                "photo": {
+                    "src": "/images/home-living.jpg",
+                    "alt": "A living room with a table lamp beside leather sofas"
+                }
+            },
+            {
+                "label": "For the second group",
+                "title": "Say what that group gets",
+                "text": "One or two sentences about what you do for those customers.",
+                "button": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                },
+                "photo": {
+                    "src": "/images/home-shop.jpg",
+                    "alt": "A shop front at night with its windows lit"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, mbstring, sodium, zip
+          coverage: none
+          tools: none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Tests
+        run: php tests/run.php
+
+      - name: The tag matches the plugin's version
+        run: |
+          version=$(sed -n 's/^ \* Version: *//p' wpbun-ai-builder/wpbun-ai-builder.php | tr -d '[:space:]')
+          if [ "v${version}" != "${GITHUB_REF_NAME}" ]; then
+            echo "The tag ${GITHUB_REF_NAME} does not match the plugin's version ${version}."
+            exit 1
+          fi
+          echo "VERSION=${version}" >> "$GITHUB_ENV"
+
+      - name: Build the zip
+        run: |
+          node tools/package-plugin.mjs --out="${RUNNER_TEMP}/dist"
+          cd "${RUNNER_TEMP}/dist"
+          sha256sum "wpbun-ai-builder-${VERSION}.zip" > "wpbun-ai-builder-${VERSION}.zip.sha256"
+          cat "wpbun-ai-builder-${VERSION}.zip.sha256"
+
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ runner.temp }}/dist/wpbun-ai-builder-${{ env.VERSION }}.zip
+            ${{ runner.temp }}/dist/wpbun-ai-builder-${{ env.VERSION }}.zip.sha256
+          fail_on_unmatched_files: true

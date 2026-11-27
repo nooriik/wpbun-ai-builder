@@ -1,0 +1,142 @@
+/* The Site tab's categories and tags, alt texts of pictures, and the page picker with chips (tab-site-more.js). */
+
+/* A label over its control, 8px apart, in both mounts: the wp-admin SEO screen has no edit-screen/field.css. */
+.wpbun-edit-seo .wes-field {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0;
+}
+
+/* Alt texts: a small picture, its file name and the text. */
+.wes-alts {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.wes-alt {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.wes-alt__thumb {
+	flex-shrink: 0;
+	width: 48px;
+	height: 48px;
+	border-radius: 6px;
+	background: var(--wes-raised);
+	object-fit: cover;
+}
+
+.wes-alt__words {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	gap: 4px;
+	min-width: 0;
+}
+
+.wes-alt__name {
+	overflow: hidden;
+	color: var(--wes-muted);
+	font-size: 12px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+/* The page picker: chips of what is chosen, a search under them, its results under the search. */
+.wes-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wes-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	max-width: 100%;
+	height: 28px;
+	padding: 0 4px 0 10px;
+	border: 1px solid var(--wes-line);
+	border-radius: 999px;
+	background: var(--wes-raised);
+	color: var(--wes-text);
+	font-size: 12px;
+}
+
+.wes-chip__name {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wes-chip__remove {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 20px;
+	height: 20px;
+	padding: 0;
+	border: 0;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--wes-muted);
+	font-size: 16px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.wes-chip__remove:hover {
+	background: var(--wes-hover);
+	color: var(--wes-text);
+}
+
+.wes-chip__remove:focus-visible {
+	outline: 2px solid var(--wes-focus);
+	outline-offset: 1px;
+}
+
+.wes-find__box {
+	position: relative;
+}
+
+.wpbun-edit-seo .wes-find__list {
+	position: absolute;
+	top: calc(100% + 4px);
+	right: 0;
+	left: 0;
+	z-index: 20;
+	max-height: 240px;
+	margin: 0;
+	border: 1px solid var(--wes-line);
+	border-radius: 8px;
+	background: var(--wes-panel);
+	box-shadow: var(--wea-shadow-pop, 0 8px 24px rgb(0 0 0 / 0.16));
+}
+
+.wpbun-edit-seo .wes-find__list[hidden] {
+	display: none;
+}
+
+.wes-find__list .wea-picker__name {
+	flex: 1 1 auto;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wes-find__kind {
+	flex-shrink: 0;
+	color: var(--wes-muted);
+	font-size: 12px;
+}
+
+.wpbun-edit-seo .wes-find__none {
+	color: var(--wes-muted);
+	cursor: default;
+}

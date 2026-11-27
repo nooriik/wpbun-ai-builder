@@ -1,0 +1,36 @@
+The designs that come with WPBun AI Builder
+
+base/                 Start from scratch: Clean
+local-service-volt/   Local service: Volt
+
+Both are made by WPBun and licensed like the plugin (GPL-2.0-or-later), apart from the photos and fonts below.
+The business names, phone numbers, addresses and reviews in their samples are invented.
+
+Fonts: SIL Open Font License 1.1. The licence of each font is next to it in the design's fonts/ folder
+(Inter, Nunito, Instrument Serif).
+
+Photos: Pexels, under the Pexels License (free to use and modify, attribution not required):
+https://www.pexels.com/license/ Each file was cropped and resized from the original. The photos show real
+people: replace them with your own before a site goes live under a real business name.
+
+base/assets/images/: listed in base/CREDITS.txt.
+
+local-service-volt/assets/images/:
+File | Photographer | Source page
+hero-van.jpg | Tima Miroshnichenko | https://www.pexels.com/photo/a-man-getting-out-of-the-white-van-6195893/
+service-troubleshooting.jpg | Bulat843 | https://www.pexels.com/photo/electrician-diagnosing-electrical-panel-with-multimeter-34054464/
+service-safety.jpg | Pixabay | https://www.pexels.com/photo/electrician-fixing-an-opened-switchboard-257736/
+service-upgrades.jpg | ranjeet . | https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928761/
+service-smart-home.jpg | HUUM sauna heaters | https://www.pexels.com/photo/modern-smart-thermostat-with-user-interface-36818203/
+service-lighting.jpg | MART PRODUCTION | https://www.pexels.com/photo/a-man-fixing-pendant-lights-at-home-7640984/
+service-ev-charger.jpg | Magda Ehlers | https://www.pexels.com/photo/charging-station-for-electric-cars-15158968/
+team-wiring.jpg | Antoni Shkraba | https://www.pexels.com/photo/man-drilling-in-a-wall-in-an-apartment-4981802/
+team-cable.jpg | Viet Hang Pham | https://www.pexels.com/photo/construction-worker-carrying-blue-cable-in-wellington-31832305/
+team-smiling.jpg | Anastasia Shuraeva | https://www.pexels.com/photo/a-man-in-white-button-up-shirt-smiling-7647233/
+kitchen-lighting.jpg | Curtis Adams | https://www.pexels.com/photo/a-kitchen-with-an-island-4800175/
+kitchen-island.jpg | Ksenia Chernaya | https://www.pexels.com/photo/a-beautiful-kitchen-6021560/
+house-evening.jpg | Curtis Adams | https://www.pexels.com/photo/charming-stone-facade-house-at-dusk-36777965/
+home-interior.jpg | KoolShooters | https://www.pexels.com/photo/photo-of-brown-sofas-in-a-living-room-6246210/
+shop-front.jpg | Avenu3 | https://www.pexels.com/photo/stylish-boutique-window-display-at-night-37118432/
+
+local-service-volt/preview.jpg is a screenshot of the design with these photos.

@@ -1,0 +1,41 @@
+/* SegmentedControl, as DeviceSwitch uses it. */
+.wea-seg {
+	display: inline-grid;
+	grid-auto-columns: 1fr;
+	grid-auto-flow: column;
+	gap: 8px;
+	padding: 4px;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	background: var(--wea-seg);
+}
+
+.wea-seg__option {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	margin: 0;
+	padding: 4px 10px;
+	border: 0;
+	border-radius: var(--wea-r);
+	background: transparent;
+	color: var(--wea-muted);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: color 0.15s ease-out, background-color 0.15s ease-out;
+}
+
+.wea-seg__option:hover {
+	color: var(--wea-text);
+}
+
+.wea-seg__option[aria-checked="true"] {
+	background: var(--wea-surface);
+	box-shadow: var(--wea-shadow-sm);
+	color: var(--wea-text);
+}
+

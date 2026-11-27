@@ -1,0 +1,139 @@
+/* Cards */
+.wes-card {
+	border: 1px solid var(--wes-line);
+	border-radius: var(--wpbun-radius-card, 12px);
+	padding: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	background: var(--wes-panel);
+}
+
+.wes-card__title {
+	font-size: 14px;
+	font-weight: 500;
+	color: var(--wes-text);
+}
+
+.wes-card__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.wes-note {
+	color: var(--wes-muted);
+	font-size: 14px;
+}
+
+/* Fields: the screen's .wea-field; the card's gap spaces them. */
+.wpbun-edit-seo .wea-field + .wea-field {
+	margin-top: 0;
+}
+
+.wes-field__top {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.wes-count {
+	color: var(--wes-muted);
+	font-size: 12px;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.wes-count[data-state="over"] {
+	color: var(--wes-bad-text);
+}
+
+.wes-count[data-state="short"] {
+	color: var(--wes-warn-text);
+}
+
+.wes-count[data-state="good"] {
+	color: var(--wes-ok-text);
+}
+
+.wpbun-edit-seo .wea-input[readonly],
+.wpbun-edit-seo .wea-textarea[readonly] {
+	color: var(--wes-muted);
+}
+
+.wpbun-edit-seo .wea-textarea {
+	min-height: 84px;
+}
+
+.wes-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 12px;
+}
+
+/* A setting with its switch (AddPageModal's row). */
+.wes-setting {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.wes-setting__words {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.wes-setting__title {
+	color: var(--wes-text);
+	font-weight: 500;
+}
+
+.wes-setting__text {
+	color: var(--wes-muted);
+}
+
+.wpbun-edit-seo .wea-switch:focus-visible {
+	outline: 2px solid var(--wes-focus);
+	outline-offset: 2px;
+}
+
+/* Small buttons in a row of the check. */
+.wpbun-edit-seo .wea-btn.wes-btn--small {
+	height: 28px;
+	min-width: 0;
+	padding: 0 10px;
+	font-size: 12px;
+}
+
+/* Banners: the screen's .wea-banner; a plain one has no colour of its own. */
+.wpbun-edit-seo .wea-banner {
+	margin: 0;
+}
+
+.wes-banner--plain {
+	background: var(--wes-raised);
+	color: var(--wes-text);
+}
+
+/* Status badges: the screen's solid StatusBadge, white text, the same in both themes. */
+.wes-badge[data-status="good"] {
+	background: #15803d;
+}
+
+.wes-badge[data-status="improve"] {
+	background: #b45309;
+}
+
+.wes-badge[data-status="problem"] {
+	background: #b91c1c;
+}
+
+.wes-picker__panel .wea-picker__list {
+	max-height: inherit;
+}
+

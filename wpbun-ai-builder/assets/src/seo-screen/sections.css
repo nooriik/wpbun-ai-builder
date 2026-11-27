@@ -1,0 +1,131 @@
+/*
+ * WPBun AI Builder > SEO with its top tabs (the screen itself is drawn with admin-tw.css): the panel is mounted with
+ * layout 'sidebar' (data-layout on .wpbun-edit-seo), so it has no frame of its own. Each of its cards follows the
+ * screens' card (WPBun_AI_Builder_Ui::CARD): white, a 4 px radius, a 1 px line, the bold title in a head with a line
+ * under it; Discard and Save sit in a foot that stays at the bottom of the window. The dark rail of Edit with AI
+ * never has data-layout and keeps its look.
+ */
+
+.wbseo .wbseo-panel.wpbun-edit-ai:has(> [data-layout="sidebar"]) {
+	max-width: none;
+	overflow: visible;
+	border: 0;
+	background: transparent;
+}
+
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] {
+	background: transparent;
+}
+
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wea-panel__body {
+	overflow: visible;
+	padding: 0;
+	gap: 16px;
+}
+
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card {
+	gap: 16px;
+	padding: 24px;
+	border-color: #dcdfe5;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card__title,
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-group {
+	color: #141b38;
+	font-size: 18px;
+	font-weight: 600;
+	letter-spacing: 0;
+	line-height: 24px;
+	text-transform: none;
+}
+
+/* The card's head: the title (or the head that holds it) spans the card, with a line under it. */
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-card__title:first-child,
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-card__head:first-child,
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-group:first-child {
+	margin: -24px -24px 8px;
+	padding: 16px 24px;
+	border-bottom: 1px solid #dcdfe5;
+}
+
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-note {
+	color: #6b7280;
+}
+
+.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wea-panel__foot {
+	margin-top: 16px;
+	border: 1px solid #dcdfe5;
+	border-radius: 4px;
+	background: #fff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* The separator choice on the light mount: small square buttons side by side, the picked one filled brand blue
+ * with white text (the owner's AIOSEO-like pattern). The dark rail is never inside .wbseo, so it keeps the
+ * panel's own segmented control. */
+.wbseo .wea-seg:has(> [data-wes^="separator-"]) {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-self: flex-start;
+	gap: 8px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+
+.wbseo .wea-seg > [data-wes^="separator-"] {
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	border: 1px solid #c9ccd3;
+	border-radius: 4px;
+	background: #fff;
+	box-shadow: none;
+	color: #141b38;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 24px;
+}
+
+.wbseo .wea-seg > [data-wes^="separator-"]:hover {
+	border-color: #0057a5;
+	color: #0057a5;
+}
+
+.wbseo .wea-seg > [data-wes^="separator-"][aria-checked="true"] {
+	border-color: #0057a5;
+	background: #0057a5;
+	box-shadow: none;
+	color: #fff;
+}
+
+@media (max-width: 600px) {
+	.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card {
+		padding: 16px;
+	}
+}
+
+/* A field in two columns from 640 px: its label on the left (240 px), the control and its notes on the right. */
+@media (min-width: 640px) {
+	.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-field {
+		display: grid;
+		grid-template-columns: 240px minmax(0, 1fr);
+		column-gap: 32px;
+		row-gap: 6px;
+		align-items: start;
+	}
+
+	.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-field > :not(:first-child) {
+		grid-column: 2;
+	}
+
+	.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-field > :first-child {
+		padding-top: 8px;
+	}
+
+	.wbseo .wpbun-edit-seo[data-layout="sidebar"] .wes-card > .wes-field + .wes-note {
+		padding-left: 272px;
+	}
+}

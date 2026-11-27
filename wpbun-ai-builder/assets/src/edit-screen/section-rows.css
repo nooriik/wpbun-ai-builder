@@ -1,0 +1,33 @@
+/* SectionsPanel: numbered rows with a line between them, edge to edge. */
+ol.wea-rows {
+	margin: 4px -8px;
+	border-top: 1px solid var(--wea-line);
+	border-bottom: 1px solid var(--wea-line);
+}
+
+ol.wea-rows > .wea-rowwrap {
+	border-radius: 0;
+}
+
+ol.wea-rows > .wea-rowwrap + .wea-rowwrap {
+	border-top: 1px solid var(--wea-line);
+}
+
+ol.wea-rows .wea-row {
+	gap: 12px;
+	padding: 12px 4px 12px 16px;
+	border-radius: 0;
+}
+
+ol.wea-rows .wea-row__tools {
+	padding-right: 8px;
+}
+
+.wea-row__num {
+	width: 20px;
+	flex-shrink: 0;
+	color: var(--wea-muted);
+	font-weight: 400;
+	font-variant-numeric: tabular-nums;
+}
+

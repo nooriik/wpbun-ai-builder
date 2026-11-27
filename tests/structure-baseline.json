@@ -1,0 +1,9 @@
+{
+    "about": "What is still over a limit of tests/structure.php (400 lines a PHP or JS file, 300 a stylesheet, 60 a function) or names a class against the direction of the folders. Nothing listed may grow and nothing may be added. Tighten with: php tests/structure.php --update",
+    "files": [],
+    "functions": [],
+    "direction": [
+        "includes/core/class-wpbun-ai-builder-plugin.php -> WPBun_AI_Builder_Design",
+        "includes/design/class-wpbun-ai-builder-pattern-lint.php -> WPBun_AI_Builder_Admin_Brief"
+    ]
+}

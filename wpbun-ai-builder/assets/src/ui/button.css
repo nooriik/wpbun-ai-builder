@@ -1,0 +1,157 @@
+/* ------------------------------------------------------------------ Button, IconButton (UI/Detail) */
+
+.wea-btn {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	height: 36px;
+	min-width: 80px;
+	margin: 0;
+	padding: 0 16px;
+	border: 1px solid transparent;
+	border-radius: var(--wea-r);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 1;
+	white-space: nowrap;
+	text-decoration: none;
+	cursor: pointer;
+	transition: color 0.15s ease-out, background-color 0.15s ease-out, border-color 0.15s ease-out;
+}
+
+.wea-btn--icon {
+	padding-left: 14px;
+}
+
+.wea-btn:disabled,
+.wea-iconbtn:disabled,
+.wea-link:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.wea-btn--primary {
+	background: var(--wea-main);
+	color: var(--wea-main-text);
+}
+
+.wea-btn--primary:hover:not(:disabled) {
+	background: var(--wea-main-hover);
+	color: var(--wea-main-text);
+}
+
+.wea-btn--primary:active:not(:disabled) {
+	background: var(--wea-main-pressed);
+}
+
+.wea-btn--secondary {
+	border-color: var(--wea-line-button);
+	background: var(--wea-surface);
+	color: var(--wea-text-3);
+}
+
+.wea-btn--secondary:hover:not(:disabled) {
+	background: var(--wea-hover);
+	color: var(--wea-text-2);
+}
+
+.wea-btn--secondary:active:not(:disabled) {
+	background: var(--wea-pressed);
+}
+
+/* Solid red only inside a confirm dialog. The same red in both themes, as in the app. */
+.wea-btn--danger {
+	background: #b91c1c;
+	color: #ffffff;
+}
+
+.wea-btn--danger:hover:not(:disabled) {
+	background: #991b1b;
+	color: #ffffff;
+}
+
+.wea-btn--danger:active:not(:disabled) {
+	background: #7f1d1d;
+}
+
+.wea-btn--danger:focus-visible {
+	outline-color: #b91c1c;
+}
+
+/* PreviewPane GHOST: the secondary button without its border, fill and shadow. */
+.wea-btn--ghost {
+	background: transparent;
+	color: var(--wea-text-3);
+}
+
+.wea-btn--ghost:hover:not(:disabled) {
+	background: var(--wea-hover-ghost);
+	color: var(--wea-text-2);
+}
+
+/* .builder-select-on */
+.wea-btn--ghost.is-on,
+.wea-btn--ghost.is-on:hover:not(:disabled) {
+	border-color: var(--wea-select-line);
+	background: var(--wea-select-bg);
+	color: var(--wea-select-text);
+}
+
+.wea-iconbtn {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid transparent;
+	border-radius: var(--wea-r);
+	background: transparent;
+	color: var(--wea-text-3);
+	text-decoration: none;
+	cursor: pointer;
+	transition: color 0.15s ease-out, background-color 0.15s ease-out;
+}
+
+.wea-iconbtn:hover:not(:disabled) {
+	background: var(--wea-hover);
+	color: var(--wea-text-2);
+}
+
+.wea-iconbtn--outline {
+	border-color: var(--wea-line-button);
+	background: var(--wea-surface);
+}
+
+.wea-iconbtn--small {
+	width: 28px;
+	height: 28px;
+}
+
+/* Button variant "link". */
+.wea-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: var(--wea-r);
+	background: none;
+	color: var(--wea-link);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.wea-link:hover:not(:disabled) {
+	color: var(--wea-link);
+	text-decoration: underline;
+}
+

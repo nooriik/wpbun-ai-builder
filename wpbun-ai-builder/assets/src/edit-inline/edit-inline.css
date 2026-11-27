@@ -1,0 +1,110 @@
+/*
+ * Typing over texts in the preview of "Edit with AI" (edit-inline.js). Loaded only in the preview of a signed-in
+ * user who may edit the page; nothing here applies until the screen switches editing on (html.wpbun-inline-on).
+ */
+
+/*
+ * One line around a text, never two: no ring, no shadow. The colours are the app builder's, the same blue the
+ * screen uses when an element is picked. #3d8bd9 is the lighter of its two blues: it reads on a dark photo and on a
+ * white section alike, which the darker #0057a5 does not.
+ */
+html.wpbun-inline-on [data-wpbun-inline] {
+	cursor: text;
+}
+
+html.wpbun-inline-on [data-wpbun-inline]:hover {
+	outline: 1px dashed #3d8bd9;
+	outline-offset: 2px;
+}
+
+/* A text made only of links: each link is its own thing to click and type in, so the line goes around one link. */
+html.wpbun-inline-on [data-wpbun-pieces]:hover {
+	outline: none;
+}
+
+html.wpbun-inline-on [data-wpbun-pieces] [data-wpbun-piece]:hover {
+	outline: 1px dashed #3d8bd9;
+	outline-offset: 2px;
+}
+
+html.wpbun-inline-on [data-wpbun-pieces] {
+	cursor: default;
+}
+
+html.wpbun-inline-on [data-wpbun-pieces] [data-wpbun-piece] {
+	cursor: text;
+}
+
+[data-wpbun-piece].wpbun-inline-editing,
+html.wpbun-inline-on [data-wpbun-piece].wpbun-inline-editing:hover {
+	outline: 2px solid #3d8bd9 !important;
+	outline-offset: 2px !important;
+	box-shadow: none !important;
+	border-radius: 2px;
+	min-width: 1ch;
+}
+
+html.wpbun-inline-on [data-wpbun-noedit],
+html.wpbun-inline-on [data-wpbun-noedit] a {
+	cursor: not-allowed;
+}
+
+/* Changed, not saved yet. */
+[data-wpbun-inline].wpbun-inline-dirty,
+html.wpbun-inline-on [data-wpbun-inline].wpbun-inline-dirty:hover {
+	outline: 1px solid #b45309;
+	outline-offset: 2px;
+}
+
+[data-wpbun-inline].wpbun-inline-editing,
+html.wpbun-inline-on [data-wpbun-inline].wpbun-inline-editing:hover {
+	/* Over the theme's own focus ring: one look for a text being edited, whatever the design. */
+	outline: 2px solid #3d8bd9 !important;
+	outline-offset: 2px !important;
+	box-shadow: none !important;
+	/* A button or a clipped heading must show all of what is typed. */
+	min-width: 1ch;
+	text-overflow: clip;
+}
+
+/* The line follows the corners; a button keeps its own. */
+[data-wpbun-inline].wpbun-inline-editing:not(.wp-block-button__link):not(.wp-element-button) {
+	border-radius: 4px;
+}
+
+/* The words a link goes around, while its address is typed in the toolbar (the caret is in the field then). */
+::highlight(wpbun-inline-link) {
+	background-color: rgba(61, 139, 217, 0.35);
+}
+
+#wpbun-inline-note {
+	position: fixed;
+	z-index: 2147483647;
+	display: none;
+	box-sizing: border-box;
+	padding: 8px 12px;
+	border-radius: 6px;
+	background: #111827;
+	color: #fff;
+	font: 400 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	text-align: left;
+	pointer-events: none;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+/*
+ * The outline goes around the words: a paragraph that is narrower than its column is made as wide as its words
+ * while it is edited in the preview (edit-inline.js measures first, and leaves it alone where anything would move).
+ */
+html.wpbun-inline-on .wpbun-inline-fit {
+	width: fit-content !important;
+}
+
+html.wpbun-inline-on .wpbun-inline-fit-center {
+	margin-right: auto !important;
+	margin-left: auto !important;
+}
+
+html.wpbun-inline-on .wpbun-inline-fit-end {
+	margin-left: auto !important;
+}

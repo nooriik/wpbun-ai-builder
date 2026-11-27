@@ -1,0 +1,121 @@
+/* The template repository: pages of WPBun's list, the one line when WPBun cannot be reached, a download. */
+.wwz-pager {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.wwz-pager__where {
+	color: var(--wea-muted);
+	font-size: 13px;
+}
+
+.wwz-offline {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.wwz-offline[hidden],
+.wwz-pager[hidden] {
+	display: none;
+}
+
+.wwz-tpl.is-busy {
+	opacity: 0.7;
+	pointer-events: none;
+}
+
+/* The large preview. */
+.wpbun-wizard .wwz-modal {
+	max-width: 1080px;
+	height: min(820px, 92vh);
+}
+
+.wwz-modal__titles {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.wpbun-wizard .wwz-modal__body {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 24px;
+	overflow: hidden;
+}
+
+.wwz-shots {
+	display: flex;
+	min-height: 0;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.wwz-shots__switch {
+	align-self: flex-start;
+}
+
+.wwz-shots__view {
+	min-height: 0;
+	flex: 1 1 auto;
+	overflow-y: auto;
+	border: 1px solid var(--wea-line);
+	border-radius: 10px;
+	background: var(--wea-subtle);
+}
+
+.wwz-shots__view img {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin: 0 auto;
+}
+
+.wwz-shots__view.is-phone img {
+	max-width: 390px;
+	border-right: 1px solid var(--wea-line);
+	border-left: 1px solid var(--wea-line);
+}
+
+.wwz-plan {
+	min-height: 0;
+	overflow-y: auto;
+}
+
+.wwz-plan > * + * {
+	margin-top: 12px;
+}
+
+.wpbun-wizard .wwz-plan__text {
+	color: var(--wea-body);
+}
+
+.wpbun-wizard .wwz-plan__title {
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wwz-plan__list > li {
+	padding: 10px 0;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wwz-plan__page {
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wwz-plan__sections {
+	margin-top: 2px;
+	color: var(--wea-muted);
+	font-size: 13px;
+	line-height: 18px;
+}
+

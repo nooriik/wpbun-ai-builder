@@ -1,0 +1,619 @@
+{
+    "source": "resources/builder-templates/local-service-volt",
+    "design": {
+        "slug": "local-service-volt",
+        "name": "Local service: Volt",
+        "description": "A bold home page for a local trade: photo hero, services slider, reviews and a call button.",
+        "category": "Local services",
+        "best_for": "Electricians, plumbers and other local trades",
+        "tags": [
+            "Call button",
+            "Services slider",
+            "Reviews"
+        ]
+    },
+    "sample_names": [
+        "Brightline Electric",
+        "Brightline"
+    ],
+    "site": {
+        "name": "Brightline Electric",
+        "strapline": "Electrical contractor",
+        "tagline": "Home and business electricians in Harlow Bay.",
+        "description": "Brightline Electric is a licensed electrical contractor in Harlow Bay. Repairs, panel upgrades, lighting and 24-hour call-outs for homes and businesses.",
+        "language": "en",
+        "email": "service@example.com",
+        "phone": "555-0142",
+        "phoneLabel": "Call day or night",
+        "address": {
+            "street": "123 Example Street, Suite 200",
+            "locality": "Harlow Bay",
+            "region": "",
+            "postalCode": "12345",
+            "country": "US"
+        },
+        "hours": [
+            {
+                "days": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                ],
+                "opens": "00:00",
+                "closes": "23:59"
+            }
+        ],
+        "hoursNote": "",
+        "serviceArea": [
+            "Harlow Bay",
+            "Marlow Heights",
+            "Pine Ferry",
+            "Easton Park",
+            "Calder Mills",
+            "Ridgeview"
+        ],
+        "social": [],
+        "founded": 2009,
+        "credentials": [
+            {
+                "title": "Licensed and insured",
+                "note": "Master electrician"
+            },
+            {
+                "title": "EV charger",
+                "note": "Approved installer"
+            }
+        ],
+        "headerCta": {
+            "label": "Schedule Now",
+            "href": "/contact/"
+        },
+        "turnstileSiteKey": "",
+        "aiLinks": {
+            "enabled": true,
+            "providers": [
+                "chatgpt",
+                "claude",
+                "gemini",
+                "perplexity"
+            ]
+        }
+    },
+    "nav": [
+        {
+            "label": "Home",
+            "href": "/"
+        },
+        {
+            "label": "Services",
+            "href": "/services/"
+        },
+        {
+            "label": "Commercial",
+            "href": "/#who-we-serve"
+        },
+        {
+            "label": "Service Areas",
+            "href": "/#service-area"
+        },
+        {
+            "label": "About Us",
+            "href": "/about/"
+        },
+        {
+            "label": "Reviews",
+            "href": "/#reviews"
+        },
+        {
+            "label": "Contact Us",
+            "href": "/contact/"
+        }
+    ],
+    "footer": {
+        "links": [
+            {
+                "label": "About Us",
+                "href": "/about/"
+            },
+            {
+                "label": "Our Services",
+                "href": "/services/"
+            },
+            {
+                "label": "No Power?",
+                "href": "/#no-power"
+            },
+            {
+                "label": "Reviews",
+                "href": "/#reviews"
+            },
+            {
+                "label": "Blog",
+                "href": "/blog/"
+            },
+            {
+                "label": "Contact Us",
+                "href": "/contact/"
+            }
+        ],
+        "legal": [
+            {
+                "label": "Terms & Conditions",
+                "href": "/terms/"
+            },
+            {
+                "label": "Privacy Policy",
+                "href": "/privacy/"
+            }
+        ],
+        "social": [
+            {
+                "label": "Email us",
+                "href": "mailto:service@example.com",
+                "icon": "mail"
+            },
+            {
+                "label": "Message us",
+                "href": "/contact/",
+                "icon": "chat"
+            }
+        ]
+    },
+    "pages": {
+        "home": {
+            "hero": {
+                "title": "Residential & Commercial Electrical Repair & Service",
+                "text": "Licensed electricians serving Harlow Bay and the towns around it.",
+                "photo": {
+                    "src": "/images/hero-van.jpg",
+                    "alt": "A worker in a red uniform stepping out of a white van on a paved driveway"
+                },
+                "primary": {
+                    "label": "Request Service",
+                    "href": "/contact/"
+                },
+                "badge": {
+                    "rating": "5.0",
+                    "label": "Work guaranteed"
+                }
+            },
+            "clients": {
+                "title": "Trusted by 30,000+ customers",
+                "logos": [
+                    {
+                        "name": "northwind",
+                        "mark": "bars"
+                    },
+                    {
+                        "name": "Halcyon",
+                        "mark": "wave"
+                    },
+                    {
+                        "name": "brickyard",
+                        "mark": "grid"
+                    },
+                    {
+                        "name": "lumen&co",
+                        "mark": "ring"
+                    },
+                    {
+                        "name": "Fernhill",
+                        "mark": "leaf"
+                    },
+                    {
+                        "name": "oakline",
+                        "mark": "spark"
+                    },
+                    {
+                        "name": "MERIDIAN",
+                        "mark": "peak"
+                    }
+                ]
+            },
+            "services": {
+                "title": "Your Trusted Local Electrician",
+                "cta": {
+                    "label": "Get a Free Estimate",
+                    "href": "/contact/"
+                },
+                "more": {
+                    "label": "All Services",
+                    "href": "/services/"
+                },
+                "services": [
+                    {
+                        "title": "Electrical Troubleshooting",
+                        "photo": {
+                            "src": "/images/service-troubleshooting.jpg",
+                            "alt": "An electrician testing a control panel with a multimeter"
+                        }
+                    },
+                    {
+                        "title": "Electrical Safety",
+                        "photo": {
+                            "src": "/images/service-safety.jpg",
+                            "alt": "Rows of circuit breakers and tidy wiring inside a switchboard"
+                        }
+                    },
+                    {
+                        "title": "Electrical Upgrades",
+                        "photo": {
+                            "src": "/images/service-upgrades.jpg",
+                            "alt": "An electrician tightening a terminal inside an electrical panel"
+                        }
+                    },
+                    {
+                        "title": "Smart Home Solutions",
+                        "photo": {
+                            "src": "/images/service-smart-home.jpg",
+                            "alt": "A hand turning the dial of a smart thermostat on a wall"
+                        }
+                    },
+                    {
+                        "title": "Lighting Installation",
+                        "photo": {
+                            "src": "/images/service-lighting.jpg",
+                            "alt": "A man fitting a bulb in a pendant light"
+                        }
+                    },
+                    {
+                        "title": "EV Charger Installation",
+                        "photo": {
+                            "src": "/images/service-ev-charger.jpg",
+                            "alt": "Two charging cables plugged into a wall-mounted car charger"
+                        }
+                    }
+                ]
+            },
+            "banner": {
+                "title": [
+                    {
+                        "text": "Do It"
+                    },
+                    {
+                        "text": "Right",
+                        "highlight": true
+                    },
+                    {
+                        "text": "The",
+                        "break": true
+                    },
+                    {
+                        "text": "First",
+                        "highlight": true
+                    },
+                    {
+                        "text": "Time"
+                    }
+                ],
+                "primary": {
+                    "label": "Schedule Now",
+                    "href": "/contact/"
+                },
+                "photos": [
+                    {
+                        "src": "/images/team-wiring.jpg",
+                        "alt": "A worker in a white hard hat drilling beside a wall socket"
+                    },
+                    {
+                        "src": "/images/team-cable.jpg",
+                        "alt": "A worker in a hard hat carrying a coil of blue cable on his shoulder"
+                    },
+                    {
+                        "src": "/images/team-smiling.jpg",
+                        "alt": "A smiling man working on a fitting on a wall"
+                    }
+                ]
+            },
+            "why": {
+                "eyebrow": "Clear, careful electrical work",
+                "title": "Why Choose Us",
+                "points": [
+                    {
+                        "lead": "We’re local.",
+                        "text": "We can be there quickly in an emergency, when the power is out and you can’t wait until tomorrow."
+                    },
+                    {
+                        "lead": "We’re licensed.",
+                        "text": "Our electricians are certified and insured for every job, from a panel upgrade to an emergency repair."
+                    },
+                    {
+                        "lead": "We’re dependable.",
+                        "text": "We turn up when we say we will, and we explain the fix and the price before we start."
+                    }
+                ],
+                "button": {
+                    "label": "Request Service",
+                    "href": "/contact/"
+                },
+                "photo": {
+                    "src": "/images/kitchen-lighting.jpg",
+                    "alt": "A bright kitchen with brass pendant lights over a marble island"
+                }
+            },
+            "power": {
+                "eyebrow": "Any size electrical job, big or small",
+                "title": "No Power No Problem",
+                "paragraphs": [
+                    "When the power goes out, everything stops: the fridge, the heating, the wifi. We treat a house without power as an emergency and send someone the same day.",
+                    "Call us first. We find the fault, tell you what it costs to fix, and get your lights back on."
+                ],
+                "button": {
+                    "label": "Request Service",
+                    "href": "/contact/"
+                },
+                "photo": {
+                    "src": "/images/kitchen-island.jpg",
+                    "alt": "A grey kitchen island under three glass pendant lights"
+                },
+                "badge": {
+                    "line1": "Done right the first time.",
+                    "line2": "We guarantee our work."
+                }
+            },
+            "audiences": {
+                "tabs": [
+                    {
+                        "label": "Brightline",
+                        "title": "Brightline Electric, Your Go-To Electrician",
+                        "paragraphs": [
+                            "We have looked after homes and businesses in Harlow Bay since 2009. Most of our work comes from neighbours telling neighbours.",
+                            "We handle everything from a code inspection to a full rewire. We answer the phone 24 hours a day. Call 555-0142."
+                        ],
+                        "photo": {
+                            "src": "/images/house-evening.jpg",
+                            "alt": "A stone-fronted house at dusk with its porch and window lights on"
+                        }
+                    },
+                    {
+                        "label": "Residential",
+                        "title": "Safe Wiring For The Place You Live",
+                        "paragraphs": [
+                            "Flickering lights, warm sockets and breakers that keep tripping are signs something needs a look. We find the cause and fix it properly.",
+                            "We also fit new lighting, extra sockets, car chargers and smart controls, and we tidy up before we leave."
+                        ],
+                        "photo": {
+                            "src": "/images/home-interior.jpg",
+                            "alt": "A living room with a table lamp lit beside leather sofas"
+                        }
+                    },
+                    {
+                        "label": "Commercial",
+                        "title": "Electrical Work That Keeps You Open",
+                        "paragraphs": [
+                            "Shops, offices and workshops lose money when the power is down. We work early, late or overnight so your day is not interrupted.",
+                            "Ask us about planned maintenance, fit-outs, emergency lighting tests and three-phase supplies."
+                        ],
+                        "photo": {
+                            "src": "/images/shop-front.jpg",
+                            "alt": "A shop front at night with its window displays lit"
+                        }
+                    }
+                ]
+            },
+            "reviews": {
+                "eyebrow": "Our clients brighten our day",
+                "title": "Thank You Harlow Bay",
+                "reviews": [
+                    {
+                        "name": "Hannah Whitlock",
+                        "when": "a month ago",
+                        "rating": 5,
+                        "text": "Tom and his team were professional and made the install easy. They told me the price before they started and stuck to it. I will call them again."
+                    },
+                    {
+                        "name": "Marcus Oyelaran",
+                        "when": "a month ago",
+                        "rating": 5,
+                        "text": "Brightline fitted our car charger in one morning. When the cable was pulled out by accident, they came back and fixed it for free."
+                    },
+                    {
+                        "name": "Leila Haddad",
+                        "when": "a month ago",
+                        "rating": 5,
+                        "text": "Ana and Joel were excellent. Booking was simple, they arrived on time and the new panel went in without any fuss."
+                    },
+                    {
+                        "name": "Daniel Ferro",
+                        "when": "two months ago",
+                        "rating": 5,
+                        "text": "Our power went out at 9pm on a Sunday. Someone was at the door within the hour and the lights were back on by 11."
+                    },
+                    {
+                        "name": "Priya Nair",
+                        "when": "two months ago",
+                        "rating": 5,
+                        "text": "They rewired our shop over two nights so we never had to close. Tidy work and a clear invoice."
+                    }
+                ]
+            }
+        },
+        "about": {
+            "hero": {
+                "eyebrow": "About us",
+                "title": "Local electricians who pick up the phone.",
+                "text": "Brightline Electric started in 2009 with one van. Today twelve electricians look after homes and businesses across Harlow Bay.",
+                "primary": {
+                    "label": "Request Service",
+                    "href": "/contact/"
+                }
+            },
+            "values": {
+                "title": "How we work",
+                "items": [
+                    {
+                        "title": "A price before we start",
+                        "text": "We look at the job, explain the fix and tell you what it costs. No surprises on the invoice."
+                    },
+                    {
+                        "title": "Licensed for every job",
+                        "text": "Every electrician is certified and insured, and all work is tested before we leave."
+                    },
+                    {
+                        "title": "Here when it goes dark",
+                        "text": "We answer calls 24 hours a day and keep vans stocked for the most common repairs."
+                    }
+                ]
+            },
+            "cta": {
+                "title": "Need an electrician?",
+                "text": "Tell us what is wrong and where you are. We will call you back with a time.",
+                "button": {
+                    "label": "Schedule Now",
+                    "href": "/contact/"
+                }
+            }
+        },
+        "contact": {
+            "form": {
+                "title": "Request service",
+                "intro": "Tell us what is wrong and where you are. We reply within one working day. For an emergency, call 555-0142.",
+                "submitLabel": "Send request",
+                "successNote": "Thanks, your request is on its way. We will call or email you within one working day."
+            },
+            "faq": {
+                "title": "Before you write",
+                "items": [
+                    {
+                        "question": "Do you charge for an estimate?",
+                        "answer": "No. Estimates are free, and we tell you the price before any work starts."
+                    },
+                    {
+                        "question": "Can you come today?",
+                        "answer": "For a power cut or anything unsafe, yes. Call us instead of writing and we will send the nearest van."
+                    },
+                    {
+                        "question": "Which areas do you cover?",
+                        "answer": "Harlow Bay and the towns within about 25 miles. If you are not sure, ask."
+                    }
+                ]
+            }
+        }
+    },
+    "details": {
+        "serviceDefaults": {
+            "eyebrow": "Our services",
+            "indexTitle": "Services for homes and businesses",
+            "indexIntro": "Pick a service to see what it covers, or call us and describe the problem.",
+            "intro": "{name} handles {service} for homes and businesses in {area}. Tell us what you need and we give you a price before any work starts.",
+            "includedTitle": "What is included",
+            "included": [
+                "A visit at a time that suits you",
+                "A clear price before we start",
+                "Trained, insured staff",
+                "A final check and a tidy site when we finish"
+            ],
+            "faqTitle": "Questions about {service}",
+            "faq": [
+                {
+                    "question": "How soon can you come?",
+                    "answer": "Usually within a few days. For anything unsafe, call us and we send someone the same day."
+                },
+                {
+                    "question": "Do you give a price first?",
+                    "answer": "Yes. We look at the job, explain the fix and tell you the price before any work starts."
+                }
+            ],
+            "asideTitle": "Talk to us about {service}",
+            "asideText": "Call, or send a few lines about the job and we reply within one working day.",
+            "othersTitle": "Other services",
+            "allLabel": "All services"
+        },
+        "services": {
+            "electrical-troubleshooting": {
+                "intro": "Lights that flicker, breakers that trip or a socket that stopped working: we find the cause, explain it and fix it properly.",
+                "included": [
+                    "Fault finding with the right test equipment",
+                    "A plain explanation of what went wrong",
+                    "The repair, with a price agreed first",
+                    "A safety check of the circuit before we leave"
+                ],
+                "faq": [
+                    {
+                        "question": "My breaker keeps tripping. Is that dangerous?",
+                        "answer": "It is the breaker doing its job, but it means something is wrong. Unplug what you can and call us; do not keep resetting it."
+                    },
+                    {
+                        "question": "Can you fix it on the first visit?",
+                        "answer": "Most faults, yes. Our vans carry the common parts. If a part has to be ordered, we make the circuit safe first."
+                    }
+                ],
+                "sample": true
+            },
+            "ev-charger-installation": {
+                "intro": "A wall charger at home charges your car overnight, safely and much faster than a normal socket. We check your supply and fit it in a day.",
+                "included": [
+                    "A check that your supply and panel can take the charger",
+                    "Help choosing a charger that suits your car",
+                    "Fitting, with its own protected circuit",
+                    "Testing, paperwork and a quick how-to"
+                ],
+                "faq": [
+                    {
+                        "question": "Do I need a panel upgrade first?",
+                        "answer": "Sometimes. We check on the first visit and tell you before you buy anything."
+                    },
+                    {
+                        "question": "How long does fitting take?",
+                        "answer": "Most home chargers are fitted in half a day to a day."
+                    }
+                ],
+                "sample": true
+            }
+        }
+    },
+    "posts": [
+        {
+            "slug": "five-signs-your-panel-needs-an-upgrade",
+            "front": {
+                "title": "Five signs your electrical panel needs an upgrade",
+                "description": "What to look for before a tired panel becomes a problem, and what an upgrade involves.",
+                "date": "2026-03-04",
+                "tags": [
+                    "Panels",
+                    "Home upgrades"
+                ],
+                "image": "/images/service-upgrades.jpg",
+                "imageAlt": "An electrician tightening a terminal inside an electrical panel",
+                "sample": true
+            },
+            "markdown": "The panel is the box where power comes into the building and is split into circuits. Most last 25 to 40 years.\nHere is how to tell that yours is near the end.\n\n## What to look for\n\nBreakers that trip every week, or every time the kettle and the heater run together. Lights that dim when a large\nappliance starts. A panel that feels warm, smells of burning or buzzes. Fuses instead of breakers. No free slots,\nso every new circuit needs a workaround.\n\n## What an upgrade involves\n\nWe switch the power off for a few hours, fit the new panel, label every circuit and test each one before we\nleave. Most homes are done in a day.\n\nIf you are not sure, ask for a free estimate. We will tell you whether the panel is fine for a few more years."
+        },
+        {
+            "slug": "what-to-expect-when-you-get-an-ev-charger",
+            "front": {
+                "title": "What to expect when you get a home EV charger",
+                "description": "The survey, the fitting day and the paperwork, step by step, so you know what happens before the van arrives.",
+                "date": "2026-06-18",
+                "tags": [
+                    "EV chargers",
+                    "Home upgrades"
+                ],
+                "image": "/images/service-ev-charger.jpg",
+                "imageAlt": "Two charging cables plugged into a wall-mounted car charger",
+                "sample": true
+            },
+            "markdown": "A wall charger fills most car batteries overnight and costs less per mile than a public charger. Fitting one takes\nhalf a day, but a few checks come first.\n\n## Before the fitting\n\nWe look at three things: how much spare capacity your panel has, how far the charger will sit from it, and where\nthe car parks. Photos of the panel and the parking spot are often enough for a fixed quote. If the panel is full or\nold, we say so up front and price both jobs.\n\n## On the day\n\n| Step | Time |\n| --- | --- |\n| Power off, new circuit and breaker fitted | about 1 hour |\n| Cable run from the panel to the wall | 1 to 2 hours |\n| Charger mounted, tested and set up on your phone | about 1 hour |\n\nThe power is off for about an hour. We test the circuit before we leave and show you how to schedule charging for\nthe cheapest hours of your tariff.\n\n## After the fitting\n\nYou get a certificate for the new circuit. Keep it with your house papers: an insurer or a buyer may ask for it."
+        },
+        {
+            "slug": "when-a-tripping-breaker-means-a-call-out",
+            "front": {
+                "title": "When a tripping breaker means you should call us",
+                "description": "Most trips have a simple cause you can fix yourself. Here is how to tell those apart from the ones that need an electrician.",
+                "date": "2026-09-09",
+                "tags": [
+                    "Repairs",
+                    "Safety"
+                ],
+                "image": "/images/service-troubleshooting.jpg",
+                "imageAlt": "An electrician testing a control panel with a multimeter",
+                "sample": true
+            },
+            "markdown": "A breaker that trips is doing its job: it cuts the power before a fault turns into heat. Often the cause is one\nappliance or too many on one circuit. Sometimes it is a fault in the wiring.\n\n## What you can check yourself\n\n1. Unplug everything on the circuit that tripped.\n2. Switch the breaker fully off, then on again.\n3. Plug things back in one at a time. If it trips when one appliance goes back in, that appliance is the problem.\n\n## When to stop and call\n\n- The breaker trips again with nothing plugged in.\n- It will not stay on at all.\n- You smell burning, see scorch marks or hear buzzing at a socket or at the panel.\n- The same circuit trips several times a week.\n\n> Never hold a breaker in the on position or tape it down. If it keeps tripping, it is telling you something.\n\nWe carry the testers to find the fault on the first visit, and we tell you the price before we start any repair."
+        }
+    ]
+}

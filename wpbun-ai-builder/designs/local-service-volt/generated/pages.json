@@ -1,0 +1,155 @@
+{
+    "source": "resources/builder-templates/local-service-volt/files/src/pages",
+    "pages": {
+        "404": {
+            "route": "/404/",
+            "dynamic": false,
+            "sections": []
+        },
+        "about": {
+            "route": "/about/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "Hero",
+                    "key": "about.hero"
+                },
+                {
+                    "component": "Features",
+                    "key": "about.values"
+                },
+                {
+                    "component": "Cta",
+                    "key": "about.cta"
+                }
+            ]
+        },
+        "accessibility": {
+            "route": "/accessibility/",
+            "dynamic": false,
+            "sections": []
+        },
+        "blog/[slug]": {
+            "route": "/blog/[slug]/",
+            "dynamic": true,
+            "sections": [
+                {
+                    "component": "PhotoCta",
+                    "key": "home.banner"
+                }
+            ]
+        },
+        "blog/index": {
+            "route": "/blog/",
+            "dynamic": false,
+            "sections": []
+        },
+        "contact": {
+            "route": "/contact/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "ContactForm",
+                    "key": "contact.form"
+                },
+                {
+                    "component": "Faq",
+                    "key": "contact.faq"
+                }
+            ]
+        },
+        "index": {
+            "route": "/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "PhotoHero",
+                    "key": "home.hero"
+                },
+                {
+                    "component": "LogoRow",
+                    "key": "home.clients"
+                },
+                {
+                    "component": "ServiceSlider",
+                    "key": "home.services",
+                    "id": "services"
+                },
+                {
+                    "component": "PhotoCta",
+                    "key": "home.banner"
+                },
+                {
+                    "component": "WhyUs",
+                    "key": "home.why"
+                },
+                {
+                    "component": "SplitCard",
+                    "key": "home.power",
+                    "id": "no-power"
+                },
+                {
+                    "component": "TabsPanel",
+                    "key": "home.audiences",
+                    "id": "who-we-serve"
+                },
+                {
+                    "component": "ReviewCards",
+                    "key": "home.reviews",
+                    "id": "reviews"
+                }
+            ],
+            "header": "overlay"
+        },
+        "privacy": {
+            "route": "/privacy/",
+            "dynamic": false,
+            "sections": []
+        },
+        "services/[slug]": {
+            "route": "/services/[slug]/",
+            "dynamic": true,
+            "sections": [
+                {
+                    "component": "ServiceHero",
+                    "key": "service.hero"
+                },
+                {
+                    "component": "ServiceInfo",
+                    "key": "service.info"
+                },
+                {
+                    "component": "WhyUs",
+                    "key": "home.why"
+                },
+                {
+                    "component": "DetailBody",
+                    "key": "service.text"
+                },
+                {
+                    "component": "MoreServices",
+                    "key": "service.more"
+                }
+            ]
+        },
+        "services/index": {
+            "route": "/services/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "MoreServices",
+                    "key": "services.list"
+                },
+                {
+                    "component": "PhotoCta",
+                    "key": "home.banner"
+                }
+            ]
+        },
+        "terms": {
+            "route": "/terms/",
+            "dynamic": false,
+            "sections": []
+        }
+    }
+}

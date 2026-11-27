@@ -1,0 +1,143 @@
+/* ------------------------------------------------------------------ a panel of the left card (PagesPanel, SectionsPanel) */
+
+.wea-panel {
+	display: flex;
+	min-height: 0;
+	flex: 1;
+	flex-direction: column;
+}
+
+/* CardHeader. */
+.wea-panel__head {
+	padding: 16px 16px 8px;
+}
+
+.wea-panel__title {
+	color: var(--wea-text);
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 24px;
+	letter-spacing: -0.006em;
+}
+
+.wea-panel__sub {
+	margin-top: 2px;
+	color: var(--wea-muted);
+}
+
+.wea-panel__notice {
+	padding: 0 8px 4px;
+}
+
+.wea-panel__body {
+	min-height: 0;
+	flex: 1;
+	overflow-y: auto;
+	padding: 8px 8px 12px;
+}
+
+.wea-panel__foot {
+	display: flex;
+	flex-shrink: 0;
+	padding: 12px;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wea-panel__foot .wea-btn {
+	flex: 1;
+}
+
+/* A panel that a module fills in itself (SEO): it scrolls as a whole unless the module brings a .wea-panel__body. */
+.wea-panel--module {
+	overflow-y: auto;
+}
+
+/* The head of one page in the Pages panel: back, its name, its state and its menu. */
+.wea-panel__head--page {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 8px 8px;
+}
+
+.wea-panel__head--page .wea-panel__title {
+	min-width: 0;
+	flex: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wea-panel__head--page .wea-badge {
+	height: 20px;
+	padding: 0 6px;
+}
+
+/* MICRO_LABEL: a group of rows. */
+.wpbun-edit-ai .wea-group {
+	margin: 16px 8px 4px;
+	color: var(--wea-muted);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 16px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.wea-rows--pages .wea-row > svg:last-child {
+	color: var(--wea-faint);
+}
+
+.wea-rows--parts > li + li {
+	margin-top: 4px;
+}
+
+/* A section row: its name and, under it, what it holds. */
+.wea-row__text {
+	display: flex;
+	min-width: 0;
+	flex: 1;
+	flex-direction: column;
+}
+
+.wea-row__hint {
+	overflow: hidden;
+	color: var(--wea-muted);
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 16px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+ol.wea-rows > .wea-rowwrap {
+	position: relative;
+	flex-wrap: wrap;
+}
+
+/* The section the preview is showing: a blue line at the edge. The one that was clicked: the tint of a chosen row. */
+ol.wea-rows > .wea-rowwrap.is-inview::before {
+	content: "";
+	position: absolute;
+	top: 8px;
+	bottom: 8px;
+	left: 0;
+	width: 3px;
+	border-radius: 0 3px 3px 0;
+	background: var(--wea-field-focus);
+}
+
+ol.wea-rows > .wea-rowwrap.is-selected,
+ol.wea-rows > .wea-rowwrap.is-selected:hover {
+	background: var(--wea-tint);
+}
+
+ol.wea-rows > .wea-rowwrap.is-selected .wea-row__label {
+	color: var(--wea-link);
+}
+
+.wea-row__more {
+	flex-basis: 100%;
+	padding: 0 16px 12px 48px;
+}
+

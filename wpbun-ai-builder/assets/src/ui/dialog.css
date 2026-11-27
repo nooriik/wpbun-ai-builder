@@ -1,0 +1,96 @@
+/* ------------------------------------------------------------------ Modal */
+
+.wea-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+	background: var(--wea-overlay);
+}
+
+.wea-modal {
+	position: relative;
+	display: flex;
+	width: 100%;
+	max-width: 448px;
+	max-height: 95vh;
+	flex-direction: column;
+	overflow: hidden;
+	border-radius: 12px;
+	background: var(--wea-surface);
+	box-shadow: var(--wea-shadow-dialog);
+}
+
+.wea-modal--wide {
+	max-width: 512px;
+}
+
+.wea-modal__head {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 0 24px;
+	padding: 16px 0;
+	border-bottom: 1px solid var(--wea-line);
+}
+
+.wpbun-edit-ai .wea-modal__title {
+	min-width: 0;
+	color: var(--wea-text);
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 24px;
+	letter-spacing: -0.01em;
+	overflow-wrap: anywhere;
+}
+
+.wea-modal__head .wea-iconbtn {
+	margin-right: -8px;
+}
+
+.wea-modal__body {
+	min-height: 0;
+	flex-grow: 1;
+	overflow-y: auto;
+	padding: 24px;
+}
+
+.wea-modal__text {
+	color: var(--wea-muted);
+}
+
+.wea-modal__content {
+	color: var(--wea-body);
+}
+
+.wea-modal__text + .wea-modal__content {
+	margin-top: 16px;
+}
+
+.wea-modal__label {
+	margin-bottom: 4px;
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wea-changes > li + li {
+	margin-top: 4px;
+}
+
+.wea-modal__foot {
+	display: flex;
+	flex-shrink: 0;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 24px;
+	border-top: 1px solid var(--wea-line);
+	background: var(--wea-subtle);
+}
+

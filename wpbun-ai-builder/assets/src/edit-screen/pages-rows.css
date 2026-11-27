@@ -1,0 +1,111 @@
+/* PagesPanel: one row a page. */
+.wea-rows--pages > li + li {
+	margin-top: 4px;
+}
+
+.wea-rowwrap {
+	display: flex;
+	align-items: center;
+	border-radius: var(--wea-r);
+	color: var(--wea-text);
+	transition: background-color 0.15s ease-out;
+}
+
+.wea-rowwrap:hover {
+	background: var(--wea-hover);
+}
+
+.wea-rowwrap.is-active,
+.wea-rowwrap.is-active:hover {
+	background: var(--wea-tint);
+	color: var(--wea-link);
+}
+
+.wea-row {
+	display: flex;
+	min-width: 0;
+	flex: 1;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 8px;
+	border: 0;
+	border-radius: var(--wea-r);
+	background: none;
+	color: inherit;
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	text-align: left;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.wea-row:hover,
+.wea-row:focus {
+	color: inherit;
+}
+
+.wea-row__label {
+	min-width: 0;
+	flex: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+/* The name of a page comes first: its address gives way when the two do not fit. */
+.wea-rows--pages .wea-row__label {
+	flex: 0 1 auto;
+}
+
+.wea-rows--pages .wea-row__aside {
+	min-width: 0;
+	max-width: none;
+	flex: 1 1 0;
+	text-align: right;
+}
+
+.wea-row__aside {
+	max-width: 45%;
+	flex-shrink: 0;
+	overflow: hidden;
+	color: var(--wea-muted);
+	font-weight: 400;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wea-row__tools {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	padding-right: 4px;
+}
+
+.wea-rowwrap.is-active .wea-iconbtn {
+	color: inherit;
+}
+
+.wea-subrows {
+	margin: 4px 0 0 16px;
+	padding-left: 8px;
+	border-left: 1px solid var(--wea-line);
+}
+
+.wea-subrows > li + li {
+	margin-top: 2px;
+}
+
+.wea-subrows .wea-row {
+	width: 100%;
+	padding: 6px 8px;
+	color: var(--wea-muted);
+	font-weight: 400;
+}
+
+.wea-subrows .wea-row:hover {
+	background: var(--wea-hover);
+	color: var(--wea-text);
+}
+

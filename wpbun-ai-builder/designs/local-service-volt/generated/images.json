@@ -1,0 +1,125 @@
+{
+    "source": "resources/builder-templates/local-service-volt/files/src/assets/images",
+    "images": [
+        {
+            "file": "hero-van.jpg",
+            "src": "/images/hero-van.jpg",
+            "bytes": 240157,
+            "width": 2000,
+            "height": 1250,
+            "sha256": "7a57fcc100056a7d3e9e385ecba4621d54f989c5d7794896383f5d0d2097ede2"
+        },
+        {
+            "file": "home-interior.jpg",
+            "src": "/images/home-interior.jpg",
+            "bytes": 190395,
+            "width": 1300,
+            "height": 1340,
+            "sha256": "f04bb18c5b7bb84de906f050569893e8b479afeb4370bdf91bdefb8bf5576a34"
+        },
+        {
+            "file": "house-evening.jpg",
+            "src": "/images/house-evening.jpg",
+            "bytes": 284357,
+            "width": 1300,
+            "height": 1340,
+            "sha256": "2009c6f8c6a5981e7418b21b87275eb3c4b5a7384b03f375a6edfcd1b85d4cb8"
+        },
+        {
+            "file": "kitchen-island.jpg",
+            "src": "/images/kitchen-island.jpg",
+            "bytes": 118011,
+            "width": 1300,
+            "height": 1160,
+            "sha256": "cdeb239c9eed8f51440db106022a15d06e2ed53a892a0deee81e2e0e0c346c5d"
+        },
+        {
+            "file": "kitchen-lighting.jpg",
+            "src": "/images/kitchen-lighting.jpg",
+            "bytes": 212525,
+            "width": 1400,
+            "height": 1270,
+            "sha256": "41313e7a207bc52651cd5e9da2e676219854b625ba0bfbffe6519621ad025939"
+        },
+        {
+            "file": "service-ev-charger.jpg",
+            "src": "/images/service-ev-charger.jpg",
+            "bytes": 157590,
+            "width": 1280,
+            "height": 1280,
+            "sha256": "c3c3ca55eec68b2b194e5a8fbac69645a3db9a54b5150e42126f9ff26dce3aec"
+        },
+        {
+            "file": "service-lighting.jpg",
+            "src": "/images/service-lighting.jpg",
+            "bytes": 157562,
+            "width": 1280,
+            "height": 1280,
+            "sha256": "2249950b6560fd5806037a435237cae0d06edbde36c4cd04fdc6cbc47b69229e"
+        },
+        {
+            "file": "service-safety.jpg",
+            "src": "/images/service-safety.jpg",
+            "bytes": 213397,
+            "width": 1280,
+            "height": 1280,
+            "sha256": "3c5e7c8b6533b2f6287fa50778f0a40c43a4e19e60450cb37599b47af76612c6"
+        },
+        {
+            "file": "service-smart-home.jpg",
+            "src": "/images/service-smart-home.jpg",
+            "bytes": 51771,
+            "width": 1280,
+            "height": 1280,
+            "sha256": "189726e5d0efd78581c225971e03c5699733ed60fa2f9f23b597fd352d8f79fc"
+        },
+        {
+            "file": "service-troubleshooting.jpg",
+            "src": "/images/service-troubleshooting.jpg",
+            "bytes": 252648,
+            "width": 1280,
+            "height": 1280,
+            "sha256": "ac54189abc3619202edc554acfe6d8c4c13592d1b91ef5dfa469a284ab88248d"
+        },
+        {
+            "file": "service-upgrades.jpg",
+            "src": "/images/service-upgrades.jpg",
+            "bytes": 143333,
+            "width": 1280,
+            "height": 1280,
+            "sha256": "983a325a48f50c0a178bb7f70b65f7890329f9349c1af3408d5fe75f686d1784"
+        },
+        {
+            "file": "shop-front.jpg",
+            "src": "/images/shop-front.jpg",
+            "bytes": 215584,
+            "width": 1300,
+            "height": 1340,
+            "sha256": "edf9ab2af93cff413ac759b82084fed04e840848584dd5c707e0a4081626f75a"
+        },
+        {
+            "file": "team-cable.jpg",
+            "src": "/images/team-cable.jpg",
+            "bytes": 80422,
+            "width": 800,
+            "height": 800,
+            "sha256": "cb6bb1a31af05845be17ec67fd47ea7a4da19273cdf479f782351cf38865ccbc"
+        },
+        {
+            "file": "team-smiling.jpg",
+            "src": "/images/team-smiling.jpg",
+            "bytes": 60837,
+            "width": 800,
+            "height": 800,
+            "sha256": "e2ef1dd8f9415754887a78225e28f0f7bc6173bb627b549794d62d0e9b0c8a44"
+        },
+        {
+            "file": "team-wiring.jpg",
+            "src": "/images/team-wiring.jpg",
+            "bytes": 45466,
+            "width": 800,
+            "height": 800,
+            "sha256": "e2c0455bd4482f77fcb325f8e0227821f14236a383427c0630897b062d8d02bd"
+        }
+    ]
+}

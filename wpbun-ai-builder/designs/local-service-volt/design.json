@@ -1,0 +1,1228 @@
+{
+    "format": 1,
+    "slug": "local-service-volt",
+    "name": "Local service: Volt",
+    "version": "1.0.7",
+    "min_plugin": "0.2.0",
+    "changelog": [
+        {
+            "version": "1.0.7",
+            "note": "On the Sitemap page the towns of a region stand in columns under it, and a region without town pages is a plain link. Every new site gets a Sitemap page, so the footer links to it."
+        },
+        {
+            "version": "1.0.6",
+            "note": "The Sitemap section shows sample text in the section library."
+        },
+        {
+            "version": "1.0.5",
+            "note": "A Sitemap section that lists every page of the website in groups and follows your pages by itself. Once the site has a Sitemap page or area pages, the footer shows the pages in groups, with the towns of a region under it, and no place is named twice."
+        },
+        {
+            "version": "1.0.4",
+            "note": "A build without AI: the contact page's heading is \"Get in touch\", not the sample's \"Request service\", and its other sample headings and sentences are plain wording now. A service's name reads as part of the sentence in headings (\"Need emergency leak repairs?\", \"When to call about boiler servicing\"); a name that starts with an abbreviation keeps its capitals."
+        },
+        {
+            "version": "1.0.3",
+            "note": "A build without AI no longer keeps the sample's button labels: \"Schedule Now\" and \"Request Service\" become a plain ask from your description (\"Ask for a quote\" or \"Get in touch\"), in the header too."
+        },
+        {
+            "version": "1.0.2",
+            "note": "Service pages of their own: signs to look for, what happens on a visit, what changes the price, five questions, the places and opening hours, and a closing call, instead of the home page's why-us block. Every heading is written for the business. The menu is made from the built pages, with the service pages in a Services dropdown, and follows pages added, renamed or removed; a new Areas we cover page lists the towns served; the footer's links are the menu's. The footer's bottom row sits on one line and stacks on phones, with no blank bands between sections. The contact page has a contact form: messages are emailed and kept under Messages."
+        },
+        {
+            "version": "1.0.1",
+            "note": "The home page headline no longer says a word twice, and the footer uses the whole width when there is no certification."
+        },
+        {
+            "version": "1.0.0",
+            "note": "First version in the WPBun template repository."
+        }
+    ],
+    "kind": "Local service",
+    "tags": ["electrician", "plumber", "trades", "local business", "call-out"],
+    "roles": {
+        "link_row": ["wpbun-volt-links"],
+        "old_crumbs": ["wpbun-volt-links"],
+        "questions": ["wpbun-volt-faq", "wpbun-volt-questions"]
+    },
+    "summary": "A bold home page for a local trade: photo hero, services row, reviews and a call button.",
+    "best_for": "Electricians, plumbers and other local trades",
+    "preview": "preview.jpg",
+    "source": "resources/builder-templates/local-service-volt",
+    "requires": {
+        "wordpress": "6.6",
+        "theme": "hello-wpbun"
+    },
+    "fonts": [
+        {
+            "family": "Inter Variable",
+            "licence": "fonts/inter-OFL.txt",
+            "source": "@fontsource-variable/inter 5.3.0 (the package the Astro design imports), SIL Open Font License 1.1",
+            "faces": [
+                {
+                    "file": "fonts/inter-latin-wght-normal.woff2",
+                    "weight": "100 900",
+                    "style": "normal",
+                    "subset": "latin",
+                    "unicode_range": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+                },
+                {
+                    "file": "fonts/inter-latin-ext-wght-normal.woff2",
+                    "weight": "100 900",
+                    "style": "normal",
+                    "subset": "latin-ext",
+                    "unicode_range": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+                }
+            ]
+        }
+    ],
+    "theme_json": {
+        "settings": {
+            "typography": {
+                "fluid": false
+            }
+        },
+        "styles": {
+            "typography": {
+                "fontSize": "15px",
+                "lineHeight": "1.6"
+            },
+            "elements": {
+                "heading": {
+                    "typography": {
+                        "fontWeight": "600",
+                        "lineHeight": "1.08",
+                        "letterSpacing": "-0.035em"
+                    }
+                },
+                "button": {
+                    "typography": {
+                        "fontSize": "0.875rem",
+                        "fontWeight": "600"
+                    },
+                    "spacing": {
+                        "padding": {
+                            "top": "12px",
+                            "bottom": "12px",
+                            "left": "22px",
+                            "right": "22px"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "tailwind": {
+        "entry": "tailwind.css",
+        "output": "design.css",
+        "patterns": [
+            "photo-hero", "logo-row", "service-slider", "photo-cta", "why-us", "split-card", "tabs-panel", "review-cards",
+            "page-hero", "features", "cta", "contact-form", "faq", "service-hero", "service-info", "service-grid",
+            "header", "footer", "placeholder-page",
+            "hero-centred", "hero-split", "page-header", "benefit-cards", "benefit-row", "process-steps", "price-list",
+            "pricing-plans", "stats-row", "testimonial-grid", "testimonial-single", "badge-row", "team-grid", "before-after",
+            "gallery-grid", "gallery-mosaic", "cta-split", "cta-photo", "emergency-strip", "lead-prompt", "text-image",
+            "long-text", "faq-list", "post-list", "empty-state", "contact-cards", "opening-hours", "service-area",
+            "listing-grid", "listing-list", "listing-featured", "search-box", "pillar-contents", "pillar-back",
+            "carousel-quotes", "carousel-logos", "carousel-photos", "carousel-cards", "sitemap"
+        ],
+        "safelist": [ "h-20", "mt-3", "max-xl:ml-auto", "max-xl:-ml-2", "border-b", "pb-[var(--space-6)]", "pr-[var(--space-3)]", "lg:grid-cols-3", "lg:grid-cols-2",
+            "py-[clamp(72px,10vw,144px)]", "lg:grid-cols-[minmax(0,1fr)_minmax(0,49%)]", "gap-y-[var(--space-5)]", "lg:self-start", "py-[var(--space-4)]",
+            "lg:py-[var(--space-4)]", "max-w-[920px]", "lg:h-[560px]", "lg:grid-rows-2", "col-span-2",
+            "lg:aspect-auto", "lg:h-full", "lg:items-center", "lg:py-[var(--space-5)]", "lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)]",
+            "self-center", "max-w-[820px]"
+        ],
+        "view": "view.js"
+    },
+    "components": {
+        "PhotoHero": "photo-hero",
+        "LogoRow": "logo-row",
+        "ServiceSlider": "service-slider",
+        "PhotoCta": "photo-cta",
+        "WhyUs": "why-us",
+        "SplitCard": "split-card",
+        "TabsPanel": "tabs-panel",
+        "ReviewCards": "review-cards",
+        "Hero": "page-hero",
+        "Features": "features",
+        "Cta": "cta",
+        "ContactForm": "contact-form",
+        "Faq": "faq",
+        "ServiceHero": "service-hero",
+        "ServiceInfo": "service-info",
+        "MoreServices": "service-grid",
+        "DetailBody": null,
+        "ServiceSigns": "benefit-cards",
+        "ServiceSteps": "process-steps",
+        "ServiceCta": "cta",
+        "ServiceArea": "service-area"
+    },
+    "patterns": {
+        "photo-hero": {
+            "title": "Photo hero",
+            "key": "hero",
+            "category": "heroes",
+            "description": "A full-width photo with the headline, a sentence, the main button and a rating badge. The site header sits on the photo.",
+            "keywords": [ "hero", "header", "photo", "banner" ],
+            "suits": [ "home" ],
+            "content": "{title, text, photo, primary, badge?: {rating, label}}",
+            "texts": { "title": 80, "text": 240, "primary.label": 30, "badge.rating": 12, "badge.label": 30 },
+            "images": { "photo": "16:9" }
+        },
+        "logo-row": {
+            "title": "Trusted by",
+            "key": "clients",
+            "category": "proof",
+            "description": "One line of words over a row of customer or partner names.",
+            "keywords": [ "logos", "clients", "partners", "brands" ],
+            "suits": [ "home", "about" ],
+            "content": "{title, logos: [{name}]}",
+            "texts": { "title": 80, "logos.*.name": 24 },
+            "lists": { "logos": [3, 7] }
+        },
+        "service-slider": {
+            "title": "Services row",
+            "key": "services",
+            "category": "services",
+            "description": "A sliding row of service cards with photos. One card is open and shows its button.",
+            "keywords": [ "services", "slider", "carousel", "cards" ],
+            "suits": [ "home" ],
+            "content": "{title, cta, more, services: [{title, photo, slug?, href?}]}",
+            "texts": { "title": 80, "services.*.title": 40, "more.label": 30 },
+            "lists": { "services": [3, 8] },
+            "images": { "services.*.photo": "3:4" }
+        },
+        "photo-cta": {
+            "title": "Call to action with photos",
+            "key": "banner",
+            "category": "cta",
+            "description": "The blue banner: a short headline with highlighted words, the main button, the phone and three round photos.",
+            "keywords": [ "call to action", "banner", "phone", "cta" ],
+            "suits": [ "home", "services", "blog" ],
+            "content": "{title: [{text, highlight?, break?}], primary, photos: [photo, photo, photo]}",
+            "texts": { "title": 40, "primary.label": 30 },
+            "lists": { "photos": [3, 3] },
+            "images": { "photos.*": "1:1" },
+            "decorative": [ "photos.*" ],
+            "site": [ "phone", "phoneLabel" ]
+        },
+        "why-us": {
+            "title": "Why choose us",
+            "key": "why",
+            "category": "services",
+            "description": "Three ticked reasons and a button beside a large photo.",
+            "keywords": [ "reasons", "benefits", "why us", "checklist" ],
+            "suits": [ "home", "about", "service" ],
+            "content": "{eyebrow, title, points: [{lead, text}], button, photo}",
+            "texts": { "eyebrow": 40, "title": 80, "button.label": 30 },
+            "lists": { "points": [2, 5] },
+            "images": { "photo": "11:10" }
+        },
+        "split-card": {
+            "title": "Split card",
+            "key": "power",
+            "category": "content",
+            "description": "A light grey card in two halves: a photo with a small promise on it, and a heading, two paragraphs and a button.",
+            "keywords": [ "about", "text", "photo", "promise" ],
+            "suits": [ "home", "about" ],
+            "content": "{eyebrow, title, paragraphs: [text], button, photo, badge?: {line1, line2}}",
+            "texts": { "eyebrow": 40, "title": 80, "paragraphs.*": 500, "button.label": 30 },
+            "lists": { "paragraphs": [1, 3] },
+            "images": { "photo": "1:1" }
+        },
+        "tabs-panel": {
+            "title": "Tabs",
+            "key": "audiences",
+            "category": "content",
+            "description": "Tabs for two to four groups of customers: a title, two paragraphs and a photo for each.",
+            "keywords": [ "tabs", "audiences", "homes", "businesses" ],
+            "suits": [ "home" ],
+            "content": "{tabs: [{label, title, paragraphs: [text], photo}]}",
+            "texts": { "tabs.*.label": 24, "tabs.*.title": 60, "tabs.*.paragraphs.*": 500 },
+            "lists": { "tabs": [2, 4], "tabs.*.paragraphs": [1, 3] },
+            "images": { "tabs.*.photo": "1:1" }
+        },
+        "review-cards": {
+            "title": "Reviews",
+            "key": "reviews",
+            "category": "proof",
+            "description": "Customer reviews with stars on the deep blue block, in a row that scrolls.",
+            "keywords": [ "reviews", "testimonials", "stars", "ratings" ],
+            "suits": [ "home", "about" ],
+            "content": "{eyebrow, title, reviews: [{name, when, rating, text}]}",
+            "texts": { "eyebrow": 40, "title": 80, "reviews.*.text": 300 },
+            "lists": { "reviews": [3, 8] },
+            "options": { "reviews.*.rating": [1, 2, 3, 4, 5] }
+        },
+        "page-hero": {
+            "title": "Page title",
+            "key": "page-title",
+            "category": "heroes",
+            "description": "The top of an inner page: a small line, the page title, a sentence and one or two buttons.",
+            "keywords": [ "title", "header", "intro", "page" ],
+            "suits": [ "about", "services", "contact", "landing" ],
+            "content": "{eyebrow?, title, text, primary, secondary?}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "primary.label": 30 }
+        },
+        "features": {
+            "title": "Short points",
+            "key": "values",
+            "category": "services",
+            "description": "Two to four numbered cards under a heading, each a title and a sentence.",
+            "keywords": [ "features", "values", "points", "cards" ],
+            "suits": [ "about", "home", "service" ],
+            "content": "{title, intro?, items: [{title, text}]}",
+            "texts": { "title": 80, "items.*.title": 60, "items.*.text": 240 },
+            "lists": { "items": [2, 4] }
+        },
+        "cta": {
+            "title": "Closing call to action",
+            "key": "cta",
+            "category": "cta",
+            "description": "A dark rounded panel with a heading, a sentence and one button, centred.",
+            "keywords": [ "call to action", "closing", "button", "cta" ],
+            "suits": [ "about", "services", "service", "landing" ],
+            "content": "{title, text, button}",
+            "texts": { "title": 80, "text": 240, "button.label": 30 }
+        },
+        "contact-form": {
+            "title": "Contact form",
+            "key": "form",
+            "category": "contact",
+            "description": "The top of the contact page: the page title and cards with the address, hours, phone and email beside a contact form. Messages are emailed to you and kept under Messages.",
+            "keywords": [ "contact", "form", "message", "phone", "email", "address" ],
+            "suits": [ "contact" ],
+            "content": "{eyebrow?, title, intro?, level?: 2, submitLabel?, successNote?, privacyNote?, labels?: {name, email, phone, place, topic, message}, directionsLabel?}",
+            "texts": { "title": 80, "intro": 240 },
+            "options": { "level": [1, 2] },
+            "site": [ "phone", "email", "address", "hours" ]
+        },
+        "faq": {
+            "title": "Questions",
+            "key": "faq",
+            "category": "content",
+            "description": "Questions that open on click, as cards beside a heading.",
+            "keywords": [ "faq", "questions", "answers", "help" ],
+            "suits": [ "contact", "service", "home", "about" ],
+            "content": "{title, items: [{question, answer}]}",
+            "texts": { "title": 80 },
+            "lists": { "items": [3, 10] }
+        },
+        "service-hero": {
+            "title": "Service title",
+            "key": "service-hero",
+            "category": "heroes",
+            "description": "The top of one service's page: its photo, the path back, the title, a short intro, the main button and the phone.",
+            "keywords": [ "service", "hero", "photo", "title" ],
+            "suits": [ "service" ],
+            "content": "{eyebrow, title, text, photo, primary, back: {label, href}}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "primary.label": 30 },
+            "images": { "photo": "16:9" },
+            "site": [ "phone", "phoneLabel" ]
+        },
+        "service-info": {
+            "title": "About one service",
+            "key": "info",
+            "category": "services",
+            "description": "The body of a service page: what the job includes or what changes its price, the questions customers ask, and a dark card with the places, hours and phone.",
+            "keywords": [ "service", "included", "questions", "details" ],
+            "suits": [ "service" ],
+            "content": "{includedTitle, included: [text], faqTitle, faq: [{question, answer}], asideTitle, asideText, hoursLabel?, button?}",
+            "texts": { "includedTitle": 80, "faqTitle": 80, "asideTitle": 80, "asideText": 240 },
+            "lists": { "included": [3, 8], "faq": [0, 8] },
+            "site": [ "phone", "phoneLabel", "hours" ]
+        },
+        "service-grid": {
+            "title": "Services grid",
+            "key": "list",
+            "category": "services",
+            "description": "A grid of service cards with photos. Each card is a link to the page of its service.",
+            "keywords": [ "services", "grid", "cards", "links" ],
+            "suits": [ "services", "service", "home" ],
+            "content": "{title, eyebrow?, intro?, level?: 1, services: [{title, photo, slug?, href?}], details?: {slug: {intro}}, exclude?: slug, all?: {label, href}}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "all.label": 30 },
+            "lists": { "services": [3, 9] },
+            "images": { "services.*.photo": "4:5" },
+            "options": { "level": [1, 2] }
+        },
+        "header": { "title": "Header", "part": "header" },
+        "footer": { "title": "Footer", "part": "footer" },
+        "placeholder-page": {
+            "title": "Page to write yourself",
+            "placeholder": true,
+            "key": "page",
+            "category": "content",
+            "description": "A page for you to write, such as a privacy policy: a title, a note that it is a placeholder, and headings that say what to put under them.",
+            "keywords": [ "privacy", "terms", "legal", "placeholder" ],
+            "suits": [ "legal" ],
+            "content": "{title, notice, sections: [{title, text}]}",
+            "texts": { "title": 80, "notice": 300, "sections.*.title": 60, "sections.*.text": 300 },
+            "lists": { "sections": [1, 12] }
+        },
+        "hero-centred": {
+            "title": "Centred hero",
+            "key": "hero-centred",
+            "category": "heroes",
+            "description": "A hero without a photo: the headline, a sentence, two buttons and the phone, centred on the dark panel.",
+            "keywords": [ "hero", "header", "centred", "dark" ],
+            "suits": [ "home", "landing", "services" ],
+            "content": "{eyebrow?, title, text?, primary, secondary?}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "primary.label": 30, "secondary.label": 30 },
+            "site": [ "phone", "phoneLabel" ]
+        },
+        "hero-split": {
+            "title": "Hero with photo",
+            "key": "hero-split",
+            "category": "heroes",
+            "description": "A hero in two halves: the headline, three ticked points and the buttons on one side, a photo on the other.",
+            "keywords": [ "hero", "header", "photo", "split" ],
+            "suits": [ "home", "landing", "service" ],
+            "content": "{eyebrow?, title, text?, points?: [text], primary, photo}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "primary.label": 30 },
+            "lists": { "points": [0, 4] },
+            "images": { "photo": "1:1" },
+            "site": [ "phone", "phoneLabel" ]
+        },
+        "sitemap": {
+            "title": "Sitemap",
+            "key": "sitemap",
+            "category": "lists",
+            "description": "Every page of the website in groups: the main pages, the services, the areas. The list follows your pages by itself.",
+            "keywords": [ "sitemap", "pages", "all pages", "index" ],
+            "suits": [ "landing" ],
+            "content": "{text?}",
+            "texts": { "text": 240 }
+        },
+        "page-header": {
+            "title": "Page header",
+            "key": "page-header",
+            "category": "heroes",
+            "description": "A short page header on the deep blue block: a small line, the page title and one sentence.",
+            "keywords": [ "title", "header", "page", "simple" ],
+            "suits": [ "about", "services", "contact", "blog", "legal" ],
+            "content": "{eyebrow?, title, text?, crumbs?: true}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240 }
+        },
+        "benefit-cards": {
+            "title": "Benefits with icons",
+            "key": "benefits",
+            "category": "services",
+            "description": "Three reasons as light grey cards, each with a round icon, a title and a sentence.",
+            "keywords": [ "benefits", "features", "icons", "reasons" ],
+            "suits": [ "home", "about", "service", "landing" ],
+            "content": "{eyebrow?, title, intro?, items: [{icon?: bolt|shield|check|clock|pin|phone|mail|star, title, text}]}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "items.*.title": 60, "items.*.text": 240 },
+            "lists": { "items": [3, 6] },
+            "options": { "items.*.icon": ["bolt", "shield", "check", "clock", "pin", "phone", "mail", "star"] }
+        },
+        "benefit-row": {
+            "title": "Four short points",
+            "key": "points",
+            "category": "services",
+            "description": "Four short points in a row under a centred heading, each with a round icon.",
+            "keywords": [ "features", "points", "icons", "four columns" ],
+            "suits": [ "home", "about", "service", "landing" ],
+            "content": "{eyebrow?, title, items: [{icon?: bolt|shield|check|clock|pin|phone|mail|star, title, text}]}",
+            "texts": { "eyebrow": 40, "title": 80, "items.*.title": 60, "items.*.text": 240 },
+            "lists": { "items": [4, 8] },
+            "options": { "items.*.icon": ["bolt", "shield", "check", "clock", "pin", "phone", "mail", "star"] }
+        },
+        "process-steps": {
+            "title": "Numbered steps",
+            "key": "steps",
+            "category": "services",
+            "description": "How the work goes: three or four numbered steps beside a heading and a button, on the light grey block.",
+            "keywords": [ "process", "steps", "how it works", "numbered" ],
+            "suits": [ "home", "service", "about", "landing" ],
+            "content": "{eyebrow?, title, intro?, button?, items: [{title, text}]}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "button.label": 30, "items.*.title": 60, "items.*.text": 240 },
+            "lists": { "items": [3, 5] }
+        },
+        "price-list": {
+            "title": "Price list",
+            "key": "prices",
+            "category": "services",
+            "description": "A heading beside a card with one row per service: its name, a short note and the price.",
+            "keywords": [ "prices", "price list", "rates", "costs" ],
+            "suits": [ "services", "service", "home" ],
+            "content": "{eyebrow?, title, intro?, items: [{name, note?, price}], small?}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "items.*.name": 60, "items.*.note": 160, "items.*.price": 24, "small": 200 },
+            "lists": { "items": [3, 10] }
+        },
+        "pricing-plans": {
+            "title": "Plans",
+            "key": "plans",
+            "category": "services",
+            "description": "Three plans side by side, each with a price, what it includes and a button. One plan is the dark, highlighted card.",
+            "keywords": [ "pricing", "plans", "packages", "table" ],
+            "suits": [ "services", "service", "landing" ],
+            "content": "{eyebrow?, title, intro?, plans: [{name, text?, price, period?, features: [text], button, badge?, highlight?: true}]}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "plans.*.name": 60, "plans.*.text": 240, "plans.*.price": 24, "plans.*.period": 24, "plans.*.button.label": 30, "plans.*.badge": 24 },
+            "lists": { "plans": [2, 3], "plans.*.features": [2, 6] },
+            "options": { "plans.*.highlight": [true, false] },
+            "variants": {
+                "two-plans": { "title": "Two plans", "description": "Two plans side by side. One is the dark, highlighted card.", "content": {"plans": [{"name": "First plan", "text": "Who this plan is for.", "price": "Your price", "period": "per visit", "features": ["Something this plan includes", "Something this plan includes", "Something this plan includes"], "button": {"label": "Ask about this plan", "href": "/contact/"}},{"name": "Second plan", "text": "Who this plan is for.", "price": "Your price", "period": "per visit", "badge": "Your pick", "highlight": true, "features": ["Something this plan includes", "Something this plan includes", "Something this plan includes", "Something this plan includes"], "button": {"label": "Ask about this plan", "href": "/contact/"}}]} }
+            }
+        },
+        "stats-row": {
+            "title": "Figures",
+            "key": "figures",
+            "category": "proof",
+            "description": "Up to four large numbers on the dark block, each with a line that says what it counts.",
+            "keywords": [ "stats", "numbers", "figures", "counters" ],
+            "suits": [ "home", "about", "landing" ],
+            "content": "{title?, items: [{value, label}]}",
+            "texts": { "title": 80, "items.*.value": 8, "items.*.label": 60 },
+            "lists": { "items": [2, 4] }
+        },
+        "testimonial-grid": {
+            "title": "Customer quotes",
+            "key": "quotes",
+            "category": "proof",
+            "description": "Three customer quotes as cards, each with the customer's name and one line about them.",
+            "keywords": [ "testimonials", "reviews", "quotes", "customers" ],
+            "suits": [ "home", "about", "service", "landing" ],
+            "content": "{eyebrow?, title, items: [{quote, name, detail?}]}",
+            "texts": { "eyebrow": 40, "title": 80, "items.*.quote": 320, "items.*.name": 60, "items.*.detail": 60 },
+            "lists": { "items": [2, 6] }
+        },
+        "testimonial-single": {
+            "title": "One large quote",
+            "key": "quote",
+            "category": "proof",
+            "description": "One customer quote in large letters, centred on the deep blue block.",
+            "keywords": [ "testimonial", "quote", "review", "customer" ],
+            "suits": [ "home", "about", "service", "landing" ],
+            "content": "{quote, name, detail?}",
+            "texts": { "quote": 320, "name": 60, "detail": 60 }
+        },
+        "badge-row": {
+            "title": "Accreditations",
+            "key": "badges",
+            "category": "proof",
+            "description": "A row of four small cards for licences, insurance, memberships and guarantees.",
+            "keywords": [ "accreditations", "licences", "badges", "trust" ],
+            "suits": [ "home", "about", "service" ],
+            "content": "{title?, items: [{icon?: shield|bolt|check|star, label, name}]}",
+            "texts": { "title": 80, "items.*.label": 30, "items.*.name": 60 },
+            "lists": { "items": [2, 4] },
+            "options": { "items.*.icon": ["shield", "bolt", "check", "star"] }
+        },
+        "team-grid": {
+            "title": "Team",
+            "key": "team",
+            "category": "proof",
+            "description": "The people of the business: a card each with a photo, a name, a role and a line.",
+            "keywords": [ "team", "people", "staff", "about" ],
+            "suits": [ "about", "home" ],
+            "content": "{eyebrow?, title, intro?, items: [{photo, name, role?, text?}]}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "items.*.name": 60, "items.*.role": 60, "items.*.text": 240 },
+            "lists": { "items": [2, 8] },
+            "images": { "items.*.photo": "4:3" }
+        },
+        "before-after": {
+            "title": "Before and after",
+            "key": "before-after",
+            "category": "photos",
+            "description": "One job in two photos side by side, labelled Before and After, with a line about the job.",
+            "keywords": [ "before", "after", "photos", "results" ],
+            "suits": [ "home", "service", "about" ],
+            "content": "{eyebrow?, title, intro?, before: {label, photo}, after: {label, photo}, caption?}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "before.label": 30, "after.label": 30, "caption": 160 },
+            "images": { "before.photo": "4:3", "after.photo": "4:3" }
+        },
+        "gallery-grid": {
+            "title": "Photo grid",
+            "key": "gallery",
+            "category": "photos",
+            "description": "Six photos of your work in an even grid under a heading.",
+            "keywords": [ "gallery", "photos", "portfolio", "grid" ],
+            "suits": [ "home", "about", "service", "services" ],
+            "content": "{eyebrow?, title?, intro?, photos: [photo]}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240 },
+            "lists": { "photos": [3, 12] },
+            "images": { "photos.*": "4:3" }
+        },
+        "gallery-mosaic": {
+            "title": "Photo mosaic",
+            "key": "mosaic",
+            "category": "photos",
+            "description": "Five photos of your work: one large photo beside four smaller ones.",
+            "keywords": [ "gallery", "photos", "mosaic", "masonry" ],
+            "suits": [ "home", "about", "service" ],
+            "content": "{eyebrow?, title?, intro?, photos: [photo] (five)}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240 },
+            "lists": { "photos": [5, 5] },
+            "images": { "photos.*": "4:3" }
+        },
+        "cta-split": {
+            "title": "Call to action strip",
+            "key": "cta-strip",
+            "category": "cta",
+            "description": "One light grey strip: a short heading and a sentence on the left, the main button and the phone on the right.",
+            "keywords": [ "call to action", "strip", "button", "cta" ],
+            "suits": [ "home", "about", "services", "service", "blog" ],
+            "content": "{title, text?, primary}",
+            "texts": { "title": 80, "text": 240, "primary.label": 30 },
+            "site": [ "phone", "phoneLabel" ]
+        },
+        "cta-photo": {
+            "title": "Call to action on a photo",
+            "key": "cta-photo",
+            "category": "cta",
+            "description": "A heading, a sentence, the main button and the phone on a darkened photo.",
+            "keywords": [ "call to action", "photo", "banner", "cta" ],
+            "suits": [ "home", "about", "services", "service", "landing" ],
+            "content": "{eyebrow?, title, text?, primary, photo}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "primary.label": 30 },
+            "images": { "photo": "16:9" },
+            "decorative": [ "photo" ],
+            "site": [ "phone", "phoneLabel" ]
+        },
+        "emergency-strip": {
+            "title": "Emergency strip",
+            "key": "emergency",
+            "category": "cta",
+            "description": "A yellow strip for urgent jobs: one line that says who to call, and a button with your phone number.",
+            "keywords": [ "emergency", "urgent", "call now", "phone" ],
+            "suits": [ "home", "service", "services", "contact" ],
+            "content": "{title, text?, call?: \"Call\", button?: {label, href}}",
+            "texts": { "title": 80, "text": 240 },
+            "site": [ "phone" ]
+        },
+        "lead-prompt": {
+            "title": "Ask for a quote by email",
+            "key": "write",
+            "category": "cta",
+            "description": "An invitation to write, without a form: what to put in the message, and a button that opens an email to you.",
+            "keywords": [ "quote", "email", "enquiry", "newsletter" ],
+            "suits": [ "home", "service", "services", "contact", "landing" ],
+            "content": "{eyebrow?, title, text?, listTitle?, points?: [text], button: {label, href?}}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "listTitle": 60, "button.label": 30 },
+            "lists": { "points": [0, 5] },
+            "site": [ "email" ]
+        },
+        "text-image": {
+            "title": "Text with photo on the right",
+            "key": "story",
+            "category": "content",
+            "description": "A heading, two paragraphs and a button with a photo on the right.",
+            "keywords": [ "text", "photo", "about", "story" ],
+            "suits": [ "home", "about", "service", "landing" ],
+            "content": "{eyebrow?, title, paragraphs: [text], button?, photo, side?: \"right\"|\"left\"}",
+            "texts": { "eyebrow": 40, "title": 80, "paragraphs.*": 500, "button.label": 30 },
+            "lists": { "paragraphs": [1, 4] },
+            "images": { "photo": "11:10" },
+            "options": { "side": ["right", "left"] },
+            "variants": {
+                "photo-left": { "title": "Text with photo on the left", "description": "A heading, two paragraphs and a button with a photo on the left.", "content": {"side": "left"} }
+            }
+        },
+        "long-text": {
+            "title": "Long text",
+            "key": "article",
+            "category": "content",
+            "description": "A long text in one narrow column, for a guide, an article or a policy: headings, paragraphs and lists.",
+            "keywords": [ "article", "text", "legal", "guide" ],
+            "suits": [ "legal", "about", "blog", "service" ],
+            "content": "{eyebrow?, title, intro?, level?: 2, sections: [{title?, paragraphs: [text], points?: [text]}]}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "sections.*.title": 60, "sections.*.paragraphs.*": 500 },
+            "lists": { "sections": [1, 12], "sections.*.paragraphs": [1, 6], "sections.*.points": [0, 8] },
+            "options": { "level": [1, 2] }
+        },
+        "faq-list": {
+            "title": "Questions in one column",
+            "key": "questions",
+            "category": "content",
+            "description": "Questions and answers in one centred column. Each question opens on click.",
+            "keywords": [ "faq", "questions", "answers", "accordion" ],
+            "suits": [ "home", "service", "services", "contact", "about" ],
+            "content": "{eyebrow?, title, intro?, items: [{question, answer}], more?: {label, href}}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240, "more.label": 30 },
+            "lists": { "items": [3, 12] }
+        },
+        "post-list": {
+            "title": "Latest posts",
+            "key": "posts",
+            "category": "content",
+            "description": "Your three newest blog posts as cards. WordPress fills them in.",
+            "keywords": [ "blog", "posts", "news", "articles" ],
+            "suits": [ "home", "blog", "about" ],
+            "content": "{eyebrow?, title, intro?, count?: 3, empty?, all?: {label, href}}",
+            "texts": { "eyebrow": 40, "title": 80, "intro": 240 },
+            "options": { "count": [2, 3, 6] }
+        },
+        "empty-state": {
+            "title": "Page not found",
+            "key": "not-found",
+            "category": "content",
+            "description": "For a page with nothing to show, such as \"page not found\": a heading, a sentence and two buttons.",
+            "keywords": [ "404", "not found", "empty", "error" ],
+            "suits": [ "404" ],
+            "content": "{code?, title, text?, level?: 2, primary, secondary?}",
+            "texts": { "code": 20, "title": 80, "text": 240, "primary.label": 30, "secondary.label": 30 },
+            "options": { "level": [1, 2] }
+        },
+        "contact-cards": {
+            "title": "Contact details on dark",
+            "key": "reach",
+            "category": "contact",
+            "description": "A heading and a button beside cards with your phone, email, address and hours, on the dark block.",
+            "keywords": [ "contact", "phone", "email", "address" ],
+            "suits": [ "home", "about", "service", "services" ],
+            "content": "{eyebrow?, title, text?, button?, labels?: {phone, email, address, hours}}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "button.label": 30, "labels.phone": 24, "labels.email": 24, "labels.address": 24, "labels.hours": 24 },
+            "site": [ "phone", "email", "address", "hours" ]
+        },
+        "opening-hours": {
+            "title": "Opening hours",
+            "key": "hours",
+            "category": "contact",
+            "description": "Your opening hours as rows, days on the left and times on the right, beside a heading.",
+            "keywords": [ "hours", "opening times", "open", "closed" ],
+            "suits": [ "contact", "home", "about" ],
+            "content": "{eyebrow?, title, text?, rows: [{days, times}], note?, button?}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "button.label": 30, "rows.*.days": 40, "rows.*.times": 40, "note": 160 },
+            "lists": { "rows": [1, 7] }
+        },
+        "service-area": {
+            "title": "Service area",
+            "key": "area",
+            "category": "contact",
+            "description": "The towns or districts you cover as a row of pills, with a link that opens your address on a map.",
+            "keywords": [ "service area", "towns", "map", "locations" ],
+            "suits": [ "home", "contact", "about", "services" ],
+            "content": "{eyebrow?, title, text?, places?: [text], note?, map?: {label, href?}}",
+            "texts": { "eyebrow": 40, "title": 80, "text": 240, "map.label": 30, "places.*": 40, "note": 160 },
+            "lists": { "places": [0, 16] },
+            "site": [ "address", "serviceArea" ]
+        },
+        "listing-grid": {
+            "title": "List as a grid",
+            "key": "entries",
+            "category": "lists",
+            "description": "Blog posts, pages or the entries of a content type as cards in a grid. WordPress fills them in.",
+            "keywords": ["listing", "grid", "posts", "entries", "query"],
+            "suits": ["home", "blog", "services", "about", "landing"],
+            "content": "{eyebrow?, title, intro?, type?: \"post\", count?: 6, columns?: 3, order?: \"newest\", terms?: {taxonomy: [id]}, parents?: [id], filter?, pagination?: false, card?: {date?, terms?, fields?: [{key, label, kind}]}, empty?, all?: {label, href}}",
+            "texts": {"eyebrow": 40, "title": 80, "intro": 240, "empty": 160, "all.label": 40},
+            "options": {"columns": [2, 3, 4], "order": ["newest", "oldest", "title", "menu"], "pagination": [true, false]},
+            "variants": {"two-columns": {"title": "List in two columns", "description": "The same list with two wide cards a row.", "content": {"columns": 2, "count": 4}}, "four-columns": {"title": "List in four columns", "description": "The same list with four small cards a row.", "content": {"columns": 4, "count": 8}}}
+        },
+        "listing-list": {
+            "title": "List in rows",
+            "key": "rows",
+            "category": "lists",
+            "description": "Blog posts, pages or the entries of a content type as rows: picture on the left, title and summary beside it.",
+            "keywords": ["listing", "rows", "posts", "entries", "query"],
+            "suits": ["home", "blog", "services", "about", "landing"],
+            "content": "{eyebrow?, title, intro?, type?: \"post\", count?: 5, order?: \"newest\", terms?: {taxonomy: [id]}, parents?: [id], filter?, pagination?: false, card?: {date?, terms?, fields?: [{key, label, kind}]}, empty?, all?: {label, href}}",
+            "texts": {"eyebrow": 40, "title": 80, "intro": 240, "empty": 160, "all.label": 40},
+            "options": {"order": ["newest", "oldest", "title", "menu"], "pagination": [true, false]}
+        },
+        "listing-featured": {
+            "title": "Featured and more",
+            "key": "featured",
+            "category": "lists",
+            "description": "The newest post or entry as one large row, and the next ones as cards under it.",
+            "keywords": ["featured", "latest", "posts", "entries"],
+            "suits": ["home", "blog", "landing"],
+            "content": "{eyebrow?, title, intro?, type?: \"post\", count?: 3, order?: \"newest\", terms?: {taxonomy: [id]}, card?: {date?, terms?, fields?: [{key, label, kind}]}, empty?, all?: {label, href}}",
+            "texts": {"eyebrow": 40, "title": 80, "intro": 240, "empty": 160, "all.label": 40},
+            "options": {"count": [2, 3, 6], "order": ["newest", "oldest", "title", "menu"]}
+        },
+        "search-box": {
+            "title": "Search field",
+            "key": "search",
+            "category": "lists",
+            "description": "A heading and a search field on a soft block. It opens the search results of the site.",
+            "keywords": ["search", "find", "field"],
+            "suits": ["home", "blog", "services", "404", "landing"],
+            "content": "{eyebrow?, title, text?, label, placeholder?, button}",
+            "texts": {"eyebrow": 40, "title": 80, "text": 240}
+        },
+        "pillar-contents": {
+            "title": "On this page",
+            "key": "contents",
+            "category": "lists",
+            "description": "A numbered table of contents: links to the parts of a long page or to the pages of a guide.",
+            "keywords": ["contents", "guide", "pillar", "links"],
+            "suits": ["services", "service", "about", "legal", "landing"],
+            "content": "{eyebrow?, title, links: [{label, href}]}",
+            "texts": {"eyebrow": 40, "title": 80},
+            "lists": {"links": [2, 16]}
+        },
+        "pillar-back": {
+            "title": "Part of a guide",
+            "key": "part-of",
+            "category": "lists",
+            "description": "On a page of a guide: a link back to the guide and links to its other pages.",
+            "keywords": ["guide", "pillar", "related", "back"],
+            "suits": ["service", "about", "legal", "landing"],
+            "content": "{eyebrow?, title, hub: {label, href}, parents?: [id], empty?}",
+            "texts": {"eyebrow": 40, "title": 80, "hub.label": 80}
+        },
+        "carousel-quotes": {
+            "title": "Quotes slider",
+            "key": "quote-slider",
+            "category": "sliders",
+            "description": "Customer quotes in a row that slides, with previous and next buttons, dots and arrow keys.",
+            "keywords": ["slider", "carousel", "testimonials", "reviews"],
+            "suits": ["home", "about", "service", "landing"],
+            "content": "{eyebrow?, title, items: [{quote, name?, detail?}], autoplay?: false}",
+            "texts": {"eyebrow": 40, "title": 80, "items.*.quote": 320, "items.*.name": 60, "items.*.detail": 60},
+            "lists": {"items": [3, 12]},
+            "options": {"autoplay": [true, false]}
+        },
+        "carousel-logos": {
+            "title": "Logo slider",
+            "key": "logo-slider",
+            "category": "sliders",
+            "description": "Customer, partner or brand names in one row that slides when they do not all fit.",
+            "keywords": ["slider", "carousel", "logos", "brands"],
+            "suits": ["home", "about", "landing"],
+            "content": "{title?, logos: [{name, mark?}], autoplay?: false}",
+            "texts": {"title": 80, "logos.*.name": 24},
+            "lists": {"logos": [4, 16]},
+            "options": {"autoplay": [true, false]}
+        },
+        "carousel-photos": {
+            "title": "Photo slider",
+            "key": "photo-slider",
+            "category": "sliders",
+            "description": "Photos of your work in a row that slides, with previous and next buttons, dots and arrow keys.",
+            "keywords": ["slider", "carousel", "gallery", "photos"],
+            "suits": ["home", "about", "service", "services"],
+            "content": "{eyebrow?, title, intro?, photos: [{src, alt}], autoplay?: false}",
+            "texts": {"eyebrow": 40, "title": 80, "intro": 240},
+            "lists": {"photos": [3, 12]},
+            "images": {"photos.*": "4:3"},
+            "options": {"autoplay": [true, false]}
+        },
+        "carousel-cards": {
+            "title": "Card slider",
+            "key": "card-slider",
+            "category": "sliders",
+            "description": "Blog posts or the entries of a content type as cards in a row that slides. WordPress fills them in.",
+            "keywords": ["slider", "carousel", "posts", "entries"],
+            "suits": ["home", "blog", "services", "landing"],
+            "content": "{eyebrow?, title, intro?, type?: \"post\", count?: 8, order?: \"newest\", terms?: {taxonomy: [id]}, card?: {date?, terms?, fields?: [{key, label, kind}]}, empty?, all?: {label, href}, autoplay?: false}",
+            "texts": {"eyebrow": 40, "title": 80, "intro": 240, "empty": 160, "all.label": 40},
+            "options": {"order": ["newest", "oldest", "title", "menu"], "autoplay": [true, false]}
+        }
+    },
+    "pattern_categories": {
+        "heroes": "Heroes",
+        "services": "Services",
+        "proof": "Social proof",
+        "photos": "Photos",
+        "cta": "Calls to action",
+        "content": "Content",
+        "contact": "Contact",
+        "lists": "Lists and search",
+        "sliders": "Sliders"
+    },
+    "templates": {
+        "blog-index": {"title": "Blog", "description": "The page that lists the blog posts.", "for": ["home"], "content": {"eyebrow": "Blog", "title": "Blog", "intro": "News, advice and recent work.", "topics": "Topics", "empty_title": "No posts yet", "empty_text": "The first post will be here soon."}},
+        "blog-post": {"title": "Blog post", "description": "One blog post, with more posts under it.", "for": ["single-post"], "content": {"back": {"label": "All posts", "href": "{blog}"}, "tags": "Tags:", "previous": "Previous", "next": "Next", "more_title": "More posts", "more_empty": "No other posts yet.", "all": {"label": "All posts", "href": "{blog}"}}},
+        "blog-archive": {"title": "Blog archive", "description": "The posts of one category, tag, author or month.", "for": ["category", "tag", "author", "date"], "content": {"eyebrow": "Blog", "back": {"label": "All posts", "href": "{blog}"}, "empty_title": "Nothing here yet", "empty_text": "No post has been published under this heading."}},
+        "search": {"title": "Search results", "description": "What a search of the site found, with the search field to try again.", "for": ["search"], "content": {"eyebrow": "Search", "label": "Search this site", "placeholder": "What are you looking for?", "button": "Search", "empty_title": "Nothing found", "empty_text": "No page or post has those words.", "tips": ["Check the spelling.", "Try one word instead of several.", "Use a more general word."], "primary": {"label": "Go to the home page", "href": "/"}, "secondary": {"label": "Read the blog", "href": "{blog}"}}},
+        "not-found": {"title": "Page not found", "description": "The page for an address that does not exist, with the way back and the pages of the menu.", "for": ["404"], "content": {"eyebrow": "Error 404", "title": "We could not find that page", "text": "It may have moved, or the link has a typo. Start again from the home page", "call": "or call us on", "primary": {"label": "Go to the home page", "href": "/"}}},
+        "listing-archive": {"title": "List", "description": "Every entry of a content type, or of one of its categories.", "for": ["archive-{type}", "taxonomy-{type}_category"], "content": {"all": {"label": "All {plural_lower}", "href": "{path}"}, "empty_title": "Nothing here yet", "empty_text": "The first of the {plural_lower} will be here soon."}},
+        "listing-single": {"title": "Single entry", "description": "One entry of a content type, with its fields and more entries under it.", "for": ["single-{type}"], "content": {"back": {"label": "All {plural_lower}", "href": "{path}"}, "details": "Details", "more_title": "More {plural_lower}", "more_empty": "No other {plural_lower} yet."}}
+    },
+    "dynamic": {
+        "listing": {"grid": "listing-grid", "list": "listing-list", "featured": "listing-featured"},
+        "carousel": {"quotes": "carousel-quotes", "logos": "carousel-logos", "photos": "carousel-photos", "cards": "carousel-cards"},
+        "search": {"section": "search-box", "header": {"into": "wpbun-volt-actions", "class": "wpbun-volt-header-search", "label": "Search", "placeholder": "Search this site", "attrs": {"buttonPosition": "button-only", "buttonUseIcon": true}}},
+        "pillar": {"header": "page-header", "contents": "pillar-contents", "text": "long-text", "children": "listing-grid", "back": "pillar-back"},
+        "blog": {"per_page": 9}
+    },
+    "content": {
+        "services.list": {
+            "title": "@details.serviceDefaults.indexTitle",
+            "eyebrow": "@details.serviceDefaults.eyebrow",
+            "intro": "@details.serviceDefaults.indexIntro",
+            "level": 1,
+            "services": "@pages.home.services.services",
+            "details": "@details.services"
+        },
+        "service.hero": {
+            "eyebrow": "@details.serviceDefaults.eyebrow",
+            "title": "@details.servicePages.{slug}.heroTitle|item.title",
+            "text": "@details.services.{slug}.intro|details.serviceDefaults.intro",
+            "photo": "@item.photo",
+            "primary": {
+                "label": "@details.servicePages.{slug}.buttonLabel|details.serviceDefaults.buttonLabel",
+                "href": "/contact/"
+            },
+            "back": {
+                "label": "@details.serviceDefaults.allLabel",
+                "href": "/services/"
+            }
+        },
+        "service.signs": {
+            "eyebrow": "@details.serviceDefaults.signsEyebrow",
+            "title": "@details.servicePages.{slug}.signsTitle|details.serviceDefaults.signsTitle",
+            "intro": "@details.servicePages.{slug}.signsIntro|details.serviceDefaults.signsIntro",
+            "items": "@details.servicePages.{slug}.signs|details.serviceDefaults.signs"
+        },
+        "service.steps": {
+            "eyebrow": "@details.serviceDefaults.stepsEyebrow",
+            "title": "@details.servicePages.{slug}.stepsTitle|details.serviceDefaults.stepsTitle",
+            "intro": "@details.servicePages.{slug}.stepsIntro|details.serviceDefaults.stepsIntro",
+            "items": "@details.servicePages.{slug}.steps|details.serviceDefaults.steps"
+        },
+        "service.info": {
+            "includedTitle": "@details.servicePages.{slug}.priceTitle|details.serviceDefaults.priceTitle",
+            "included": "@details.servicePages.{slug}.price|details.serviceDefaults.price",
+            "faqTitle": "@details.serviceDefaults.faqTitle",
+            "faq": "@details.servicePages.{slug}.faq|details.serviceDefaults.faq",
+            "asideTitle": "@details.servicePages.{slug}.areasTitle|details.serviceDefaults.asideTitle",
+            "asideText": "@details.servicePages.{slug}.areasText|details.serviceDefaults.asideText",
+            "hoursLabel": "@details.serviceDefaults.hoursLabel"
+        },
+        "service.cta": {
+            "title": "@details.servicePages.{slug}.ctaTitle|details.serviceDefaults.ctaTitle",
+            "text": "@details.servicePages.{slug}.ctaText|details.serviceDefaults.ctaText",
+            "button": {
+                "label": "@details.servicePages.{slug}.buttonLabel|details.serviceDefaults.ctaLabel",
+                "href": "/contact/"
+            }
+        },
+        "service.more": {
+            "title": "@details.serviceDefaults.othersTitle",
+            "services": "@pages.home.services.services",
+            "exclude": "{slug}",
+            "all": {
+                "label": "@details.serviceDefaults.allLabel",
+                "href": "/services/"
+            }
+        }
+    },
+    "overlay": {
+        "content": {
+            "pages": {
+                "areas": {
+                    "hero": {
+                        "eyebrow": "Areas we cover",
+                        "title": "Electricians across Harlow Bay and nearby",
+                        "text": "Brightline Electric works in homes and businesses in the towns below. If your town is not on the list, call and ask.",
+                        "primary": { "label": "Ask if we cover you", "href": "/contact/" }
+                    },
+                    "places": {
+                        "eyebrow": "Where we work",
+                        "title": "Towns we cover",
+                        "text": "We come to every town on this list, for small repairs and bigger jobs alike.",
+                        "note": "Not on the list? Ask us: we may still come.",
+                        "map": { "label": "Open the map" }
+                    },
+                    "faq": {
+                        "title": "Questions about where we work",
+                        "items": [
+                            { "question": "Do you cover my street?", "answer": "If your town is on the list, yes. If you live between two towns, call and tell us the street." },
+                            { "question": "Does a longer trip cost more?", "answer": "Ask when you call. We tell you before we book the visit, not after." },
+                            { "question": "Do you work for businesses too?", "answer": "Tell us what kind of place it is and when we can work there, and we tell you what we can do." }
+                        ]
+                    },
+                    "cta": {
+                        "title": "Not sure we cover you?",
+                        "text": "Tell us your town and what you need. We let you know if we can come.",
+                        "button": { "label": "Get in touch", "href": "/contact/" }
+                    }
+                }
+            },
+            "details": {
+                "serviceDefaults": {
+                    "buttonLabel": "Ask about this job",
+                    "signsEyebrow": "Signs to look for",
+                    "signsTitle": "When to call about {service_lower}",
+                    "signsIntro": "Small signs often come before a bigger problem. If you notice one of these, get in touch.",
+                    "signs": [
+                        {
+                            "icon": "check",
+                            "title": "Something has changed",
+                            "text": "It looks, sounds or works differently from how it did before. Tell us what you noticed and when it started."
+                        },
+                        {
+                            "icon": "clock",
+                            "title": "It keeps coming back",
+                            "text": "A quick fix holds for a while and then the problem returns. That usually means the cause has not been found yet."
+                        },
+                        {
+                            "icon": "shield",
+                            "title": "You are not sure it is safe",
+                            "text": "If something worries you, stop using it and call. We tell you what to check and what to leave alone until we come."
+                        }
+                    ],
+                    "stepsEyebrow": "How it works",
+                    "stepsTitle": "{service}: what happens, step by step",
+                    "stepsIntro": "You know what we are doing and why at every step.",
+                    "steps": [
+                        {
+                            "title": "You tell us what is wrong",
+                            "text": "Call or send a few lines about the job. We ask a few questions so we come with the right tools."
+                        },
+                        {
+                            "title": "We look at it with you",
+                            "text": "We check the problem on site and show you what we found."
+                        },
+                        {
+                            "title": "You get a price",
+                            "text": "We explain the options and what each one costs. Nothing starts until you agree."
+                        },
+                        {
+                            "title": "We do the work and check it",
+                            "text": "When the job is done we test it with you and clear up."
+                        }
+                    ],
+                    "priceTitle": "What changes the price",
+                    "price": [
+                        "How big the job is and how long it takes",
+                        "The parts or materials it needs",
+                        "How easy it is to reach the place we work on",
+                        "Whether other work turns out to be needed"
+                    ],
+                    "faq": [
+                        {
+                            "question": "How much will it cost?",
+                            "answer": "It depends on the job. Tell us what you need and we explain the price before any work starts."
+                        },
+                        {
+                            "question": "When can you come?",
+                            "answer": "It depends on the day and the job. Call us and we tell you the earliest time we can come."
+                        },
+                        {
+                            "question": "Do I need to be at home?",
+                            "answer": "Someone has to let us in and show us the problem. After that, tell us what suits you."
+                        },
+                        {
+                            "question": "What should I have ready?",
+                            "answer": "A short description of the problem, when it started and, if you can, a photo. It helps us bring the right parts."
+                        },
+                        {
+                            "question": "What if you find something else?",
+                            "answer": "We stop, show you what we found and tell you what it would cost. You decide whether we go ahead."
+                        }
+                    ],
+                    "asideTitle": "Where we work",
+                    "asideText": "Call, or send a few lines about the job, and we get back to you.",
+                    "hoursLabel": "Opening hours",
+                    "ctaTitle": "Need {service_lower}?",
+                    "ctaText": "Tell us what is going on and where you are. We explain the next step and the price.",
+                    "ctaLabel": "Ask for a quote"
+                },
+                "servicePages": {
+                    "electrical-troubleshooting": {
+                        "heroTitle": "Electrical troubleshooting in {area}",
+                        "buttonLabel": "Book a fault check",
+                        "signsTitle": "Signs your wiring needs a look",
+                        "signsIntro": "Electrical faults rarely start without warning. These are the ones people call us about most often.",
+                        "signs": [
+                            {
+                                "icon": "bolt",
+                                "title": "Lights flicker or dim",
+                                "text": "A light that flickers when another appliance switches on can point to a loose connection or a circuit that carries too much."
+                            },
+                            {
+                                "icon": "shield",
+                                "title": "A breaker keeps tripping",
+                                "text": "The breaker is doing its job, but something on that circuit is wrong. Resetting it again and again does not fix the cause."
+                            },
+                            {
+                                "icon": "check",
+                                "title": "A socket feels warm",
+                                "text": "A warm or discoloured socket, or a smell of hot plastic, needs a check soon. Stop using it until then."
+                            }
+                        ],
+                        "stepsTitle": "What happens when we find a fault",
+                        "stepsIntro": "Fault finding is careful work. This is how a visit goes, from the first call to the last test.",
+                        "steps": [
+                            {
+                                "title": "Tell us what you see",
+                                "text": "Which lights or sockets are affected, when it happens and what was switched on. It helps us come with the right parts."
+                            },
+                            {
+                                "title": "We test the circuit",
+                                "text": "We test the circuit step by step until we find where the fault is, and we show you what we found."
+                            },
+                            {
+                                "title": "You agree the repair",
+                                "text": "We explain the fix and its price. If a part has to be ordered, we make the circuit safe first."
+                            },
+                            {
+                                "title": "We repair and test again",
+                                "text": "After the repair we test the whole circuit and explain what we did."
+                            }
+                        ],
+                        "priceTitle": "What changes the price of a repair",
+                        "price": [
+                            "How long it takes to find the fault",
+                            "Whether a part has to be replaced or ordered",
+                            "Where the wiring runs and how easy it is to reach",
+                            "Whether other circuits need work too"
+                        ],
+                        "faq": [
+                            {
+                                "question": "My breaker keeps tripping. Is that dangerous?",
+                                "answer": "It is the breaker doing its job, but it means something is wrong. Unplug what you can and call us; do not keep resetting it."
+                            },
+                            {
+                                "question": "Can you fix it on the first visit?",
+                                "answer": "Often, yes. If a part has to be ordered, we make the circuit safe first and come back to finish."
+                            },
+                            {
+                                "question": "Do I have to switch the power off?",
+                                "answer": "Only the circuit we work on. We tell you before we switch anything off, so you can save what you are doing."
+                            },
+                            {
+                                "question": "What should I tell you when I call?",
+                                "answer": "Which room, what happened just before the fault, and whether it has happened before. A photo of the panel helps too."
+                            },
+                            {
+                                "question": "Can you check the rest of the house while you are there?",
+                                "answer": "Yes, ask us when you book. We tell you what a wider check involves and what it costs before we start."
+                            }
+                        ],
+                        "areasTitle": "Fault finding in {area} and nearby",
+                        "areasText": "We work in {area} and the towns around it. Call or write to check we cover your street.",
+                        "ctaTitle": "Lights still flickering?",
+                        "ctaText": "Tell us what you see and where you are. We explain what is likely behind it and what a visit costs."
+                    }
+                }
+            }
+        },
+        "pages": {
+            "pages": {
+                "areas": {
+                    "route": "/areas/",
+                    "dynamic": false,
+                    "sections": [
+                        { "component": "Hero", "key": "areas.hero" },
+                        { "component": "ServiceArea", "key": "areas.places" },
+                        { "component": "Faq", "key": "areas.faq" },
+                        { "component": "Cta", "key": "areas.cta" }
+                    ]
+                },
+                "services/[slug]": {
+                    "sections": [
+                        {
+                            "component": "ServiceHero",
+                            "key": "service.hero"
+                        },
+                        {
+                            "component": "ServiceSigns",
+                            "key": "service.signs"
+                        },
+                        {
+                            "component": "ServiceSteps",
+                            "key": "service.steps"
+                        },
+                        {
+                            "component": "ServiceInfo",
+                            "key": "service.info"
+                        },
+                        {
+                            "component": "ServiceCta",
+                            "key": "service.cta"
+                        },
+                        {
+                            "component": "MoreServices",
+                            "key": "service.more"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "pages": [
+        { "slug": "home", "title": "Home", "source": "index", "front_page": true },
+        { "slug": "about", "title": "About", "source": "about" },
+        { "slug": "contact", "title": "Contact", "source": "contact" },
+        { "slug": "services", "title": "Services", "source": "services/index" },
+        {
+            "slug": "services/{slug}",
+            "title": "{service}",
+            "source": "services/[slug]",
+            "each": "@pages.home.services.services",
+            "vars": {
+                "service": "@item.title",
+                "slug": "@item.slug",
+                "name": "@site.name",
+                "area": "@site.serviceArea.0"
+            }
+        },
+        { "slug": "areas", "title": "Areas we cover", "source": "areas", "needs": "@site.serviceArea.1" }
+    ],
+    "placeholder_pages": [
+        {
+            "slug": "privacy",
+            "title": "Privacy Policy",
+            "pattern": "placeholder-page",
+            "key": "privacy.page",
+            "from_facts": "privacy_policy",
+            "content": {
+                "title": "Privacy Policy",
+                "notice": "This page is a placeholder. Replace every line with your own words before you publish it. The headings say what a privacy policy usually covers. This is not legal advice: if you are unsure, ask a lawyer.",
+                "sections": [
+                    { "title": "Who we are", "text": "Write the name of your business, its address, and how to reach the person who answers questions about personal details." },
+                    { "title": "What we collect", "text": "List the details you get from visitors and customers: for example names, phone numbers, email and street addresses, and what they tell you when they call or write." },
+                    { "title": "Why we use it", "text": "Say what you do with those details: answering a request, booking a visit, sending an invoice. Say that you do not sell them, if that is true." },
+                    { "title": "Who we share it with", "text": "Name the services that handle these details for you, such as your email provider, your booking tool or your payment provider." },
+                    { "title": "How long we keep it", "text": "Say how long you keep requests, customer records and invoices, and when you delete them." },
+                    { "title": "Cookies", "text": "Say whether this website sets cookies or counts its visitors, and name the tools that do it." },
+                    { "title": "Your rights", "text": "Say how someone can ask to see, correct or delete their details, and how soon you answer." }
+                ]
+            }
+        },
+        {
+            "slug": "terms",
+            "title": "Terms & Conditions",
+            "pattern": "placeholder-page",
+            "key": "terms.page",
+            "content": {
+                "title": "Terms & Conditions",
+                "notice": "This page is a placeholder. Replace every line with your own words before you publish it. The headings say what terms usually cover. This is not legal advice: if you are unsure, ask a lawyer.",
+                "sections": [
+                    { "title": "Our services", "text": "Describe what you offer, where you work, and who can book you." },
+                    { "title": "Quotes and prices", "text": "Say whether a quote is free, how long it is good for, and what can change the price." },
+                    { "title": "Appointments and cancellations", "text": "Say how a visit is booked, how to cancel or move it, and whether a late cancellation costs anything." },
+                    { "title": "Payment", "text": "Say when payment is due and which ways of paying you accept." },
+                    { "title": "Guarantees", "text": "Say what you guarantee about your work and for how long, and what the guarantee does not cover." },
+                    { "title": "Complaints", "text": "Say how a customer tells you about a problem and how soon you reply." },
+                    { "title": "The law that applies", "text": "Name the country or state whose law applies to these terms." }
+                ]
+            }
+        }
+    ],
+    "site": {
+        "phone": "@site.phone",
+        "phoneLabel": "@site.phoneLabel",
+        "email": "@site.email",
+        "serviceArea": "@site.serviceArea",
+        "credentials": "@site.credentials",
+        "headerCta": "@site.headerCta",
+        "links": [
+            { "label": "Services", "href": "/services/" },
+            { "label": "Areas we cover", "href": "/areas/" },
+            { "label": "About", "href": "/about/" },
+            { "label": "Contact", "href": "/contact/" },
+            { "label": "Blog", "href": "/blog/" }
+        ],
+        "legal": "@footer.legal",
+        "round": "@footer.social",
+        "aiLinks": "@site.aiLinks"
+    },
+    "menu": {
+        "from": "pages",
+        "order": ["home", "services", "areas", "about", "contact"],
+        "leave_out": ["privacy", "terms"]
+    },
+    "not_yet": [
+        "The sample blog posts of generated/content.json: protocol 1 has no create_post.",
+        "DetailBody (extra text blocks on a service page): no sample service uses it.",
+        "The sample legal text of the Astro design: Privacy Policy and Terms are built as placeholder drafts the owner writes (placeholder_pages). No Accessibility page.",
+        "The blog index: the footer's Blog link is left out until the site has a posts page.",
+        "The footer's round buttons and the Ask AI row."
+    ]
+}

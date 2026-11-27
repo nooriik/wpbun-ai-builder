@@ -1,0 +1,73 @@
+/* ------------------------------------------------------------------ e. Pages */
+
+.wwz-pages {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.wwz-pagelist {
+	margin-top: 12px;
+	border: 1px solid var(--wea-line);
+	border-radius: 10px;
+}
+
+.wwz-pagerow {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 12px 16px;
+}
+
+.wwz-pagerow + .wwz-pagerow {
+	border-top: 1px solid var(--wea-line);
+}
+
+.wwz-pagerow__words {
+	display: flex;
+	min-width: 0;
+	flex: 1 1 auto;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.wwz-pagerow__title {
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wwz-pagerow__text {
+	overflow: hidden;
+	color: var(--wea-muted);
+	font-size: 13px;
+	line-height: 18px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wwz-pagerow.is-off .wwz-pagerow__title {
+	color: var(--wea-muted);
+	text-decoration: line-through;
+}
+
+.wwz-locked {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 6px;
+	color: var(--wea-muted);
+	font-size: 13px;
+	font-weight: 500;
+}
+
+.wwz-group-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.wwz-group-head .wwz-card__text {
+	margin-top: 4px;
+}
+

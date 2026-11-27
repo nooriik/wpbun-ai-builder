@@ -1,0 +1,226 @@
+/*
+ * The plugin's own behaviours for custom sections: a class on a group block switches one on, kit.js drives it.
+ * Every rule here draws the state WITHOUT the script first (a plain, readable layout), and the state with it
+ * under .is-on, which the script sets.
+ *
+ *   wpbun-compare      two image blocks: before and after, with a handle to drag
+ *   (tabs and the carousel are driven by view.js and drawn by the design; here only the look of plain tabs and
+ *                      the scrolling row, for a custom section)
+ *   wpbun-sticky-bar   a bar that comes up from the bottom after the visitor scrolled, and can be closed
+ */
+
+/* ------------------------------------------------------------------ before and after */
+.wpbun-compare {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+}
+.wpbun-compare > figure {
+	margin: 0;
+}
+.wpbun-compare > figure img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.wpbun-compare.is-on {
+	display: block;
+	position: relative;
+	overflow: hidden;
+	--wpbun-at: 50%;
+	touch-action: pan-y;
+}
+.wpbun-compare.is-on > figure {
+	height: 100%;
+}
+.wpbun-compare.is-on > figure:nth-of-type(2) {
+	position: absolute;
+	inset: 0;
+	clip-path: inset(0 0 0 var(--wpbun-at));
+}
+.wpbun-compare.is-on > figure figcaption {
+	display: none;
+}
+.wpbun-compare-label {
+	position: absolute;
+	top: 12px;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 13px;
+	line-height: 1.4;
+	color: #fff;
+	background: rgba(0, 0, 0, 0.6);
+	pointer-events: none;
+}
+.wpbun-compare-label.is-before {
+	left: 12px;
+}
+.wpbun-compare-label.is-after {
+	right: 12px;
+}
+.wpbun-compare-line {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: var(--wpbun-at);
+	width: 2px;
+	margin-left: -1px;
+	background: #fff;
+	pointer-events: none;
+}
+.wpbun-compare-line::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 36px;
+	height: 36px;
+	margin: -18px 0 0 -18px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+.wpbun-compare-range {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: ew-resize;
+}
+.wpbun-compare-range:focus-visible + .wpbun-compare-line::after {
+	outline: 3px solid var(--wp--preset--color--button, #1d4ed8);
+	outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------ tabs */
+/* The tabs themselves are made by the plugin's view.js (wpbun-tabs__list, wpbun-tabs__tab). These rules weigh
+   nothing (:where), so a design that draws its own tabs keeps them. */
+:where(.wpbun-tabs__list) {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 16px;
+}
+:where(.wpbun-tabs__list) :where(.wpbun-tabs__tab) {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 14px;
+	border: 1px solid currentColor;
+	border-radius: 999px;
+	font: inherit;
+	color: inherit;
+	background: transparent;
+	cursor: pointer;
+	opacity: 0.7;
+}
+:where(.wpbun-tabs__list) :where(.wpbun-tabs__tab)[aria-selected="true"] {
+	opacity: 1;
+	color: var(--wp--preset--color--button-ink, #fff);
+	border-color: var(--wp--preset--color--button, #1d4ed8);
+	background: var(--wp--preset--color--button, #1d4ed8);
+}
+/* The picture on a tab (wpbun-tab-thumb, custom sections only) keeps its round shape against a theme's
+   img { height: auto }: one class of weight more. */
+.wpbun-tabs__list .wpbun-tabs__tab img {
+	display: block;
+	width: 64px;
+	height: 64px;
+	max-width: none;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	object-fit: cover;
+}
+:where(.wpbun-tabs__list.has-pictures) :where(.wpbun-tabs__tab) {
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	color: inherit;
+	background: transparent;
+}
+:where(.wpbun-tabs__list.has-pictures) :where(.wpbun-tabs__tab)[aria-selected="true"] {
+	color: inherit;
+	background: transparent;
+}
+:where(.wpbun-tabs__list.has-pictures) :where(.wpbun-tabs__tab)[aria-selected="true"] img {
+	outline: 3px solid var(--wp--preset--color--button, #1d4ed8);
+	outline-offset: 2px;
+}
+:where(.wpbun-tabs) > .wpbun-tab[hidden],
+:where(.wpbun-tabs) > .wpbun-tab [hidden],
+:where(.wpbun-tabs) .wpbun-tab-thumb[hidden] {
+	display: none;
+}
+
+/* ------------------------------------------------------------------ carousel */
+/* view.js adds the buttons and dots and the design draws them; blocks-adapter.css makes the row scroll inside a
+   section of the design. A custom section is not one, so the row gets the same here, weightless. */
+:where(.wpbun-carousel-track) {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 16px;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+}
+:where(.wpbun-carousel-track) > * {
+	flex: 0 0 var(--wpbun-slide, auto);
+	min-width: 0;
+	max-width: 100%;
+	scroll-snap-align: start;
+}
+/* WordPress spaces the blocks of a group one under the other (margin-block-start); in a row that pushes every
+   slide after the first one down. */
+:where(.wpbun-carousel-track > *):not(#wpbun) {
+	margin-block: 0;
+}
+:where(.wpbun-carousel__controls) :where([hidden]) {
+	display: none;
+}
+
+/* ------------------------------------------------------------------ sticky bar */
+.wpbun-sticky-bar.is-on {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 50;
+	box-sizing: border-box;
+	width: auto;
+	/* The section's root is as narrow as text in WordPress's layout, with weight: the bar spans the window. */
+	margin: 0 !important;
+	max-width: none !important;
+	transform: translateY(110%);
+	transition: transform 0.3s ease;
+	box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.15);
+}
+.wpbun-sticky-bar.is-on.is-up {
+	transform: none;
+}
+.wpbun-sticky-bar.is-on.is-closed {
+	display: none;
+}
+.wpbun-sticky-close {
+	position: absolute;
+	top: 4px;
+	right: 8px;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	font-size: 20px;
+	line-height: 1;
+	color: inherit;
+	background: transparent;
+	cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wpbun-sticky-bar.is-on {
+		transition: none;
+	}
+}

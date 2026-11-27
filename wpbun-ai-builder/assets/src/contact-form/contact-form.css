@@ -1,0 +1,287 @@
+/*
+ * The contact form block, wpbun/contact-form (round 8, docs/wordpress-builder/round-8-contact-form.md).
+ *
+ * Drawn from the design's tokens (--color-ink, --color-surface, --color-cream, --color-brand-dark, --color-muted,
+ * --space-2 to --space-4, --radius-sm, --radius-lg, --radius-pill, --radius-panel). Behind each token is the
+ * WordPress preset of the same name and then a plain value, so the form also reads well with a design that has no
+ * tokens. The values are those of the Astro designs' ContactForm and FormGuard.
+ *
+ * Each rule carries :not(#wpbun) after a :where() parent, so it outweighs the plugin's own adapter resets (one id,
+ * blocks-adapter.css A6 strips a section's buttons bare) and stays under a design's own rules (an id and two
+ * classes): a design restyles a part through design.json roles (form_card, form_field, form_label, form_button,
+ * form_note).
+ */
+.wpbun-form {
+	--wpbun-form-ink: var(--color-ink, var(--wp--preset--color--ink, #0f172a));
+	--wpbun-form-muted: var(--color-muted, var(--wp--preset--color--muted, #5b6472));
+	--wpbun-form-surface: var(--color-surface, var(--wp--preset--color--surface, #fff));
+	--wpbun-form-field: var(--color-cream, var(--wp--preset--color--cream, #fff));
+	--wpbun-form-brand: var(--color-brand, var(--wp--preset--color--brand, #1a6fe0));
+	--wpbun-form-brand-dark: var(--color-brand-dark, var(--wp--preset--color--brand-dark, #0b5cbf));
+	--wpbun-form-accent: var(--color-accent, var(--wpbun-form-brand-dark));
+	--wpbun-form-s2: var(--space-2, var(--wp--preset--spacing--30, 8px));
+	--wpbun-form-s3: var(--space-3, var(--wp--preset--spacing--40, 16px));
+	--wpbun-form-s4: var(--space-4, var(--wp--preset--spacing--50, 24px));
+	--wpbun-form-r-field: var(--radius-sm, var(--wp--custom--radius--sm, 8px));
+	--wpbun-form-r-card: var(--radius-panel, calc(var(--radius-lg, var(--wp--custom--radius--lg, 16px)) * 1.5));
+	--wpbun-form-r-pill: var(--radius-pill, var(--wp--custom--radius--pill, 999px));
+	position: relative;
+	align-self: start;
+	box-sizing: border-box;
+	color: var(--wpbun-form-ink);
+	background: var(--wpbun-form-surface);
+	border-radius: var(--wpbun-form-r-card);
+	padding: clamp(20px, 4vw, 48px);
+	box-shadow:
+		0 0 0 1px color-mix(in srgb, var(--wpbun-form-ink) 5%, transparent),
+		0 20px 25px -5px color-mix(in srgb, var(--wpbun-form-ink) 5%, transparent),
+		0 8px 10px -6px color-mix(in srgb, var(--wpbun-form-ink) 5%, transparent);
+}
+
+.wpbun-form *,
+.wpbun-form *::before,
+.wpbun-form *::after {
+	box-sizing: border-box;
+}
+
+:where(.wpbun-form) .wpbun-form__form:not(#wpbun) {
+	margin: 0;
+}
+
+:where(.wpbun-form) .wpbun-form__grid:not(#wpbun) {
+	display: grid;
+	gap: var(--wpbun-form-s4);
+}
+
+@media (min-width: 40rem) {
+	:where(.wpbun-form) .wpbun-form__grid:not(#wpbun) {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	:where(.wpbun-form) .wpbun-form__grid > .is-wide:not(#wpbun) {
+		grid-column: span 2 / span 2;
+	}
+}
+
+:where(.wpbun-form) .wpbun-form__field:not(#wpbun) {
+	margin: 0;
+	min-width: 0;
+}
+
+:where(.wpbun-form) .wpbun-form__label:not(#wpbun) {
+	display: block;
+	margin: 0;
+	font-size: 0.9375rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: inherit;
+}
+
+:where(.wpbun-form) .wpbun-form__optional:not(#wpbun) {
+	font-weight: 400;
+	color: var(--wpbun-form-muted);
+}
+
+:where(.wpbun-form) .wpbun-form__input:not(#wpbun) {
+	display: block;
+	width: 100%;
+	height: 3rem;
+	margin: var(--wpbun-form-s2) 0 0;
+	padding: 0 var(--wpbun-form-s3);
+	border: 1px solid color-mix(in srgb, var(--wpbun-form-ink) 15%, transparent);
+	border-radius: var(--wpbun-form-r-field);
+	background-color: var(--wpbun-form-field);
+	color: var(--wpbun-form-ink);
+	font: inherit;
+	font-size: 1rem;
+	line-height: 1.5;
+	box-shadow: none;
+	transition: color 0.15s, background-color 0.15s, border-color 0.15s;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+:where(.wpbun-form) .wpbun-form__textarea:not(#wpbun) {
+	height: auto;
+	min-height: 0;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	resize: vertical;
+}
+
+:where(.wpbun-form) .wpbun-form__select:not(#wpbun) {
+	padding-right: calc(var(--wpbun-form-s3) + 20px);
+	background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+	background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%;
+	background-size: 6px 6px, 6px 6px;
+	background-repeat: no-repeat;
+}
+
+:where(.wpbun-form) .wpbun-form__input:hover:not(#wpbun) {
+	border-color: color-mix(in srgb, var(--wpbun-form-ink) 30%, transparent);
+}
+
+:where(.wpbun-form) .wpbun-form__input:focus:not(#wpbun) {
+	border-color: var(--wpbun-form-brand-dark);
+	background-color: var(--wpbun-form-surface);
+	outline: none;
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--wpbun-form-brand-dark) 20%, transparent);
+}
+
+:where(.wpbun-form) .wpbun-form__input[aria-invalid='true']:not(#wpbun) {
+	border-color: var(--wpbun-form-brand-dark);
+	box-shadow: 0 0 0 1px var(--wpbun-form-brand-dark);
+}
+
+:where(.wpbun-form) .wpbun-form__error:not(#wpbun),
+:where(.wpbun-form) .wpbun-form__hint:not(#wpbun) {
+	margin: var(--wpbun-form-s2) 0 0;
+	font-size: 0.875rem;
+	line-height: 1.45;
+}
+
+:where(.wpbun-form) .wpbun-form__error:not(#wpbun) {
+	color: var(--wpbun-form-brand-dark);
+	font-weight: 600;
+}
+
+:where(.wpbun-form) .wpbun-form__hint:not(#wpbun) {
+	margin-top: calc(var(--wpbun-form-s4) * -0.5);
+	color: var(--wpbun-form-muted);
+}
+
+:where(.wpbun-form) .wpbun-form__foot:not(#wpbun) {
+	margin-top: var(--wpbun-form-s4);
+}
+
+:where(.wpbun-form) .wpbun-form__button:not(#wpbun) {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--wpbun-form-s2);
+	min-height: 3rem;
+	margin: 0;
+	padding: 0 26px;
+	border: 0;
+	border-radius: var(--wpbun-form-r-pill);
+	background: var(--color-button, var(--wp--preset--color--button, var(--wpbun-form-brand-dark)));
+	color: var(--color-button-ink, var(--wp--preset--color--button-ink, var(--wpbun-form-surface)));
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 500;
+	line-height: 1.5;
+	letter-spacing: normal;
+	text-transform: none;
+	cursor: pointer;
+	transition: background-color 0.15s, color 0.15s;
+}
+
+:where(.wpbun-form) .wpbun-form__button:hover:not(#wpbun) {
+	background: var(--color-button-hover, var(--wp--preset--color--button-hover, var(--wpbun-form-ink)));
+}
+
+:where(.wpbun-form) .wpbun-form__button:focus-visible:not(#wpbun) {
+	outline: 3px solid var(--wpbun-form-accent);
+	outline-offset: 2px;
+}
+
+:where(.wpbun-form) .wpbun-form__button[aria-disabled='true']:not(#wpbun) {
+	opacity: 0.7;
+	cursor: progress;
+}
+
+:where(.wpbun-form) .wpbun-form__arrow:not(#wpbun) {
+	flex: none;
+	width: 18px;
+	height: 18px;
+}
+
+:where(.wpbun-form) .wpbun-form__note:not(#wpbun) {
+	margin: var(--wpbun-form-s3) 0 0;
+	font-size: 0.875rem;
+	line-height: 1.4286;
+	color: var(--wpbun-form-muted);
+}
+
+:where(.wpbun-form) .wpbun-form__note a:not(#wpbun) {
+	color: inherit;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+:where(.wpbun-form) .wpbun-form__note a:hover:not(#wpbun) {
+	color: var(--wpbun-form-ink);
+}
+
+:where(.wpbun-form) .wpbun-form__status:not(#wpbun) {
+	margin: 0 0 var(--wpbun-form-s3);
+	padding: 12px 16px;
+	border-radius: var(--radius-md, 8px);
+	font-weight: 500;
+	line-height: 1.5;
+}
+
+:where(.wpbun-form) .wpbun-form__status:focus:not(#wpbun) {
+	outline: none;
+}
+
+:where(.wpbun-form) .wpbun-form__status:focus-visible:not(#wpbun) {
+	outline: 3px solid var(--wpbun-form-accent);
+	outline-offset: 2px;
+}
+
+:where(.wpbun-form) .wpbun-form__status--ok:not(#wpbun) {
+	border: 1px solid color-mix(in srgb, var(--wpbun-form-brand) 40%, transparent);
+	background: color-mix(in srgb, var(--wpbun-form-brand) 10%, var(--wpbun-form-surface));
+}
+
+:where(.wpbun-form) .wpbun-form__status--error:not(#wpbun) {
+	border: 1px solid color-mix(in srgb, var(--wpbun-form-accent) 50%, transparent);
+	background: color-mix(in srgb, var(--wpbun-form-accent) 12%, var(--wpbun-form-surface));
+}
+
+:where(.wpbun-form) .wpbun-form__error[hidden]:not(#wpbun),
+:where(.wpbun-form) .wpbun-form__status[hidden]:not(#wpbun),
+:where(.wpbun-form) .wpbun-form__hint[hidden]:not(#wpbun) {
+	display: none;
+}
+
+:where(.wpbun-form) .wpbun-form__preview-tag:not(#wpbun) {
+	display: block;
+	font-size: 0.8125rem;
+	font-weight: 400;
+	color: var(--wpbun-form-muted);
+}
+
+/* The honeypot: out of sight and out of the keyboard's way, never display:none (some bots skip hidden fields). */
+:where(.wpbun-form) .wpbun-form__trap:not(#wpbun) {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* In the block editor: the preview cannot be typed into or sent; its words are set in the sidebar. */
+.editor-styles-wrapper .wpbun-form .wpbun-form__form {
+	pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	:where(.wpbun-form) .wpbun-form__input:not(#wpbun),
+	:where(.wpbun-form) .wpbun-form__button:not(#wpbun) {
+		transition: none;
+	}
+}
+
+/* Sent: the thanks stays, the fields and the button go (contact-form.js adds is-sent; so does the page sent without JavaScript). */
+.wpbun-form__form.is-sent .wpbun-form__grid:not(#wpbun),
+.wpbun-form__form.is-sent .wpbun-form__foot:not(#wpbun),
+.wpbun-form__form.is-sent .wpbun-form__hint:not(#wpbun) {
+	display: none;
+}

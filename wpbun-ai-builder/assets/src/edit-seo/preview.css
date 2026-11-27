@@ -1,0 +1,134 @@
+/* The search result preview */
+.wes-result {
+	padding: 14px 16px;
+	border: 1px solid var(--wes-line);
+	border-radius: 8px;
+	background: var(--wes-result);
+	font-family: Arial, Helvetica, sans-serif;
+	overflow: hidden;
+}
+
+.wes-result[data-device="phone"] {
+	max-width: 360px;
+}
+
+.wes-result__site {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+}
+
+.wes-result__icon {
+	flex: 0 0 auto;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	background: var(--wes-raised);
+	overflow: hidden;
+}
+
+.wes-result__icon img {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.wes-result__names {
+	min-width: 0;
+	line-height: 1.3;
+}
+
+.wes-result__name {
+	color: var(--wes-text);
+	font-size: 14px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.wes-result__url {
+	color: var(--wes-muted);
+	font-size: 12px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.wes-result__title {
+	margin-top: 8px;
+	color: var(--wes-result-title);
+	font-size: 20px;
+	line-height: 1.3;
+	overflow-wrap: anywhere;
+}
+
+.wes-result__text {
+	margin-top: 4px;
+	color: var(--wes-body);
+	font-size: 14px;
+	line-height: 1.58;
+	overflow-wrap: anywhere;
+}
+
+/* The shared link preview */
+.wes-share {
+	max-width: 420px;
+	border: 1px solid var(--wes-line);
+	border-radius: 8px;
+	overflow: hidden;
+	background: var(--wes-raised);
+}
+
+.wes-share__image {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 1200 / 630;
+	background: var(--wes-page);
+	color: var(--wes-muted);
+	font-size: 12px;
+	text-align: center;
+	padding: 0 16px;
+}
+
+.wes-share__image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.wes-share__image[data-has="true"] {
+	padding: 0;
+}
+
+.wes-share__words {
+	padding: 10px 12px;
+}
+
+.wes-share__host {
+	color: var(--wes-muted);
+	font-size: 12px;
+	text-transform: uppercase;
+}
+
+.wes-share__title {
+	color: var(--wes-text);
+	font-weight: 500;
+	overflow-wrap: anywhere;
+}
+
+.wes-share__text {
+	color: var(--wes-muted);
+	font-size: 12px;
+	overflow-wrap: anywhere;
+}
+
+.wes-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+

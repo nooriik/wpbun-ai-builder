@@ -1,0 +1,45 @@
+/*
+ * Written by hand for the base design (it has no Astro original). Do not change the names: the patterns use them.
+ *
+ * The design's Tailwind tokens, each pointing at the WordPress preset of the same name, so a colour, font or
+ * spacing changed in the Styles panel, by the brand step or by the AI reaches every utility (bg-brand, text-ink).
+ * The value after the comma is the design's own, used where the preset is not there.
+ */
+@theme static {
+	--color-brand: var(--wp--preset--color--brand, #24524a);
+	--color-brand-dark: var(--wp--preset--color--brand-dark, #173a34);
+	--color-brand-soft: var(--wp--preset--color--brand-soft, #e6eeeb);
+	--color-accent: var(--wp--preset--color--accent, #c8743a);
+	--color-accent-dark: var(--wp--preset--color--accent-dark, #9c5422);
+	--color-accent-soft: var(--wp--preset--color--accent-soft, #f6e9de);
+	--color-button: var(--wp--preset--color--button, #24524a);
+	--color-button-ink: var(--wp--preset--color--button-ink, #ffffff);
+	--color-button-hover: var(--wp--preset--color--button-hover, #173a34);
+	--color-button-light: var(--wp--preset--color--button-light, #ffffff);
+	--color-button-light-ink: var(--wp--preset--color--button-light-ink, #17191c);
+	--color-button-light-hover: var(--wp--preset--color--button-light-hover, #f4f2ee);
+	--color-ink: var(--wp--preset--color--ink, #17191c);
+	--color-muted: var(--wp--preset--color--muted, #575e66);
+	--color-line: var(--wp--preset--color--line, #e2dfd8);
+	--color-cream: var(--wp--preset--color--cream, #fbfaf8);
+	--color-surface: var(--wp--preset--color--surface, #ffffff);
+	--color-soft: var(--wp--preset--color--soft, #f4f2ee);
+	--color-night: var(--wp--preset--color--night, #13211e);
+
+	--font-heading: var(--wp--preset--font-family--heading, 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif);
+	--font-body: var(--wp--preset--font-family--body, 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif);
+
+	--radius-sm: var(--wp--custom--radius--sm, 6px);
+	--radius-md: var(--wp--custom--radius--md, 10px);
+	--radius-lg: var(--wp--custom--radius--lg, 14px);
+	--radius-xl: var(--wp--custom--radius--xl, 20px);
+	--radius-pill: var(--wp--custom--radius--pill, 999px);
+
+	--space-1: var(--wp--preset--spacing--20, 4px);
+	--space-2: var(--wp--preset--spacing--30, 8px);
+	--space-3: var(--wp--preset--spacing--40, 16px);
+	--space-4: var(--wp--preset--spacing--50, 24px);
+	--space-5: var(--wp--preset--spacing--60, 48px);
+	--space-6: var(--wp--preset--spacing--70, 80px);
+	--space-7: var(--wp--preset--spacing--80, 128px);
+}

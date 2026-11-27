@@ -1,0 +1,256 @@
+/* ------------------------------------------------------------------ a. Welcome */
+
+.wwz-step--welcome {
+	justify-content: center;
+	padding-bottom: 40px;
+}
+
+.wwz-welcome {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 620px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.wwz-welcome > * + * {
+	margin-top: 16px;
+}
+
+.wwz-welcome .wwz-lead {
+	margin-bottom: 12px;
+}
+
+.wwz-bunny--72 {
+	width: 72px;
+	height: 72px;
+}
+
+.wwz-choices {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	width: 100%;
+	margin-top: 8px;
+}
+
+/*
+ * One way to start: an icon tile, the name and one line, and an arrow. The whole card is the button. Hover lifts the
+ * border and moves the arrow; the keyboard ring is the focus colour, outside the card.
+ */
+.wwz-choice {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	width: 100%;
+	margin: 0;
+	padding: 20px 20px 20px 16px;
+	border: 1px solid var(--wea-line);
+	border-radius: 14px;
+	background: var(--wwz-card);
+	box-shadow: var(--wea-shadow-sm);
+	color: var(--wea-text);
+	font-family: inherit;
+	text-align: left;
+	cursor: pointer;
+	transition: border-color 0.15s ease-out, background-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.wwz-choice:hover:not(:disabled) {
+	border-color: var(--wea-select-line);
+	background: var(--wea-hover);
+	box-shadow: var(--wea-shadow-pop);
+}
+
+.wwz-choice:focus {
+	outline: none;
+}
+
+.wwz-choice:focus-visible {
+	outline: 2px solid var(--wea-focus);
+	outline-offset: 2px;
+}
+
+.wwz-choice > .wwz-icon {
+	flex-shrink: 0;
+	color: var(--wea-muted);
+	transition: transform 0.15s ease-out, color 0.15s ease-out;
+}
+
+.wwz-choice:hover:not(:disabled) > .wwz-icon,
+.wwz-choice:focus-visible > .wwz-icon {
+	color: var(--wea-text);
+	transform: translateX(3px);
+}
+
+.wwz-choice__icon {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	background: var(--wea-tint);
+	box-shadow: inset 0 0 0 1px var(--wea-select-line);
+	color: var(--wea-link);
+}
+
+.wwz-choice__icon .wwz-icon {
+	width: 22px;
+	height: 22px;
+}
+
+.wwz-choice__icon--ai {
+	background: var(--wea-avatar);
+	color: var(--wea-ai);
+}
+
+.wwz-choice__words {
+	display: flex;
+	min-width: 0;
+	flex: 1 1 auto;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.wwz-choice__title {
+	color: var(--wea-text);
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 24px;
+}
+
+.wwz-choice__text {
+	color: var(--wea-muted);
+	font-size: 14px;
+	line-height: 20px;
+}
+
+/* The template card leads: the brand's line round it. */
+.wwz-choice--main {
+	border-color: var(--wea-select-line);
+}
+
+/* Start from a design without a WPBun account: the card is off, and the line under it says why and where to fix it. */
+.wwz-choice-box {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.wwz-choice-box.is-off {
+	overflow: hidden;
+	border: 1px solid var(--wea-line);
+	border-radius: 14px;
+}
+
+.wwz-choice-box.is-off .wwz-choice {
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+.wwz-choice:disabled {
+	cursor: not-allowed;
+}
+
+.wwz-choice:disabled .wwz-choice__icon,
+.wwz-choice:disabled .wwz-choice__words,
+.wwz-choice:disabled > .wwz-icon {
+	opacity: 0.5;
+}
+
+.wwz-choice-needs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px 12px;
+	margin: 0;
+	padding: 12px 20px 12px 16px;
+	border-top: 1px solid var(--wea-line);
+	background: var(--wea-hover);
+	color: var(--wea-body);
+	font-size: 14px;
+	line-height: 20px;
+	text-align: left;
+}
+
+.wwz-choice-needs .wea-link {
+	font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wwz-choice > .wwz-icon {
+		transition: none;
+	}
+}
+
+.wwz-design {
+	max-width: 640px;
+	margin-inline: auto;
+}
+
+.wwz-design__row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.wwz-design__file {
+	min-width: 0;
+	max-width: 100%;
+	flex: 1 1 240px;
+	padding: 10px 12px;
+	border: 1px dashed var(--wea-select-line);
+	border-radius: 10px;
+	background: var(--wea-hover);
+	color: var(--wea-text);
+	font-family: inherit;
+	font-size: 14px;
+}
+
+.wwz-design__state {
+	margin: 12px 0 0;
+	color: var(--wea-text);
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.wwz-design__state:empty {
+	display: none;
+}
+
+
+/* "Get Free WPBun Pro": a short card under the ways to start, while Pro is not active. */
+.wwz-pro {
+	width: 100%;
+	padding: 16px 20px;
+	border: 1px solid var(--wea-line);
+	border-radius: 14px;
+	background: var(--wwz-card);
+	color: var(--wea-body);
+	text-align: left;
+}
+
+.wwz-pro__title {
+	margin: 0 0 8px;
+	color: var(--wea-text);
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.wwz-pro__list {
+	margin: 0 0 8px;
+	padding-left: 18px;
+	list-style: disc;
+}
+
+.wwz-pro__price {
+	margin: 0 0 12px;
+	color: var(--wea-text);
+}

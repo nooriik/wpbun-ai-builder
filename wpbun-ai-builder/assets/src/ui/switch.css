@@ -1,0 +1,49 @@
+/* Toggle, size sm: a 36 by 20 pill, WPBun blue when on in both themes. */
+.wea-switch {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 9999px;
+	background: none;
+	color: var(--wea-text-3);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	cursor: pointer;
+}
+
+.wea-switch__track {
+	position: relative;
+	width: 36px;
+	height: 20px;
+	border: 2px solid transparent;
+	border-radius: 9999px;
+	background: var(--wea-track);
+	transition: background-color 0.15s ease-out;
+}
+
+.wea-switch__track::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #ffffff;
+	box-shadow: var(--wea-shadow-sm);
+	transition: transform 0.15s ease-out;
+}
+
+.wea-switch[aria-checked="true"] .wea-switch__track {
+	background: var(--wea-brand);
+}
+
+.wea-switch[aria-checked="true"] .wea-switch__track::after {
+	transform: translateX(16px);
+}
+

@@ -1,0 +1,21 @@
+{
+    "about": "What a build without AI writes where the base design's sample text states something about the sample business. Read by WPBun_AI_Builder_Own_Content. A build from scratch does not use the sample pages (WPBun_AI_Builder_Scratch writes its own); these are for a build that picked base as a template.",
+    "omit": [],
+    "texts": {
+        "site.tagline": {
+            "area": "%Kind% in %area%",
+            "none": "%Kind%"
+        },
+        "site.description": {
+            "area": "%name%: %kind% in %area%.",
+            "none": "%name%: %kind%."
+        },
+        "site.strapline": "%Kind%",
+        "pages.home.hero.eyebrow": {
+            "area": "%Kind% in %area%",
+            "none": "%Kind%"
+        },
+        "pages.home.hero.title": "%name%",
+        "pages.about.header.title": "About %name%"
+    }
+}

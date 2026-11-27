@@ -1,0 +1,63 @@
+.wpbun-edit-ai *,
+.wpbun-edit-ai *::before,
+.wpbun-edit-ai *::after {
+	box-sizing: border-box;
+}
+
+/* wp-admin styles p, h2, ul and li by tag. :where() keeps this reset as weak as those rules, so every class below wins. */
+:where(.wpbun-edit-ai) p,
+:where(.wpbun-edit-ai) h1,
+:where(.wpbun-edit-ai) h2,
+:where(.wpbun-edit-ai) h3,
+:where(.wpbun-edit-ai) ul,
+:where(.wpbun-edit-ai) ol,
+:where(.wpbun-edit-ai) li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	color: inherit;
+}
+
+.wpbun-edit-ai [hidden] {
+	display: none !important;
+}
+
+.wpbun-edit-ai svg {
+	flex-shrink: 0;
+}
+
+.wea-sr {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+}
+
+/* The one focus ring of the app: 2 pixels, 2 pixels away. */
+.wpbun-edit-ai a,
+.wpbun-edit-ai button {
+	font-family: inherit;
+}
+
+.wpbun-edit-ai a:focus,
+.wpbun-edit-ai button:focus,
+.wpbun-edit-ai select:focus,
+.wpbun-edit-ai input:focus,
+.wpbun-edit-ai textarea:focus,
+.wpbun-edit-ai [tabindex]:focus {
+	outline: none;
+	box-shadow: none;
+}
+
+.wpbun-edit-ai a:focus-visible,
+.wpbun-edit-ai button:focus-visible,
+.wpbun-edit-ai [tabindex]:focus-visible {
+	outline: 2px solid var(--wea-focus);
+	outline-offset: 2px;
+}
+

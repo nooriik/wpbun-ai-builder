@@ -1,0 +1,16 @@
+/*
+ * Show.jsx: the workspace is drawn at 95% and its controls get 8 pixel corners; dialogs and menus sit outside it,
+ * at full size with 6 pixel corners.
+ */
+.wea-app {
+	--wea-r: 8px;
+
+	display: flex;
+	flex-direction: column;
+	width: calc(100vw / 0.95);
+	height: calc(100vh / 0.95);
+	height: calc(100dvh / 0.95);
+	zoom: 0.95;
+	background: var(--wea-surface);
+}
+

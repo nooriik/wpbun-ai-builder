@@ -1,0 +1,96 @@
+/* ------------------------------------------------------------------ widths */
+
+/* DeviceSwitch shows its words from 1280 pixels up; the header's own buttons fold into icons below that. */
+@media (max-width: 1279px) {
+	.wea-seg__label,
+	.wea-btn--collapses .wea-btn__label,
+	.wea-switch__label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+	}
+
+	.wea-btn--collapses {
+		width: 36px;
+		min-width: 36px;
+		padding: 0;
+	}
+
+	.wea-preview__tools .wea-btn__label {
+		position: static;
+		width: auto;
+		height: auto;
+		clip: auto;
+	}
+}
+
+@media (max-width: 1099px) {
+	.wea-top__site,
+	.wea-top__site + .wea-top__sep {
+		display: none;
+	}
+
+	.wpbun-edit-ai .wea-top__page {
+		max-width: 220px;
+	}
+}
+
+/* Below 900 pixels the panel and the preview take turns, and the rail lies along the bottom (WorkspaceRail). */
+@media (max-width: 899px) {
+	.wea-body {
+		flex-direction: column-reverse;
+	}
+
+	.wea-rail {
+		width: auto;
+		flex-direction: row;
+		justify-content: space-around;
+		padding: 4px;
+	}
+
+	.wea-rail__item--narrow {
+		display: block;
+	}
+
+	.wea-rail__tip {
+		top: auto;
+		bottom: 100%;
+		left: 50%;
+		margin: 0 0 8px;
+		transform: translateX(-50%);
+	}
+
+	.wea-left,
+	.wea-main {
+		width: auto;
+		max-width: none;
+		flex: 1;
+	}
+
+	.wea-body[data-show="panel"] .wea-main,
+	.wea-body[data-show="preview"] .wea-left,
+	.wea-resizer,
+	.wea-top__center,
+	.wea-top .wea-badge,
+	.wea-preview__size {
+		display: none;
+	}
+
+	.wea-top__bar {
+		gap: 8px;
+	}
+
+	.wea-top__name {
+		flex: 1;
+	}
+
+	.wpbun-edit-ai .wea-top__page {
+		min-width: 0;
+		max-width: none;
+		flex: 1;
+	}
+}
+

@@ -1,0 +1,22 @@
+@media (prefers-reduced-motion: reduce) {
+	.wea-bunny--working,
+	.wea-bunny--working .wea-bunny__ear,
+	.wea-bunny--working .wea-bunny__eyes,
+	.wea-skeleton span,
+	.wea-composer:focus-within {
+		animation: none;
+	}
+
+	.wea-shimmer {
+		background: none;
+		color: var(--wea-shimmer-base);
+		-webkit-text-fill-color: currentColor;
+		animation: none;
+	}
+
+	.wea-preview__sheet,
+	.wea-disclosure > svg {
+		transition: none;
+	}
+}
+

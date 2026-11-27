@@ -1,0 +1,20 @@
+/* The consent box of the contact form: the box first, its words beside it. */
+
+:where(.wpbun-form) .wpbun-form__consent:not(#wpbun) {
+	display: flex;
+	gap: var(--wpbun-form-s2);
+	align-items: flex-start;
+	font-weight: 400;
+	cursor: pointer;
+}
+
+:where(.wpbun-form) .wpbun-form__input.wpbun-form__check:not(#wpbun) {
+	flex: none;
+	width: 1.25rem;
+	height: 1.25rem;
+	margin: 0.125rem 0 0;
+	padding: 0;
+	accent-color: var(--wpbun-form-brand-dark);
+	-webkit-appearance: auto;
+	appearance: auto;
+}

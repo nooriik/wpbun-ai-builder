@@ -1,0 +1,1073 @@
+{
+    "source": [
+        "resources/js/Components/Builder/briefData.js",
+        "resources/js/Components/Builder/briefLogic.js"
+    ],
+    "note": "Written by wordpress/tools/sync-brief-data.php. Do not edit by hand.",
+    "default_language": "en",
+    "limits": {
+        "name_max": 80,
+        "other_max": 60,
+        "description_max": 2000,
+        "social_max": 8
+    },
+    "kinds": [
+        {
+            "key": "local_business",
+            "label": "Local business",
+            "type": "LocalBusiness"
+        },
+        {
+            "key": "trade",
+            "label": "Trade or home service",
+            "type": "HomeAndConstructionBusiness"
+        },
+        {
+            "key": "restaurant",
+            "label": "Restaurant",
+            "type": "Restaurant"
+        },
+        {
+            "key": "cafe",
+            "label": "Café or bakery",
+            "type": "CafeOrCoffeeShop"
+        },
+        {
+            "key": "shop",
+            "label": "Shop",
+            "type": "Store"
+        },
+        {
+            "key": "agency",
+            "label": "Agency",
+            "type": "ProfessionalService"
+        },
+        {
+            "key": "entrepreneur",
+            "label": "Entrepreneur or coach",
+            "type": "ProfessionalService"
+        },
+        {
+            "key": "portfolio",
+            "label": "Freelancer or portfolio",
+            "type": "ProfessionalService"
+        },
+        {
+            "key": "saas",
+            "label": "SaaS or software",
+            "type": "Organization"
+        },
+        {
+            "key": "gym",
+            "label": "Gym or fitness studio",
+            "type": "ExerciseGym"
+        },
+        {
+            "key": "spa",
+            "label": "Spa or beauty salon",
+            "type": "DaySpa"
+        },
+        {
+            "key": "dentist",
+            "label": "Dentist",
+            "type": "Dentist"
+        },
+        {
+            "key": "clinic",
+            "label": "Clinic or health practice",
+            "type": "MedicalClinic"
+        },
+        {
+            "key": "school",
+            "label": "School or classes",
+            "type": "School"
+        },
+        {
+            "key": "event",
+            "label": "Event",
+            "type": "Organization"
+        },
+        {
+            "key": "nonprofit",
+            "label": "Non-profit",
+            "type": "Organization"
+        },
+        {
+            "key": "blog",
+            "label": "Blog or magazine",
+            "type": "Organization"
+        },
+        {
+            "key": "directory",
+            "label": "Directory or listings",
+            "type": "OnlineBusiness"
+        }
+    ],
+    "types": [
+        {
+            "type": "Organization",
+            "label": "Company or organisation (no public address)",
+            "group": "General"
+        },
+        {
+            "type": "OnlineBusiness",
+            "label": "Online business",
+            "group": "General"
+        },
+        {
+            "type": "LocalBusiness",
+            "label": "Local business",
+            "group": "General"
+        },
+        {
+            "type": "ProfessionalService",
+            "label": "Professional service",
+            "group": "General"
+        },
+        {
+            "type": "Store",
+            "label": "Shop",
+            "group": "General"
+        },
+        {
+            "type": "Restaurant",
+            "label": "Restaurant",
+            "group": "Food and drink"
+        },
+        {
+            "type": "CafeOrCoffeeShop",
+            "label": "Café or coffee shop",
+            "group": "Food and drink"
+        },
+        {
+            "type": "Bakery",
+            "label": "Bakery",
+            "group": "Food and drink"
+        },
+        {
+            "type": "BarOrPub",
+            "label": "Bar or pub",
+            "group": "Food and drink"
+        },
+        {
+            "type": "FastFoodRestaurant",
+            "label": "Takeaway or fast food",
+            "group": "Food and drink"
+        },
+        {
+            "type": "IceCreamShop",
+            "label": "Ice cream shop",
+            "group": "Food and drink"
+        },
+        {
+            "type": "FoodEstablishment",
+            "label": "Other place that serves food",
+            "group": "Food and drink"
+        },
+        {
+            "type": "HomeAndConstructionBusiness",
+            "label": "Home services",
+            "group": "Home and trades"
+        },
+        {
+            "type": "Electrician",
+            "label": "Electrician",
+            "group": "Home and trades"
+        },
+        {
+            "type": "Plumber",
+            "label": "Plumber",
+            "group": "Home and trades"
+        },
+        {
+            "type": "RoofingContractor",
+            "label": "Roofer",
+            "group": "Home and trades"
+        },
+        {
+            "type": "HVACBusiness",
+            "label": "Heating and air conditioning",
+            "group": "Home and trades"
+        },
+        {
+            "type": "GeneralContractor",
+            "label": "Builder or contractor",
+            "group": "Home and trades"
+        },
+        {
+            "type": "HousePainter",
+            "label": "Painter and decorator",
+            "group": "Home and trades"
+        },
+        {
+            "type": "Locksmith",
+            "label": "Locksmith",
+            "group": "Home and trades"
+        },
+        {
+            "type": "MovingCompany",
+            "label": "Removals",
+            "group": "Home and trades"
+        },
+        {
+            "type": "MedicalClinic",
+            "label": "Medical clinic",
+            "group": "Health and care"
+        },
+        {
+            "type": "MedicalBusiness",
+            "label": "Health practice",
+            "group": "Health and care"
+        },
+        {
+            "type": "Dentist",
+            "label": "Dentist",
+            "group": "Health and care"
+        },
+        {
+            "type": "Physician",
+            "label": "Doctor",
+            "group": "Health and care"
+        },
+        {
+            "type": "Physiotherapy",
+            "label": "Physiotherapy",
+            "group": "Health and care"
+        },
+        {
+            "type": "Chiropractic",
+            "label": "Chiropractor",
+            "group": "Health and care"
+        },
+        {
+            "type": "Optician",
+            "label": "Optician",
+            "group": "Health and care"
+        },
+        {
+            "type": "Pharmacy",
+            "label": "Pharmacy",
+            "group": "Health and care"
+        },
+        {
+            "type": "VeterinaryCare",
+            "label": "Vet",
+            "group": "Health and care"
+        },
+        {
+            "type": "ChildCare",
+            "label": "Nursery or childcare",
+            "group": "Health and care"
+        },
+        {
+            "type": "BeautySalon",
+            "label": "Beauty salon",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "HairSalon",
+            "label": "Hairdresser or barber",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "NailSalon",
+            "label": "Nail salon",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "DaySpa",
+            "label": "Spa",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "TattooParlor",
+            "label": "Tattoo studio",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "HealthClub",
+            "label": "Health club or studio",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "ExerciseGym",
+            "label": "Gym",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "SportsActivityLocation",
+            "label": "Sports venue",
+            "group": "Beauty and fitness"
+        },
+        {
+            "type": "School",
+            "label": "School",
+            "group": "Education"
+        },
+        {
+            "type": "Preschool",
+            "label": "Preschool",
+            "group": "Education"
+        },
+        {
+            "type": "CollegeOrUniversity",
+            "label": "College or university",
+            "group": "Education"
+        },
+        {
+            "type": "Library",
+            "label": "Library",
+            "group": "Education"
+        },
+        {
+            "type": "LegalService",
+            "label": "Legal service",
+            "group": "Professional"
+        },
+        {
+            "type": "Attorney",
+            "label": "Lawyer",
+            "group": "Professional"
+        },
+        {
+            "type": "Notary",
+            "label": "Notary",
+            "group": "Professional"
+        },
+        {
+            "type": "AccountingService",
+            "label": "Accountant",
+            "group": "Professional"
+        },
+        {
+            "type": "FinancialService",
+            "label": "Financial service",
+            "group": "Professional"
+        },
+        {
+            "type": "InsuranceAgency",
+            "label": "Insurance agency",
+            "group": "Professional"
+        },
+        {
+            "type": "RealEstateAgent",
+            "label": "Estate agent",
+            "group": "Professional"
+        },
+        {
+            "type": "TravelAgency",
+            "label": "Travel agency",
+            "group": "Professional"
+        },
+        {
+            "type": "EmploymentAgency",
+            "label": "Recruitment agency",
+            "group": "Professional"
+        },
+        {
+            "type": "ClothingStore",
+            "label": "Clothes shop",
+            "group": "Shops"
+        },
+        {
+            "type": "ShoeStore",
+            "label": "Shoe shop",
+            "group": "Shops"
+        },
+        {
+            "type": "JewelryStore",
+            "label": "Jeweller",
+            "group": "Shops"
+        },
+        {
+            "type": "Florist",
+            "label": "Florist",
+            "group": "Shops"
+        },
+        {
+            "type": "FurnitureStore",
+            "label": "Furniture shop",
+            "group": "Shops"
+        },
+        {
+            "type": "HomeGoodsStore",
+            "label": "Homeware shop",
+            "group": "Shops"
+        },
+        {
+            "type": "HardwareStore",
+            "label": "Hardware shop",
+            "group": "Shops"
+        },
+        {
+            "type": "GardenStore",
+            "label": "Garden centre",
+            "group": "Shops"
+        },
+        {
+            "type": "ElectronicsStore",
+            "label": "Electronics shop",
+            "group": "Shops"
+        },
+        {
+            "type": "BookStore",
+            "label": "Bookshop",
+            "group": "Shops"
+        },
+        {
+            "type": "ToyStore",
+            "label": "Toy shop",
+            "group": "Shops"
+        },
+        {
+            "type": "SportingGoodsStore",
+            "label": "Sports shop",
+            "group": "Shops"
+        },
+        {
+            "type": "BikeStore",
+            "label": "Bike shop",
+            "group": "Shops"
+        },
+        {
+            "type": "PetStore",
+            "label": "Pet shop",
+            "group": "Shops"
+        },
+        {
+            "type": "GroceryStore",
+            "label": "Grocery shop",
+            "group": "Shops"
+        },
+        {
+            "type": "ConvenienceStore",
+            "label": "Convenience shop",
+            "group": "Shops"
+        },
+        {
+            "type": "AutoRepair",
+            "label": "Car repair",
+            "group": "Cars"
+        },
+        {
+            "type": "AutoBodyShop",
+            "label": "Body shop",
+            "group": "Cars"
+        },
+        {
+            "type": "AutoDealer",
+            "label": "Car dealer",
+            "group": "Cars"
+        },
+        {
+            "type": "AutoWash",
+            "label": "Car wash",
+            "group": "Cars"
+        },
+        {
+            "type": "Hotel",
+            "label": "Hotel",
+            "group": "Places to stay"
+        },
+        {
+            "type": "BedAndBreakfast",
+            "label": "Bed and breakfast",
+            "group": "Places to stay"
+        },
+        {
+            "type": "Hostel",
+            "label": "Hostel",
+            "group": "Places to stay"
+        },
+        {
+            "type": "Resort",
+            "label": "Resort",
+            "group": "Places to stay"
+        },
+        {
+            "type": "LodgingBusiness",
+            "label": "Other place to stay",
+            "group": "Places to stay"
+        },
+        {
+            "type": "DryCleaningOrLaundry",
+            "label": "Dry cleaner or laundry",
+            "group": "Other"
+        },
+        {
+            "type": "EntertainmentBusiness",
+            "label": "Entertainment venue",
+            "group": "Other"
+        }
+    ],
+    "languages": [
+        {
+            "code": "en",
+            "name": "English",
+            "own": "English"
+        },
+        {
+            "code": "en-gb",
+            "name": "English (United Kingdom)",
+            "own": "English (UK)"
+        },
+        {
+            "code": "fr",
+            "name": "French",
+            "own": "Français"
+        },
+        {
+            "code": "fr-ca",
+            "name": "French (Canada)",
+            "own": "Français (Canada)"
+        },
+        {
+            "code": "de",
+            "name": "German",
+            "own": "Deutsch"
+        },
+        {
+            "code": "es",
+            "name": "Spanish",
+            "own": "Español"
+        },
+        {
+            "code": "es-mx",
+            "name": "Spanish (Mexico)",
+            "own": "Español (México)"
+        },
+        {
+            "code": "it",
+            "name": "Italian",
+            "own": "Italiano"
+        },
+        {
+            "code": "pt",
+            "name": "Portuguese",
+            "own": "Português"
+        },
+        {
+            "code": "pt-br",
+            "name": "Portuguese (Brazil)",
+            "own": "Português (Brasil)"
+        },
+        {
+            "code": "nl",
+            "name": "Dutch",
+            "own": "Nederlands"
+        },
+        {
+            "code": "sv",
+            "name": "Swedish",
+            "own": "Svenska"
+        },
+        {
+            "code": "da",
+            "name": "Danish",
+            "own": "Dansk"
+        },
+        {
+            "code": "nb",
+            "name": "Norwegian",
+            "own": "Norsk bokmål"
+        },
+        {
+            "code": "fi",
+            "name": "Finnish",
+            "own": "Suomi"
+        },
+        {
+            "code": "is",
+            "name": "Icelandic",
+            "own": "Íslenska"
+        },
+        {
+            "code": "pl",
+            "name": "Polish",
+            "own": "Polski"
+        },
+        {
+            "code": "cs",
+            "name": "Czech",
+            "own": "Čeština"
+        },
+        {
+            "code": "sk",
+            "name": "Slovak",
+            "own": "Slovenčina"
+        },
+        {
+            "code": "hu",
+            "name": "Hungarian",
+            "own": "Magyar"
+        },
+        {
+            "code": "ro",
+            "name": "Romanian",
+            "own": "Română"
+        },
+        {
+            "code": "hr",
+            "name": "Croatian",
+            "own": "Hrvatski"
+        },
+        {
+            "code": "sl",
+            "name": "Slovenian",
+            "own": "Slovenščina"
+        },
+        {
+            "code": "lt",
+            "name": "Lithuanian",
+            "own": "Lietuvių"
+        },
+        {
+            "code": "lv",
+            "name": "Latvian",
+            "own": "Latviešu"
+        },
+        {
+            "code": "et",
+            "name": "Estonian",
+            "own": "Eesti"
+        },
+        {
+            "code": "ca",
+            "name": "Catalan",
+            "own": "Català"
+        },
+        {
+            "code": "tr",
+            "name": "Turkish",
+            "own": "Türkçe"
+        },
+        {
+            "code": "id",
+            "name": "Indonesian",
+            "own": "Bahasa Indonesia"
+        },
+        {
+            "code": "ms",
+            "name": "Malay",
+            "own": "Bahasa Melayu"
+        },
+        {
+            "code": "vi",
+            "name": "Vietnamese",
+            "own": "Tiếng Việt"
+        },
+        {
+            "code": "tl",
+            "name": "Filipino",
+            "own": "Filipino"
+        },
+        {
+            "code": "sw",
+            "name": "Swahili",
+            "own": "Kiswahili"
+        },
+        {
+            "code": "af",
+            "name": "Afrikaans",
+            "own": "Afrikaans"
+        },
+        {
+            "code": "el",
+            "name": "Greek",
+            "own": "Ελληνικά"
+        },
+        {
+            "code": "ru",
+            "name": "Russian",
+            "own": "Русский"
+        },
+        {
+            "code": "uk",
+            "name": "Ukrainian",
+            "own": "Українська"
+        },
+        {
+            "code": "bg",
+            "name": "Bulgarian",
+            "own": "Български"
+        },
+        {
+            "code": "sr",
+            "name": "Serbian",
+            "own": "Српски"
+        },
+        {
+            "code": "ar",
+            "name": "Arabic",
+            "own": "العربية",
+            "rtl": true,
+            "fonts": true
+        },
+        {
+            "code": "he",
+            "name": "Hebrew",
+            "own": "עברית",
+            "rtl": true,
+            "fonts": true
+        },
+        {
+            "code": "fa",
+            "name": "Persian",
+            "own": "فارسی",
+            "rtl": true,
+            "fonts": true
+        },
+        {
+            "code": "ur",
+            "name": "Urdu",
+            "own": "اردو",
+            "rtl": true,
+            "fonts": true
+        },
+        {
+            "code": "hi",
+            "name": "Hindi",
+            "own": "हिन्दी",
+            "fonts": true
+        },
+        {
+            "code": "bn",
+            "name": "Bengali",
+            "own": "বাংলা",
+            "fonts": true
+        },
+        {
+            "code": "ta",
+            "name": "Tamil",
+            "own": "தமிழ்",
+            "fonts": true
+        },
+        {
+            "code": "th",
+            "name": "Thai",
+            "own": "ไทย",
+            "fonts": true
+        },
+        {
+            "code": "ja",
+            "name": "Japanese",
+            "own": "日本語",
+            "fonts": true
+        },
+        {
+            "code": "ko",
+            "name": "Korean",
+            "own": "한국어",
+            "fonts": true
+        },
+        {
+            "code": "zh",
+            "name": "Chinese (Simplified)",
+            "own": "简体中文",
+            "fonts": true
+        },
+        {
+            "code": "zh-hant",
+            "name": "Chinese (Traditional)",
+            "own": "繁體中文",
+            "fonts": true
+        }
+    ],
+    "countries": [
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AI",
+        "AL",
+        "AM",
+        "AO",
+        "AR",
+        "AS",
+        "AT",
+        "AU",
+        "AW",
+        "AX",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BE",
+        "BF",
+        "BG",
+        "BH",
+        "BI",
+        "BJ",
+        "BL",
+        "BM",
+        "BN",
+        "BO",
+        "BQ",
+        "BR",
+        "BS",
+        "BT",
+        "BW",
+        "BY",
+        "BZ",
+        "CA",
+        "CC",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CK",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CW",
+        "CX",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "EG",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FK",
+        "FM",
+        "FO",
+        "FR",
+        "GA",
+        "GB",
+        "GD",
+        "GE",
+        "GF",
+        "GG",
+        "GH",
+        "GI",
+        "GL",
+        "GM",
+        "GN",
+        "GP",
+        "GQ",
+        "GR",
+        "GT",
+        "GU",
+        "GW",
+        "GY",
+        "HK",
+        "HN",
+        "HR",
+        "HT",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IM",
+        "IN",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JE",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KY",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MF",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MP",
+        "MQ",
+        "MR",
+        "MS",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NC",
+        "NE",
+        "NF",
+        "NG",
+        "NI",
+        "NL",
+        "NO",
+        "NP",
+        "NR",
+        "NU",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PF",
+        "PG",
+        "PH",
+        "PK",
+        "PL",
+        "PM",
+        "PR",
+        "PS",
+        "PT",
+        "PW",
+        "PY",
+        "QA",
+        "RE",
+        "RO",
+        "RS",
+        "RU",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SH",
+        "SI",
+        "SK",
+        "SL",
+        "SM",
+        "SN",
+        "SO",
+        "SR",
+        "SS",
+        "ST",
+        "SV",
+        "SX",
+        "SY",
+        "SZ",
+        "TC",
+        "TD",
+        "TG",
+        "TH",
+        "TJ",
+        "TK",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VC",
+        "VE",
+        "VG",
+        "VI",
+        "VN",
+        "VU",
+        "WF",
+        "WS",
+        "YE",
+        "YT",
+        "ZA",
+        "ZM",
+        "ZW"
+    ],
+    "networks": [
+        {
+            "key": "instagram",
+            "label": "Instagram",
+            "match": "(^|\\.)instagram\\.com$",
+            "base": "https://www.instagram.com/"
+        },
+        {
+            "key": "facebook",
+            "label": "Facebook",
+            "match": "(^|\\.)facebook\\.com$",
+            "base": "https://www.facebook.com/"
+        },
+        {
+            "key": "linkedin",
+            "label": "LinkedIn",
+            "match": "(^|\\.)linkedin\\.com$",
+            "base": "https://www.linkedin.com/company/"
+        },
+        {
+            "key": "youtube",
+            "label": "YouTube",
+            "match": "(^|\\.)(youtube\\.com|youtu\\.be)$",
+            "base": "https://www.youtube.com/@"
+        },
+        {
+            "key": "tiktok",
+            "label": "TikTok",
+            "match": "(^|\\.)tiktok\\.com$",
+            "base": "https://www.tiktok.com/@"
+        },
+        {
+            "key": "x",
+            "label": "X",
+            "match": "(^|\\.)(x\\.com|twitter\\.com)$",
+            "base": "https://x.com/"
+        },
+        {
+            "key": "pinterest",
+            "label": "Pinterest",
+            "match": "(^|\\.)pinterest\\.[a-z.]+$",
+            "base": "https://www.pinterest.com/"
+        },
+        {
+            "key": "google",
+            "label": "Google",
+            "match": "(^|\\.)(google\\.[a-z.]+|g\\.page|goo\\.gl)$",
+            "base": null
+        },
+        {
+            "key": "yelp",
+            "label": "Yelp",
+            "match": "(^|\\.)yelp\\.[a-z.]+$",
+            "base": null
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+/* StatusBadge: a solid fill with white text, the same in both themes. */
+.wea-badge {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	height: 24px;
+	padding: 0 8px;
+	border-radius: 4px;
+	color: #ffffff;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.wea-badge--neutral {
+	background: #4b5563;
+}
+
+.wea-badge--success {
+	background: #15803d;
+}
+

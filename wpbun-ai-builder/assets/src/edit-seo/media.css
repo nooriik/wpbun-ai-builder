@@ -1,0 +1,31 @@
+/* The picture list, when the WordPress media window is not on the page */
+.wes-media {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+	gap: 8px;
+}
+
+.wes-media__item {
+	appearance: none;
+	padding: 0;
+	border: 2px solid transparent;
+	border-radius: 6px;
+	background: var(--wes-raised);
+	aspect-ratio: 1;
+	overflow: hidden;
+	cursor: pointer;
+}
+
+.wes-media__item:hover,
+.wes-media__item:focus-visible {
+	border-color: var(--wes-focus);
+	outline: none;
+}
+
+.wes-media__item img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+

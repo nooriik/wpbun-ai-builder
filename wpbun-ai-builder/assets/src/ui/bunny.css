@@ -1,0 +1,85 @@
+/* BunnyAvatar: the ring is always reserved, 2 pixels. */
+@property --wea-angle {
+	syntax: "<angle>";
+	initial-value: 0deg;
+	inherits: false;
+}
+
+@keyframes wea-turn {
+	to {
+		--wea-angle: 360deg;
+	}
+}
+
+@keyframes wea-ear {
+	0%,
+	84%,
+	100% {
+		transform: rotate(0deg);
+	}
+
+	88% {
+		transform: rotate(-12deg);
+	}
+
+	92% {
+		transform: rotate(0deg);
+	}
+
+	95% {
+		transform: rotate(-7deg);
+	}
+}
+
+@keyframes wea-blink {
+	0%,
+	92%,
+	100% {
+		transform: scaleY(1);
+	}
+
+	95% {
+		transform: scaleY(0.15);
+	}
+}
+
+.wea-bunny {
+	display: inline-flex;
+	flex-shrink: 0;
+	padding: 2px;
+	border-radius: 50%;
+}
+
+.wea-bunny--working {
+	background: conic-gradient(from var(--wea-angle), #0057a5, #7c3aed, #ec4899, #f59e0b, #3d8bd9, #0057a5);
+	animation: wea-turn 2.4s linear infinite;
+}
+
+.wea-bunny__disc {
+	display: flex;
+	width: 100%;
+	height: 100%;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	border-radius: 50%;
+	background: var(--wea-avatar);
+}
+
+.wea-bunny__disc svg {
+	width: 100%;
+	height: 100%;
+}
+
+.wea-bunny--working .wea-bunny__ear {
+	transform-box: fill-box;
+	transform-origin: 50% 100%;
+	animation: wea-ear 5.5s ease-in-out infinite;
+}
+
+.wea-bunny--working .wea-bunny__eyes {
+	transform-box: fill-box;
+	transform-origin: 50% 50%;
+	animation: wea-blink 4.2s ease-in-out infinite;
+}
+

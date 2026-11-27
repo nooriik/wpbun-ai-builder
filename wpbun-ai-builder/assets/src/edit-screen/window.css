@@ -1,0 +1,57 @@
+/*
+ * "Edit with AI": the full-window workspace (assets/edit-screen.js).
+ *
+ * Everything is under body.wpbun-edit-ai-open or .wpbun-edit-ai, so no other admin screen is touched.
+ *
+ * The values are those of WPBun's own AI Builder workspace, component by component (resources/js/Components/Builder
+ * and resources/js/Components/UI/Detail; the table is in docs/wordpress-builder/round-5-edit-screen.md). Each rule
+ * names the component it copies. Colours are never written in a rule: they are the names below, light first, and
+ * their dark twins, which are the app's dark theme value for value (resources/css/app.css, the block under
+ * html[data-builder-theme="dark"]; the names live in tokens.css as --wpbun-dark-*). Dark is the default.
+ */
+
+/* ------------------------------------------------------------------ the window */
+
+body.wpbun-edit-ai-open {
+	overflow: hidden;
+}
+
+/*
+ * Before the shell is drawn and while the script loads, the page behind it already has the screen's own colour
+ * (the server puts the user's theme on the body), never wp-admin's grey or white.
+ */
+html:has(body.wpbun-edit-ai-open.wpbun-edit-ai-dark),
+body.wpbun-edit-ai-open.wpbun-edit-ai-dark {
+	color-scheme: dark;
+	background: #1f1f1f;
+}
+
+html:has(body.wpbun-edit-ai-open.wpbun-edit-ai-light),
+body.wpbun-edit-ai-open.wpbun-edit-ai-light {
+	color-scheme: light;
+	background: #ffffff;
+}
+
+/* Nothing of wp-admin shows through or pushes the workspace: menu, toolbar, footer and every notice. */
+body.wpbun-edit-ai-open #adminmenumain,
+body.wpbun-edit-ai-open #wpadminbar,
+body.wpbun-edit-ai-open #wpfooter,
+body.wpbun-edit-ai-open .notice,
+body.wpbun-edit-ai-open .update-nag,
+body.wpbun-edit-ai-open .updated,
+body.wpbun-edit-ai-open .error,
+body.wpbun-edit-ai-open #screen-meta,
+body.wpbun-edit-ai-open #screen-meta-links {
+	display: none;
+}
+
+html.wp-toolbar:has(body.wpbun-edit-ai-open) {
+	padding-top: 0;
+}
+
+body.wpbun-edit-ai-open #wpcontent,
+body.wpbun-edit-ai-open #wpbody-content {
+	margin: 0;
+	padding: 0;
+}
+

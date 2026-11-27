@@ -1,0 +1,203 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Start from scratch: Clean",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "brand",
+                    "name": "Brand",
+                    "color": "#24524a"
+                },
+                {
+                    "slug": "brand-dark",
+                    "name": "Brand dark",
+                    "color": "#173a34"
+                },
+                {
+                    "slug": "brand-soft",
+                    "name": "Brand soft",
+                    "color": "#e6eeeb"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Accent",
+                    "color": "#c8743a"
+                },
+                {
+                    "slug": "accent-dark",
+                    "name": "Accent dark",
+                    "color": "#9c5422"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Accent soft",
+                    "color": "#f6e9de"
+                },
+                {
+                    "slug": "button",
+                    "name": "Button",
+                    "color": "#24524a"
+                },
+                {
+                    "slug": "button-ink",
+                    "name": "Button ink",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "button-hover",
+                    "name": "Button hover",
+                    "color": "#173a34"
+                },
+                {
+                    "slug": "button-light",
+                    "name": "Button light",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "button-light-ink",
+                    "name": "Button light ink",
+                    "color": "#17191c"
+                },
+                {
+                    "slug": "button-light-hover",
+                    "name": "Button light hover",
+                    "color": "#f4f2ee"
+                },
+                {
+                    "slug": "ink",
+                    "name": "Ink",
+                    "color": "#17191c"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Muted",
+                    "color": "#575e66"
+                },
+                {
+                    "slug": "line",
+                    "name": "Line",
+                    "color": "#e2dfd8"
+                },
+                {
+                    "slug": "cream",
+                    "name": "Cream",
+                    "color": "#fbfaf8"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Surface",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "soft",
+                    "name": "Soft",
+                    "color": "#f4f2ee"
+                },
+                {
+                    "slug": "night",
+                    "name": "Night",
+                    "color": "#13211e"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Heading",
+                    "fontFamily": "\"Inter Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+                },
+                {
+                    "slug": "body",
+                    "name": "Body",
+                    "fontFamily": "\"Inter Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+                }
+            ]
+        },
+        "spacing": {
+            "spacingSizes": [
+                {
+                    "slug": "20",
+                    "name": "Space 1",
+                    "size": "4px"
+                },
+                {
+                    "slug": "30",
+                    "name": "Space 2",
+                    "size": "8px"
+                },
+                {
+                    "slug": "40",
+                    "name": "Space 3",
+                    "size": "16px"
+                },
+                {
+                    "slug": "50",
+                    "name": "Space 4",
+                    "size": "24px"
+                },
+                {
+                    "slug": "60",
+                    "name": "Space 5",
+                    "size": "48px"
+                },
+                {
+                    "slug": "70",
+                    "name": "Space 6",
+                    "size": "80px"
+                },
+                {
+                    "slug": "80",
+                    "name": "Space 7",
+                    "size": "128px"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "sm": "6px",
+                "md": "10px",
+                "lg": "14px",
+                "xl": "20px",
+                "pill": "999px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--cream)",
+            "text": "var(--wp--preset--color--ink)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--brand-dark)"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--button)",
+                    "text": "var(--wp--preset--color--button-ink)"
+                },
+                "border": {
+                    "radius": "var(--wp--custom--radius--md)"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--button-hover)"
+                    }
+                }
+            }
+        }
+    }
+}

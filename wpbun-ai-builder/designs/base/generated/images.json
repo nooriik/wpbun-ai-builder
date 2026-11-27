@@ -1,0 +1,125 @@
+{
+    "source": "hand-written",
+    "images": [
+        {
+            "file": "feature-peaks.jpg",
+            "src": "/images/feature-peaks.jpg",
+            "bytes": 75536,
+            "width": 840,
+            "height": 1000,
+            "sha256": "74bde0c78fbaa1ca7032549b4ae31d75784f996c61d6926d23368c0f367ca754"
+        },
+        {
+            "file": "solution-dawn.jpg",
+            "src": "/images/solution-dawn.jpg",
+            "bytes": 53897,
+            "width": 1100,
+            "height": 760,
+            "sha256": "2659ad4e3d37c12d5b4e5f5aca57c8c0d2f34658382ab7e3db744e7014dbe33d"
+        },
+        {
+            "file": "story-studio.jpg",
+            "src": "/images/story-studio.jpg",
+            "bytes": 197204,
+            "width": 1600,
+            "height": 1000,
+            "sha256": "f8306431030f701b48ff62c6619b65f4227a6321ad2e073dd954ee50bd6f292a"
+        },
+        {
+            "file": "why-valley.jpg",
+            "src": "/images/why-valley.jpg",
+            "bytes": 75743,
+            "width": 1200,
+            "height": 1100,
+            "sha256": "3433c0b9adb02c92684be6d392444681908456510f702ac961f7cb3086094bb9"
+        },
+        {
+            "file": "care-visit.jpg",
+            "src": "/images/care-visit.jpg",
+            "bytes": 100534,
+            "width": 1200,
+            "height": 900,
+            "sha256": "6439967f4a4caec5e99547bab4d572ca5c4b3776043686ac76e3931ba4559d01"
+        },
+        {
+            "file": "food-counter.jpg",
+            "src": "/images/food-counter.jpg",
+            "bytes": 145729,
+            "width": 800,
+            "height": 1200,
+            "sha256": "355ee3b567dfaada1cf6ea2878ddb3fb89622f90332de59842a269d10838237f"
+        },
+        {
+            "file": "food-croissant.jpg",
+            "src": "/images/food-croissant.jpg",
+            "bytes": 104686,
+            "width": 1200,
+            "height": 800,
+            "sha256": "b561d2542375bf6b31d735619e39d90833fca62be8415c02c91604b9fc999323"
+        },
+        {
+            "file": "food-lattes.jpg",
+            "src": "/images/food-lattes.jpg",
+            "bytes": 107696,
+            "width": 900,
+            "height": 700,
+            "sha256": "15741aaf8ee230768f31e81b84118b40e0d7dead79d3a7dfea03a719aca0d340"
+        },
+        {
+            "file": "food-room.jpg",
+            "src": "/images/food-room.jpg",
+            "bytes": 150883,
+            "width": 800,
+            "height": 1200,
+            "sha256": "e9d184a51f14a8f86ec50e38b56be4f52cd81f089e28b4e406248e19aaf7c052"
+        },
+        {
+            "file": "food-saucer.jpg",
+            "src": "/images/food-saucer.jpg",
+            "bytes": 68989,
+            "width": 800,
+            "height": 1200,
+            "sha256": "e536355404e4679f08761c3f5ee954c4349a6b994b5f63ee9614f1c893a07317"
+        },
+        {
+            "file": "home-evening.jpg",
+            "src": "/images/home-evening.jpg",
+            "bytes": 284357,
+            "width": 1300,
+            "height": 1340,
+            "sha256": "2009c6f8c6a5981e7418b21b87275eb3c4b5a7384b03f375a6edfcd1b85d4cb8"
+        },
+        {
+            "file": "home-kitchen.jpg",
+            "src": "/images/home-kitchen.jpg",
+            "bytes": 118011,
+            "width": 1300,
+            "height": 1160,
+            "sha256": "cdeb239c9eed8f51440db106022a15d06e2ed53a892a0deee81e2e0e0c346c5d"
+        },
+        {
+            "file": "home-living.jpg",
+            "src": "/images/home-living.jpg",
+            "bytes": 190395,
+            "width": 1300,
+            "height": 1340,
+            "sha256": "f04bb18c5b7bb84de906f050569893e8b479afeb4370bdf91bdefb8bf5576a34"
+        },
+        {
+            "file": "home-pendants.jpg",
+            "src": "/images/home-pendants.jpg",
+            "bytes": 212525,
+            "width": 1400,
+            "height": 1270,
+            "sha256": "41313e7a207bc52651cd5e9da2e676219854b625ba0bfbffe6519621ad025939"
+        },
+        {
+            "file": "home-shop.jpg",
+            "src": "/images/home-shop.jpg",
+            "bytes": 215584,
+            "width": 1300,
+            "height": 1340,
+            "sha256": "edf9ab2af93cff413ac759b82084fed04e840848584dd5c707e0a4081626f75a"
+        }
+    ]
+}

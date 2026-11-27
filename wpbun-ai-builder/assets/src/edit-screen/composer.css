@@ -1,0 +1,102 @@
+/* The foot of the chat and the Composer. */
+.wea-chat__foot {
+	flex-shrink: 0;
+	padding: 12px;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wea-chat__foot > * + * {
+	margin-top: 8px;
+}
+
+.wea-composer {
+	--wea-fill: var(--wea-surface);
+
+	margin: 0;
+	padding: 8px;
+	border: 1px solid var(--wea-line);
+	border-radius: 16px;
+	background: var(--wea-surface);
+	box-shadow: var(--wea-shadow-sm);
+}
+
+.wpbun-edit-ai[data-theme="dark"] .wea-composer {
+	--wea-fill: #1f1f1f;
+}
+
+.wea-composer > * + * {
+	margin-top: 8px;
+}
+
+/*
+ * While the chat box has the keyboard its 1px border takes the focus blue. The app turns a gradient border here
+ * (.option-card-highlight); the owner asked for none on this screen.
+ */
+.wea-composer:focus-within {
+	border-color: var(--wea-focus);
+}
+
+.wpbun-edit-ai .wea-composer__input {
+	display: block;
+	width: 100%;
+	min-height: 36px;
+	max-height: 160px;
+	margin: 0;
+	padding: 8px 12px;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	color: var(--wea-text-2);
+	font-family: inherit;
+	font-size: 14px;
+	line-height: 20px;
+	resize: none;
+}
+
+.wpbun-edit-ai .wea-composer__input:focus {
+	border: 0;
+	box-shadow: none;
+	outline: none;
+}
+
+.wpbun-edit-ai .wea-composer__input:disabled {
+	background: transparent;
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.wea-composer__row {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+/* .builder-ai-send */
+.wea-composer__send {
+	display: inline-flex;
+	width: 32px;
+	height: 32px;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: linear-gradient(135deg, #0057a5, #7c3aed 55%, #be185d);
+	color: #ffffff;
+	cursor: pointer;
+}
+
+.wea-composer__send:hover:not(:disabled) {
+	filter: brightness(0.92);
+}
+
+.wea-composer__send:disabled {
+	background: var(--wea-off);
+	color: var(--wea-off-text);
+	cursor: not-allowed;
+}
+

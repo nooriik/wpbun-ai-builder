@@ -1,0 +1,205 @@
+/*
+ * The adapter between WordPress's core blocks and a design's own classes. Shared by every design; loaded before
+ * design.css, on the site and in the editor.
+ *
+ * A design's patterns are core blocks that carry the classes of the Astro markup. Two things stand between those
+ * classes and the look they describe, and this file removes both, inside a WPBun section (`.wpbun-section`) only:
+ *
+ *   A. WordPress's own spacing and resets differ from the ones the design was written on (Tailwind's Preflight).
+ *   B. Some core blocks wrap their content: the classes land on the wrapper, the visible thing is inside it.
+ *
+ * How strong a rule is. Every selector here is `:where(…):not(#wpbun)`: stronger than any class WordPress writes,
+ * weaker than every rule of design.css (which is built inside `:is(.wp-site-blocks, .editor-styles-wrapper)
+ * :not(#wpbun)`). What a customer sets in the editor's sidebar is an inline style or a `has-…` class marked
+ * important, so it still wins over both. No colour is set here: colours come from the presets.
+ */
+
+/* A1. Every element sizes by its border box, as under Preflight (`*, ::before, ::after { box-sizing: border-box }`). */
+:where(.wpbun-section, .wpbun-section *):not(#wpbun),
+:where(.wpbun-section, .wpbun-section *):not(#wpbun)::before,
+:where(.wpbun-section, .wpbun-section *):not(#wpbun)::after {
+	box-sizing: border-box;
+}
+
+/* A2. No spacing between blocks but the design's own. WordPress puts its block gap above every child of a group
+   (`:root :where(.is-layout-flow) > * { margin-block-start }`) and browsers give paragraphs, headings, lists and
+   figures a margin. The utilities (mt-*, space-y-*, gap-*) are the only spacing in a section. */
+:where(.wpbun-section, .wpbun-section *):not(#wpbun) {
+	margin-block: 0;
+}
+:where(.wpbun-section figure):not(#wpbun) {
+	margin-inline: 0;
+}
+
+/* A2b. A paragraph, heading or list the owner adds by hand inside a section has no class of the design, so A2
+   left it stuck to the block above. It gets the theme's block gap. On the site such a block has no class of its
+   own; in the editor every block has classes, so the editor script marks it `wpbun-plain` (editor-panel.js). */
+:where(.wpbun-section :is(p:not([class]), [class='wp-block-heading'], [class='wp-block-list'], .wpbun-plain):not(:first-child)):not(#wpbun) {
+	margin-block-start: var(--wp--style--block-gap, 1.2rem);
+}
+
+/* A3. core/list: no bullets and no indent (Preflight: `ol, ul { list-style: none }`, `* { padding: 0 }`). */
+:where(.wpbun-section :is(ul, ol)):not(#wpbun) {
+	padding: 0;
+	list-style: none;
+}
+
+/* A4. A link looks like the words around it (Preflight: `a { color: inherit; text-decoration: inherit }`).
+   theme.json colours and underlines links. */
+:where(.wpbun-section a):not(#wpbun) {
+	color: inherit;
+	text-decoration: inherit;
+}
+
+/* A5. A photo is a block that never runs wider than its box (Preflight: `img { display: block; max-width: 100%;
+   height: auto }`). */
+:where(.wpbun-section img):not(#wpbun) {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+/* A6. A button a design's script adds (slider arrows, tabs) starts bare, as under Preflight
+   (`button { font: inherit; color: inherit; background-color: transparent }`, `* { border: 0 solid; padding: 0 }`). */
+:where(.wpbun-section button):not(#wpbun) {
+	padding: 0;
+	border: 0 solid;
+	border-radius: 0;
+	background-color: transparent;
+	color: inherit;
+	font: inherit;
+	letter-spacing: inherit;
+	cursor: pointer;
+}
+
+/* A7. Sections run from edge to edge and touch each other. The page content has side padding
+   (`.has-global-padding`) and pulls full-width blocks back out with negative margins; the theme's parts and the
+   page's blocks get the block gap above them. Where a page holds WPBun sections the padding is taken off, and the
+   blocks a customer puts between sections keep their distance from the screen edge through their width. */
+:where(.has-global-padding:has(> .wpbun-section)):not(#wpbun) {
+	padding-inline: 0;
+}
+:where(.has-global-padding:has(> .wpbun-section) > .wpbun-section):not(#wpbun) {
+	margin-inline: 0;
+}
+:where(.has-global-padding:has(> .wpbun-section) > :not(.alignfull, .wpbun-section)):not(#wpbun) {
+	max-width: min(var(--wp--style--global--content-size), calc(100% - 2 * var(--wp--style--root--padding-left, 0px)));
+}
+:where(.wp-site-blocks:has(.wpbun-section) > *):not(#wpbun) {
+	margin-block-start: 0;
+}
+
+/* B1. core/image: the classes are on the figure, the photo is the img inside. A figure that says how its photo
+   is cropped (`object-cover`) has a box of its own (h-full, aspect-*, absolute inset-0), and the photo fills it.
+   In the editor the img carries an inline `height: auto` and sits in one more div while the block is selected;
+   the two `!important` are for those and change nothing on the site. */
+:where(.wpbun-section .wp-block-image.object-cover img):not(#wpbun) {
+	width: 100%;
+	height: 100% !important;
+	max-width: none;
+	object-fit: cover;
+	border-radius: inherit;
+}
+:where(.wpbun-section .wp-block-image.object-cover > div):not(#wpbun) {
+	width: 100% !important;
+	height: 100% !important;
+}
+
+/* B2. core/image under a gradient. In Astro the gradient is an empty div over the photo; an empty block would
+   show as a placeholder in the editor. The gradient classes (bg-linear-*, from-*, via-*, to-*) sit on the figure
+   instead, where the photo hides them, and this draws the same gradient over the photo. */
+:where(.wpbun-section .wp-block-image[class*='bg-linear-']):not(#wpbun)::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	background-image: inherit;
+	pointer-events: none;
+}
+
+/* B3. core/button: the classes are on the wrapper div, the link is inside. The link drops WordPress's button
+   look (colour, padding, radius, size from theme.json) and takes the wrapper's, and its `::after` covers the
+   wrapper so the whole button is the link. A design that needs the link itself to look like something says so in
+   its own stylesheet. */
+:where(.wpbun-section .wp-block-button):not(#wpbun) {
+	position: relative;
+}
+:where(.wpbun-section .wp-block-button__link):not(#wpbun) {
+	padding: 0;
+	border: 0;
+	border-radius: inherit;
+	background: none;
+	box-shadow: none;
+	color: inherit;
+	font: inherit;
+	letter-spacing: inherit;
+	text-align: inherit;
+	text-decoration: none;
+}
+:where(.wpbun-section .wp-block-button__link):not(#wpbun)::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+}
+:where(.wpbun-section .wp-block-button__link:focus-visible):not(#wpbun) {
+	outline: none;
+}
+:where(.wpbun-section .wp-block-button__link:focus-visible):not(#wpbun)::after {
+	outline: 3px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* B4. core/buttons: the row around one or more buttons. WordPress makes it a wrapping flex row with its own gap;
+   the gap goes, so a row is spaced by its classes (flex-wrap gap-2) and a single button sits where its margin
+   puts it. */
+:where(.wpbun-section .wp-block-buttons):not(#wpbun) {
+	gap: 0;
+}
+
+/* B5. core/details: the summary is the row that opens the answer (Preflight: `summary { display: list-item }`
+   stays; the pointer shows it can be pressed). */
+:where(.wpbun-section summary):not(#wpbun) {
+	cursor: pointer;
+}
+
+/* B6. core/site-title and core/site-logo: WordPress sizes the title as a heading and gives the logo link a line
+   box. Inside a section both follow the classes on the block. */
+:where(.wpbun-section .wp-block-site-title):not(#wpbun) {
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+}
+:where(.wpbun-section .wp-block-site-logo a):not(#wpbun) {
+	display: block;
+}
+
+/* C. A carousel: `.wpbun-carousel` around a row `.wpbun-carousel-track` (a group of core blocks, or the list of
+   a Query Loop). The row scrolls sideways and snaps to a slide with CSS alone, so it works by touch, by trackpad
+   and without a script; view.js adds the buttons, the dots and the keys. A slide is as wide as `--wpbun-slide`
+   (set by the design on the row). In the editor the slides wrap onto rows instead, so each one can be reached
+   and edited like any other block. */
+:where(.wpbun-section .wpbun-carousel-track):not(#wpbun) {
+	display: flex;
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+}
+:where(.wpbun-section .wpbun-carousel-track > *):not(#wpbun) {
+	flex: 0 0 var(--wpbun-slide, 85%);
+	min-width: 0;
+	max-width: 100%;
+	scroll-snap-align: start;
+}
+:where(.editor-styles-wrapper .wpbun-section .wpbun-carousel-track):not(#wpbun) {
+	flex-wrap: wrap;
+	overflow-x: visible;
+	scroll-snap-type: none;
+}
+:where(.editor-styles-wrapper .wpbun-section .wpbun-carousel-track > *):not(#wpbun) {
+	flex: 1 1 260px;
+}
+:where(.wpbun-section .wpbun-carousel__controls [hidden]):not(#wpbun) {
+	display: none;
+}

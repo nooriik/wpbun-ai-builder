@@ -1,0 +1,81 @@
+/*
+ * The SEO panel of Edit with AI (assets/edit-seo.js). Dark by default, light with data-theme="light".
+ *
+ * The controls are the screen's own classes (.wea-panel__*, .wea-field, .wea-input, .wea-btn, .wea-seg, .wea-switch,
+ * .wea-badge, .wea-banner, .wea-picker of edit-screen.css). This file only places them and draws what the screen has
+ * not: the search result, the shared card, the check and the list of pages. Its colours come from the --wpbun-*
+ * variables of tokens.css through the --wes-* names below. The light status colours have no token, so they are the
+ * values edit-screen.css uses. One accent, no gradients, no shadows that glow, no icons.
+ */
+.wpbun-edit-seo {
+	--wes-page: var(--wpbun-dark-page, #191919);
+	--wes-panel: var(--wpbun-ui-surface);
+	--wes-raised: var(--wpbun-dark-raised, #303030);
+	--wes-hover: var(--wpbun-dark-hover, rgb(255 255 255 / 0.1));
+	--wes-line: var(--wpbun-ui-line);
+	--wes-line-field: var(--wpbun-ui-line-field);
+	--wes-field: var(--wpbun-dark-page, #191919);
+	--wes-text: var(--wpbun-ui-text);
+	--wes-body: var(--wpbun-ui-body);
+	--wes-muted: var(--wpbun-ui-muted);
+	--wes-link: var(--wpbun-ui-link);
+	--wes-focus: var(--wpbun-ui-focus);
+	--wes-ring: var(--wpbun-ui-field-ring);
+	--wes-main: var(--wpbun-ui-main);
+	--wes-main-hover: var(--wpbun-ui-main-hover);
+	--wes-main-text: var(--wpbun-ui-main-text);
+	--wes-ok-bg: var(--wpbun-ui-ok-bg);
+	--wes-ok-text: var(--wpbun-ui-ok-text);
+	--wes-bad-bg: var(--wpbun-ui-bad-bg);
+	--wes-bad-text: var(--wpbun-ui-bad-text);
+	--wes-warn-bg: var(--wpbun-ui-warn-bg);
+	--wes-warn-text: var(--wpbun-ui-warn-text);
+	--wes-result: var(--wpbun-dark-page, #191919);
+	--wes-result-title: var(--wpbun-dark-link, #9dc8f7);
+	--wes-off: var(--wpbun-dark-track, rgb(255 255 255 / 0.15));
+
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	min-height: 0;
+	height: 100%;
+	box-sizing: border-box;
+	background: var(--wes-panel);
+	color: var(--wes-text);
+	font-family: var(--wpbun-font, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif);
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.wpbun-edit-seo[data-theme="light"] {
+	--wes-page: var(--wpbun-canvas, #f4f4f5);
+	--wes-raised: var(--wpbun-canvas, #f4f4f5);
+	--wes-hover: var(--wpbun-canvas, #f4f4f5);
+	--wes-field: #ffffff;
+	--wes-result: #ffffff;
+	--wes-result-title: #1a0dab;
+	--wes-off: var(--wpbun-line-strong, #d1d5db);
+}
+
+.wpbun-edit-seo *,
+.wpbun-edit-seo *::before,
+.wpbun-edit-seo *::after {
+	box-sizing: border-box;
+}
+
+.wpbun-edit-seo p,
+.wpbun-edit-seo h2,
+.wpbun-edit-seo h3,
+.wpbun-edit-seo ul {
+	margin: 0;
+	padding: 0;
+}
+
+.wpbun-edit-seo ul {
+	list-style: none;
+}
+
+.wpbun-edit-seo a {
+	color: var(--wes-link);
+}
+

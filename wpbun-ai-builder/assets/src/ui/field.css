@@ -1,0 +1,85 @@
+/* ------------------------------------------------------------------ TextInput, Textarea, Select, Field, Toggle, StatusBadge */
+
+.wpbun-edit-ai .wea-input,
+.wpbun-edit-ai .wea-textarea,
+.wpbun-edit-ai .wea-select {
+	display: block;
+	width: 100%;
+	min-height: 0;
+	margin: 0;
+	border: 1px solid var(--wea-line-field);
+	border-radius: var(--wea-r);
+	background-color: var(--wea-field);
+	box-shadow: var(--wea-shadow-sm);
+	color: var(--wea-text-2);
+	font-family: inherit;
+	font-size: 14px;
+	line-height: 20px;
+	transition: box-shadow 0.15s ease-out;
+}
+
+.wpbun-edit-ai .wea-input {
+	height: 36px;
+	padding: 0 12px;
+}
+
+.wpbun-edit-ai .wea-textarea {
+	padding: 8px 12px;
+	resize: vertical;
+}
+
+.wpbun-edit-ai .wea-select {
+	height: 36px;
+	max-width: none;
+	padding: 0 36px 0 14px;
+	background-image: var(--wea-chevron);
+	background-repeat: no-repeat;
+	background-position: right 12px center;
+	background-size: 16px 16px;
+	cursor: pointer;
+	appearance: none;
+	-webkit-appearance: none;
+}
+
+.wpbun-edit-ai .wea-select option,
+.wpbun-edit-ai .wea-select optgroup {
+	background: var(--wea-field);
+	color: var(--wea-text-2);
+}
+
+.wpbun-edit-ai .wea-input::placeholder,
+.wpbun-edit-ai .wea-textarea::placeholder,
+.wpbun-edit-ai .wea-composer__input::placeholder {
+	color: var(--wea-muted);
+	opacity: 1;
+}
+
+.wpbun-edit-ai .wea-input:focus,
+.wpbun-edit-ai .wea-textarea:focus,
+.wpbun-edit-ai .wea-select:focus {
+	border-color: var(--wea-field-focus);
+	box-shadow: 0 0 0 3px var(--wea-field-ring);
+	color: var(--wea-text-2);
+}
+
+/* A field the browser filled in keeps the colours of the editor, and a field that is off looks off in both. */
+.wpbun-edit-ai .wea-input:-webkit-autofill,
+.wpbun-edit-ai .wea-textarea:-webkit-autofill {
+	box-shadow: 0 0 0 1000px var(--wea-field) inset;
+	-webkit-text-fill-color: var(--wea-text-2);
+	caret-color: var(--wea-text-2);
+}
+
+.wpbun-edit-ai .wea-input:disabled,
+.wpbun-edit-ai .wea-textarea:disabled {
+	border-color: var(--wea-line-field);
+	background-color: var(--wea-field);
+	box-shadow: none;
+	color: var(--wea-text-2);
+	opacity: 0.5;
+}
+
+.wpbun-edit-ai .wea-input[type="search"]::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+}
+

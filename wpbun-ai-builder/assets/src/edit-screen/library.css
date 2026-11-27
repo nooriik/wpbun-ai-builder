@@ -1,0 +1,51 @@
+/* The sections of the design: the option list of the app's Select. */
+.wea-library {
+	max-height: 232px;
+	margin-top: 8px;
+	overflow-y: auto;
+	padding: 4px 0;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	background: var(--wea-surface);
+}
+
+.wea-library__option {
+	display: flex;
+	width: 100%;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 14px;
+	border: 0;
+	background: none;
+	color: var(--wea-text-3);
+	font-size: 14px;
+	line-height: 20px;
+	text-align: left;
+	cursor: pointer;
+}
+
+.wea-library__option:hover {
+	background: var(--wea-hover);
+}
+
+.wea-library__option svg {
+	visibility: hidden;
+	color: var(--wea-link);
+}
+
+.wea-library__option[aria-checked="true"] {
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wea-library__option[aria-checked="true"] svg {
+	visibility: visible;
+}
+
+.wea-library__none {
+	padding: 8px 14px;
+	color: var(--wea-muted);
+}
+

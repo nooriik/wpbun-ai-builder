@@ -1,0 +1,48 @@
+/* The check */
+.wes-score {
+	display: flex;
+	align-items: baseline;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.wes-score__number {
+	font-size: 24px;
+	font-weight: 500;
+	color: var(--wes-text);
+	font-variant-numeric: tabular-nums;
+}
+
+.wes-group__name {
+	color: var(--wes-muted);
+	font-size: 12px;
+	font-weight: 500;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.wes-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	padding: 12px 0;
+	border-top: 1px solid var(--wes-line);
+}
+
+.wes-item:first-child {
+	border-top: 0;
+}
+
+.wes-item__main {
+	flex: 1 1 auto;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wes-item__text {
+	color: var(--wes-text);
+	overflow-wrap: anywhere;
+}
+

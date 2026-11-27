@@ -1,0 +1,199 @@
+/* ------------------------------------------------------------------ b. Template */
+
+.wwz-gallery-tools {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.wwz-search {
+	position: relative;
+	flex: 0 1 380px;
+	min-width: 220px;
+}
+
+.wwz-search > .wwz-icon {
+	position: absolute;
+	top: 10px;
+	left: 12px;
+	color: var(--wea-muted);
+	pointer-events: none;
+}
+
+.wpbun-wizard .wwz-search__input {
+	padding-left: 36px;
+}
+
+.wwz-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wwz-filter {
+	height: 32px;
+	margin: 0;
+	padding: 0 12px;
+	border: 1px solid var(--wea-line-field);
+	border-radius: 9999px;
+	background: transparent;
+	color: var(--wea-body);
+	font-family: inherit;
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.wwz-filter[aria-pressed="true"] {
+	border-color: var(--wea-select-line);
+	background: var(--wea-select-bg);
+	color: var(--wea-select-text);
+}
+
+.wwz-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 20px;
+}
+
+.wwz-tpl {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	border: 1px solid var(--wea-line);
+	border-radius: 12px;
+	background: var(--wwz-card);
+	box-shadow: var(--wea-shadow-sm);
+	transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.wwz-tpl:hover {
+	border-color: var(--wea-line-field);
+	box-shadow: var(--wea-shadow-pop);
+}
+
+.wwz-tpl.is-picked {
+	border-color: var(--wea-select-line);
+	box-shadow: 0 0 0 1px var(--wea-select-line);
+}
+
+.wwz-tpl__pick:focus-visible {
+	outline: 2px solid var(--wea-focus);
+	outline-offset: 2px;
+}
+
+.wwz-tpl__pick {
+	display: block;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-family: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+/*
+ * The picture runs edge to edge: no frame, no line under it, only the card's rounded corners. WPBun's card pictures
+ * carry a thin white margin of their own, so the picture is drawn 4 px bigger on every side and that margin falls
+ * outside the card (the same as the Templates screen's card, ui/tile.css). The picked card shows by its border and
+ * the "Selected" badge.
+ */
+.wwz-tpl__image {
+	display: block;
+	position: relative;
+	aspect-ratio: 16 / 10;
+	overflow: hidden;
+	background: var(--wea-hover);
+}
+
+.wwz-tpl__image img {
+	display: block;
+	position: absolute;
+	top: -4px;
+	left: -4px;
+	width: calc(100% + 8px);
+	max-width: none;
+	height: calc(100% + 8px);
+	object-fit: cover;
+	object-position: top center;
+	transition: transform 0.4s ease-out;
+}
+
+.wwz-tpl:hover .wwz-tpl__image img {
+	transform: scale(1.02);
+}
+
+.wwz-tpl__body {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 14px 16px 16px;
+}
+
+.wwz-tpl__top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.wwz-tpl__name {
+	color: var(--wea-text);
+	font-size: 15px;
+	font-weight: 500;
+	line-height: 22px;
+}
+
+.wwz-tpl__meta {
+	color: var(--wea-muted);
+	font-size: 13px;
+	line-height: 18px;
+}
+
+.wwz-tpl__check {
+	display: none;
+	align-items: center;
+	gap: 4px;
+	height: 22px;
+	padding: 0 8px;
+	border-radius: 9999px;
+	background: var(--wea-select-bg);
+	color: var(--wea-select-text);
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.wwz-tpl.is-picked .wwz-tpl__check {
+	display: inline-flex;
+}
+
+.wwz-tpl__more {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	min-width: 0;
+	opacity: 0;
+	transition: opacity 0.15s ease-out;
+}
+
+.wwz-tpl:hover .wwz-tpl__more,
+.wwz-tpl:focus-within .wwz-tpl__more,
+.wwz-tpl__more:focus-visible {
+	opacity: 1;
+}
+
+.wpbun-wizard .wwz-tpl__more {
+	border-color: #e4e4e7;
+	background: #ffffff;
+	color: #111827;
+}
+
+.wpbun-wizard .wwz-tpl__more:hover:not(:disabled) {
+	background: #f4f4f5;
+	color: #111827;
+}
+

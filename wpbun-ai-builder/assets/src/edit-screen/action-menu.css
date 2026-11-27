@@ -1,0 +1,46 @@
+/* ActionMenu: the popup of a row's "more" button. Outside the workspace, so full size. */
+.wea-menu {
+	position: fixed;
+	z-index: 100001;
+	min-width: 200px;
+	padding: 4px 0;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	background: var(--wea-surface);
+	box-shadow: var(--wea-shadow-pop);
+}
+
+.wea-menu__item {
+	display: flex;
+	width: 100%;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 14px;
+	border: 0;
+	background: none;
+	color: var(--wea-text-3);
+	font-size: 14px;
+	line-height: 20px;
+	text-align: left;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.wea-menu__item:hover,
+.wea-menu__item:focus {
+	background: var(--wea-hover);
+	color: var(--wea-text-3);
+}
+
+.wea-menu__item--danger,
+.wea-menu__item--danger:hover,
+.wea-menu__item--danger:focus {
+	color: var(--wea-bad);
+}
+
+.wea-menu__item--danger:hover,
+.wea-menu__item--danger:focus {
+	background: var(--wea-bad-bg);
+}
+

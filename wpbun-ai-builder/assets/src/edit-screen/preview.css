@@ -1,0 +1,137 @@
+/* ------------------------------------------------------------------ PreviewPane, PreviewStatusLine */
+
+.wea-preview {
+	flex: 1;
+}
+
+.wea-preview__bar {
+	display: flex;
+	flex-shrink: 0;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 12px;
+	padding: 6px 12px;
+	border-bottom: 1px solid var(--wea-line-soft);
+}
+
+.wea-preview__where {
+	display: flex;
+	min-width: 0;
+	flex: 1;
+	align-items: center;
+}
+
+.wea-preview__path {
+	min-width: 0;
+	overflow: hidden;
+	color: var(--wea-muted);
+	font-variant-numeric: tabular-nums;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wea-preview__tools {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.wea-preview__hint {
+	flex-shrink: 0;
+	padding: 6px 12px;
+	border-bottom: 1px solid var(--wea-line-soft);
+	background: var(--wea-tint);
+	color: var(--wea-link);
+}
+
+.wea-preview__stage {
+	position: relative;
+	min-height: 0;
+	flex: 1;
+	overflow: auto;
+	background: var(--wea-subtle);
+}
+
+.wea-preview__sheet {
+	position: relative;
+	height: 100%;
+	min-height: 320px;
+	margin: 0 auto;
+	background: var(--wea-surface);
+	transition: max-width 0.2s ease-out;
+}
+
+.wea-preview__stage.is-narrow .wea-preview__sheet {
+	border-right: 1px solid var(--wea-line);
+	border-left: 1px solid var(--wea-line);
+}
+
+/* A change just arrived: ring-2 ring-inset #3D8BD9 for a moment. */
+.wea-preview__stage.is-fresh .wea-preview__sheet::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	box-shadow: inset 0 0 0 2px #3d8bd9;
+	pointer-events: none;
+}
+
+.wea-preview__frame {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+	background: #ffffff;
+}
+
+.wea-preview__loading {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	background: var(--wea-veil);
+	color: var(--wea-muted);
+}
+
+.wea-preview__loading svg {
+	color: var(--wea-link);
+}
+
+.wea-preview__status {
+	display: flex;
+	min-height: 44px;
+	flex-shrink: 0;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px 12px;
+	padding: 8px 12px;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wea-status {
+	display: flex;
+	min-width: 0;
+	align-items: center;
+	gap: 8px;
+	color: var(--wea-muted);
+}
+
+.wea-status.is-ok svg {
+	color: var(--wea-ok);
+}
+
+.wea-status.is-busy svg {
+	color: var(--wea-link);
+}
+
+.wea-status.is-error svg {
+	color: var(--wea-bad);
+}
+
+.wea-preview__size {
+	color: var(--wea-muted);
+	font-variant-numeric: tabular-nums;
+}
+

@@ -1,0 +1,35 @@
+/* Alert, inline: one tinted row, no border. */
+.wea-banner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 8px;
+	padding: 8px 12px;
+	border-radius: var(--wea-r);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 16px;
+}
+
+.wea-banner__text,
+.wea-banner > span {
+	flex: 1;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.wea-banner--success {
+	background: var(--wea-ok-bg);
+	color: var(--wea-ok-text);
+}
+
+.wea-banner--error {
+	background: var(--wea-bad-bg);
+	color: var(--wea-bad-text);
+}
+
+.wea-banner--warning {
+	background: var(--wea-warn-bg);
+	color: var(--wea-warn-text);
+}
+

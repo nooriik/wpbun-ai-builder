@@ -1,0 +1,99 @@
+/*
+ * The colours of the editor, light and dark, are the --wpbun-ui-* names of ui/tokens.css; the --wea-* names the
+ * rules of this screen use are those, one for one.
+ */
+.wpbun-edit-ai {
+	--wea-surface: var(--wpbun-ui-surface);
+	--wea-canvas: var(--wpbun-ui-canvas);
+	--wea-subtle: var(--wpbun-ui-subtle);
+	--wea-seg: var(--wpbun-ui-seg);
+	--wea-tile: var(--wpbun-ui-tile);
+	--wea-tab-body: var(--wpbun-ui-tab-body);
+	--wea-hover: var(--wpbun-ui-hover);
+	--wea-hover-ghost: var(--wpbun-ui-hover-ghost);
+	--wea-pressed: var(--wpbun-ui-pressed);
+	--wea-track: var(--wpbun-ui-track);
+	--wea-off: var(--wpbun-ui-off);
+	--wea-off-text: var(--wpbun-ui-off-text);
+	--wea-text: var(--wpbun-ui-text);
+	--wea-text-2: var(--wpbun-ui-text-2);
+	--wea-text-3: var(--wpbun-ui-text-3);
+	--wea-text-4: var(--wpbun-ui-text-4);
+	--wea-body: var(--wpbun-ui-body);
+	--wea-muted: var(--wpbun-ui-muted);
+	--wea-label: var(--wpbun-ui-label);
+	--wea-faint: var(--wpbun-ui-faint);
+	--wea-sep: var(--wpbun-ui-sep);
+	--wea-link: var(--wpbun-ui-link);
+	--wea-brand: var(--wpbun-ui-brand);
+	--wea-focus: var(--wpbun-ui-focus);
+	--wea-line: var(--wpbun-ui-line);
+	--wea-line-soft: var(--wpbun-ui-line-soft);
+	--wea-line-button: var(--wpbun-ui-line-button);
+	--wea-line-field: var(--wpbun-ui-line-field);
+	--wea-field: var(--wpbun-ui-field);
+	--wea-field-focus: var(--wpbun-ui-field-focus);
+	--wea-field-ring: var(--wpbun-ui-field-ring);
+	--wea-tint: var(--wpbun-ui-tint);
+	--wea-bubble: var(--wpbun-ui-bubble);
+	--wea-pick-line: var(--wpbun-ui-pick-line);
+	--wea-pick-hover: var(--wpbun-ui-pick-hover);
+	--wea-ok-bg: var(--wpbun-ui-ok-bg);
+	--wea-ok-text: var(--wpbun-ui-ok-text);
+	--wea-ok: var(--wpbun-ui-ok);
+	--wea-bad-bg: var(--wpbun-ui-bad-bg);
+	--wea-bad-text: var(--wpbun-ui-bad-text);
+	--wea-bad: var(--wpbun-ui-bad);
+	--wea-warn-bg: var(--wpbun-ui-warn-bg);
+	--wea-warn-text: var(--wpbun-ui-warn-text);
+	--wea-warn: var(--wpbun-ui-warn);
+	--wea-ai: var(--wpbun-ui-ai);
+	--wea-avatar: var(--wpbun-ui-avatar);
+	--wea-main: var(--wpbun-ui-main);
+	--wea-main-hover: var(--wpbun-ui-main-hover);
+	--wea-main-pressed: var(--wpbun-ui-main-pressed);
+	--wea-main-text: var(--wpbun-ui-main-text);
+	--wea-overlay: var(--wpbun-ui-overlay);
+	--wea-veil: var(--wpbun-ui-veil);
+	--wea-shadow-sm: var(--wpbun-ui-shadow-sm);
+	--wea-shadow-pop: var(--wpbun-ui-shadow-pop);
+	--wea-shadow-dialog: var(--wpbun-ui-shadow-dialog);
+	--wea-select-line: var(--wpbun-ui-select-line);
+	--wea-select-bg: var(--wpbun-ui-select-bg);
+	--wea-select-text: var(--wpbun-ui-select-text);
+	--wea-chip-edge: var(--wpbun-ui-chip-edge);
+	--wea-shimmer: var(--wpbun-ui-shimmer);
+	--wea-shimmer-base: var(--wpbun-ui-shimmer-base);
+	--wea-skeleton: var(--wpbun-ui-skeleton);
+	--wea-chevron: var(--wpbun-ui-chevron);
+	--wea-r: 6px;
+	--wea-chat-w: 360px;
+
+	color-scheme: light;
+	position: fixed;
+	inset: 0;
+	z-index: 99999;
+	overflow: hidden;
+	background: var(--wea-surface);
+	color: var(--wea-text);
+	font-family: var(--wpbun-font, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+	font-size: 14px;
+	line-height: 20px;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* The dark editor: its colours are the dark values of ui/tokens.css. */
+.wpbun-edit-ai[data-theme="dark"] {
+	color-scheme: dark;
+	scrollbar-color: rgb(255 255 255 / 0.2) transparent;
+}
+
+.wpbun-edit-ai[data-theme="dark"] * {
+	scrollbar-color: rgb(255 255 255 / 0.2) transparent;
+}
+
+.wpbun-edit-ai[data-theme="dark"] ::selection {
+	background-color: hsl(210 55.9% 24.6%);
+	color: #ffffff;
+}
+

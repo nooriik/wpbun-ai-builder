@@ -1,0 +1,130 @@
+/* ------------------------------------------------------------------ WorkspaceHeader */
+
+.wea-top {
+	flex-shrink: 0;
+}
+
+.wea-top__bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	height: 48px;
+	padding: 0 12px;
+	border-bottom: 1px solid var(--wea-line);
+	background: var(--wea-surface);
+}
+
+.wea-top__logo {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 8px;
+	background: var(--wea-tile);
+}
+
+.wea-top__logo img {
+	display: block;
+	width: 24px;
+	height: 24px;
+}
+
+.wea-top__sep {
+	color: var(--wea-sep);
+}
+
+.wea-top__site {
+	min-width: 0;
+	max-width: 220px;
+	overflow: hidden;
+	color: var(--wea-text);
+	font-weight: 500;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+button.wea-top__site {
+	height: 32px;
+	margin: 0;
+	padding: 0 8px;
+	border: 0;
+	border-radius: var(--wea-r);
+	background: transparent;
+	font-family: inherit;
+	cursor: pointer;
+}
+
+button.wea-top__site:hover {
+	background: var(--wea-hover);
+	color: var(--wea-ink);
+}
+
+
+.wea-top__name {
+	display: flex;
+	min-width: 0;
+	align-items: center;
+	gap: 8px;
+}
+
+.wpbun-edit-ai .wea-top__page {
+	min-width: 120px;
+	max-width: 300px;
+	flex-shrink: 1;
+}
+
+/* StatusBadge size "compact". */
+.wea-top .wea-badge {
+	height: 20px;
+	padding: 0 6px;
+}
+
+.wea-top__center {
+	display: flex;
+	min-width: 0;
+	flex: 1;
+	justify-content: center;
+}
+
+.wea-top__actions {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 8px;
+}
+
+/* Text typed into the page and not saved yet: the app's warning colours, one row under the header. */
+.wea-unsaved,
+.wea-notice {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	padding: 6px 12px 6px 16px;
+	background: var(--wea-warn-bg);
+	color: var(--wea-warn-text);
+	font-weight: 500;
+}
+
+.wea-unsaved__count {
+	margin-right: auto;
+}
+
+/* Not connected: the line takes the room, the Connect button sits at the end (under it on a phone). */
+.wea-notice--connect {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.wea-notice__text {
+	flex: 1 1 16rem;
+	min-width: 0;
+	margin: 0;
+}
+
+.wea-notices:empty {
+	display: none;
+}
+

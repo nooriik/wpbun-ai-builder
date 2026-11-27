@@ -1,0 +1,187 @@
+/* ------------------------------------------------------------------ Show.jsx: rail, left card, divider, preview */
+
+.wea-body {
+	display: flex;
+	min-height: 0;
+	flex: 1;
+	background: var(--wea-canvas);
+}
+
+/* WorkspaceRail. */
+.wea-rail {
+	display: flex;
+	flex-shrink: 0;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	width: 56px;
+	padding: 12px 4px;
+	background: var(--wea-canvas);
+}
+
+.wea-rail__item {
+	position: relative;
+}
+
+.wea-rail__item--narrow {
+	display: none;
+}
+
+.wea-rail__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid transparent;
+	border-radius: var(--wea-r);
+	background: transparent;
+	color: var(--wea-text-3);
+	cursor: pointer;
+	transition: color 0.15s ease-out, background-color 0.15s ease-out;
+}
+
+.wea-rail__btn:hover {
+	background: var(--wea-hover);
+	color: var(--wea-text-2);
+}
+
+.wea-rail__btn[aria-current="page"],
+.wea-rail__btn[aria-current="page"]:hover {
+	background: var(--wea-tint);
+	color: var(--wea-link);
+}
+
+.wea-rail__tip {
+	position: absolute;
+	top: 50%;
+	left: 100%;
+	z-index: 50;
+	margin-left: 8px;
+	padding: 4px 8px;
+	border-radius: var(--wea-r);
+	background: var(--wea-tile);
+	box-shadow: var(--wea-shadow-pop);
+	color: #ffffff;
+	white-space: nowrap;
+	opacity: 0;
+	pointer-events: none;
+	transform: translateY(-50%);
+	transition: opacity 0.15s ease-out;
+}
+
+.wea-rail__item:hover .wea-rail__tip,
+.wea-rail__btn:focus-visible + .wea-rail__tip {
+	opacity: 1;
+}
+
+/* The open panel says its own name, so its tip would only cover it. */
+.wea-rail__btn[aria-current="page"] + .wea-rail__tip {
+	opacity: 0;
+}
+
+.wea-rail__dot {
+	position: absolute;
+	top: 4px;
+	right: 4px;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--wea-brand);
+}
+
+.wea-left {
+	display: flex;
+	min-width: 0;
+	min-height: 0;
+	flex-direction: column;
+	flex: none;
+	width: var(--wea-chat-w);
+	max-width: 45%;
+	padding: 8px;
+}
+
+.wea-card {
+	display: flex;
+	min-height: 0;
+	flex: 1;
+	flex-direction: column;
+	overflow: hidden;
+	border: 1px solid var(--wea-line);
+	border-radius: 16px;
+	background: var(--wea-surface);
+	box-shadow: var(--wea-shadow-sm);
+}
+
+.wea-resizer {
+	position: relative;
+	width: 0;
+	flex-shrink: 0;
+	cursor: col-resize;
+	touch-action: none;
+}
+
+.wea-resizer::before {
+	content: "";
+	position: absolute;
+	top: 8px;
+	bottom: 8px;
+	left: -6px;
+	width: 12px;
+	border-radius: 9999px;
+}
+
+.wea-resizer:hover::before {
+	background: rgb(0 87 165 / 0.1);
+}
+
+.wea-resizer.is-dragging::before,
+.wpbun-edit-ai .wea-resizer:focus-visible::before {
+	background: rgb(0 87 165 / 0.2);
+}
+
+.wpbun-edit-ai .wea-resizer:focus-visible {
+	outline: none;
+}
+
+.wea-resizer::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: -2px;
+	width: 4px;
+	height: 32px;
+	border-radius: 9999px;
+	transform: translateY(-50%);
+}
+
+.wea-resizer:hover::after {
+	background: var(--wea-faint);
+}
+
+.wea-resizer.is-dragging::after,
+.wea-resizer:focus-visible::after {
+	background: #0057a5;
+}
+
+.wea-body.is-resizing {
+	cursor: col-resize;
+	user-select: none;
+}
+
+.wea-body.is-resizing iframe {
+	pointer-events: none;
+}
+
+.wea-main {
+	display: flex;
+	min-width: 0;
+	min-height: 0;
+	flex: 1;
+	flex-direction: column;
+	gap: 8px;
+	padding: 8px;
+}
+

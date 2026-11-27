@@ -1,0 +1,10 @@
+/* On the tint of a chosen row the quiet texts are one step darker, so they stay readable. */
+.wea-rowwrap.is-active .wea-row__aside,
+.wea-rowwrap.is-active .wea-row__hint,
+.wea-rowwrap.is-selected .wea-row__num,
+.wea-rowwrap.is-selected .wea-row__hint,
+.wea-rowwrap:hover .wea-row__aside,
+.wea-rowwrap:hover .wea-row__num,
+.wea-rowwrap:hover .wea-row__hint {
+	color: var(--wea-body);
+}

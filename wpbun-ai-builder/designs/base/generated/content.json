@@ -1,0 +1,357 @@
+{
+    "source": "hand-written",
+    "design": "base",
+    "sample_names": [
+        "Northfield Studio",
+        "Northfield"
+    ],
+    "site": {
+        "name": "Northfield Studio",
+        "strapline": "Local business",
+        "tagline": "A local business that takes care over every visit.",
+        "description": "Northfield Studio is a local business. This is sample text: the build replaces it with words about your own business.",
+        "language": "en",
+        "email": "hello@example.com",
+        "phone": "555-0142",
+        "phoneLabel": "Call us",
+        "address": {
+            "street": "12 Example Street",
+            "locality": "Sampletown",
+            "region": "",
+            "postalCode": "12345",
+            "country": "US"
+        },
+        "hours": [],
+        "hoursNote": "",
+        "serviceArea": [
+            "Sampletown"
+        ],
+        "social": [],
+        "credentials": [],
+        "headerCta": {
+            "label": "Get in touch",
+            "href": "/contact/"
+        },
+        "labels": {
+            "links": "Pages",
+            "contact": "Contact",
+            "address": "Address",
+            "phone": "Phone",
+            "email": "Email",
+            "hours": "Opening hours",
+            "serviceArea": "Areas we serve",
+            "home": "Home",
+            "call": "Call",
+            "write": "Email us"
+        }
+    },
+    "nav": [
+        {
+            "label": "Home",
+            "href": "/"
+        },
+        {
+            "label": "Services",
+            "href": "/services/"
+        },
+        {
+            "label": "About",
+            "href": "/about/"
+        },
+        {
+            "label": "Contact",
+            "href": "/contact/"
+        }
+    ],
+    "footer": {
+        "links": [
+            {
+                "label": "Services",
+                "href": "/services/"
+            },
+            {
+                "label": "About",
+                "href": "/about/"
+            },
+            {
+                "label": "Contact",
+                "href": "/contact/"
+            }
+        ],
+        "legal": [
+            {
+                "label": "Privacy Policy",
+                "href": "/privacy/"
+            }
+        ]
+    },
+    "pages": {
+        "home": {
+            "hero": {
+                "eyebrow": "Local business in Sampletown",
+                "title": "Careful work, close to home",
+                "text": "Say in one or two sentences what you do and who you do it for. This is sample text.",
+                "primary": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                },
+                "secondary": {
+                    "label": "See our services",
+                    "href": "/services/"
+                },
+                "card": "Find us",
+                "photo": {
+                    "src": "/images/why-valley.jpg",
+                    "alt": "Blue mountain ridges over a misty valley"
+                }
+            },
+            "highlights": {
+                "eyebrow": "Why people choose us",
+                "title": "Three things you can count on",
+                "items": [
+                    {
+                        "title": "One person you know",
+                        "text": "The same person looks after you from the first call to the last visit."
+                    },
+                    {
+                        "title": "Plain answers",
+                        "text": "We explain what we suggest and why, in words that make sense."
+                    },
+                    {
+                        "title": "Time when you need it",
+                        "text": "Visits are booked around your day, not ours."
+                    }
+                ]
+            },
+            "services": {
+                "eyebrow": "What we do",
+                "title": "Our services",
+                "intro": "Pick a service to see what it covers.",
+                "items": [
+                    {
+                        "title": "First consultation",
+                        "text": "A first meeting to hear what you need and explain how we can help, with no obligation to go further.",
+                        "href": "/services/first-consultation/"
+                    },
+                    {
+                        "title": "Regular appointments",
+                        "text": "Booked visits at a time that suits you, with the same person each time where we can.",
+                        "href": "/services/regular-appointments/"
+                    },
+                    {
+                        "title": "Advice and planning",
+                        "text": "Clear advice on your options and a written plan you can take away and think over.",
+                        "href": "/services/advice-and-planning/"
+                    }
+                ],
+                "all": {
+                    "label": "All services",
+                    "href": "/services/"
+                }
+            },
+            "statement": {
+                "eyebrow": "Our approach",
+                "text": "We would rather do one job well than three jobs in a hurry.",
+                "note": "Sample text: one line that says what the business stands for."
+            },
+            "steps": {
+                "eyebrow": "How it works",
+                "title": "From first call to done",
+                "intro": "Sample text: three plain steps from the first contact to the result.",
+                "items": [
+                    {
+                        "title": "Get in touch",
+                        "text": "Call or write and tell us what you need."
+                    },
+                    {
+                        "title": "We agree a plan",
+                        "text": "We suggest what to do and when, before anything starts."
+                    },
+                    {
+                        "title": "We get it done",
+                        "text": "We do the work and check in afterwards."
+                    }
+                ]
+            },
+            "faq": {
+                "eyebrow": "Questions",
+                "title": "Questions people ask",
+                "intro": "Sample text: the questions customers ask most, with short answers.",
+                "items": [
+                    {
+                        "question": "How do I book?",
+                        "answer": "Call or send an email, and we reply with a time that suits you."
+                    },
+                    {
+                        "question": "Where are you?",
+                        "answer": "The address is on the contact page, with a link to open it in maps."
+                    },
+                    {
+                        "question": "Can I ask a question first?",
+                        "answer": "Of course. Get in touch and ask; there is no obligation."
+                    }
+                ]
+            },
+            "cta": {
+                "title": "Ready when you are",
+                "text": "Tell us what you need and we will get back to you.",
+                "primary": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                },
+                "secondary": {
+                    "label": "See our services",
+                    "href": "/services/"
+                }
+            }
+        },
+        "about": {
+            "header": {
+                "eyebrow": "About us",
+                "title": "About Northfield Studio",
+                "text": "Who we are and how we work.",
+                "photo": {
+                    "src": "/images/solution-dawn.jpg",
+                    "alt": "Layered hills under a pastel dawn sky"
+                }
+            },
+            "story": {
+                "eyebrow": "Our story",
+                "title": "A small business with time for you",
+                "paragraphs": [
+                    "Sample text: say how the business started and who runs it today.",
+                    "Say what a customer can expect when they work with you, in your own words."
+                ],
+                "points": [
+                    "Local and independent",
+                    "Clear about what happens next",
+                    "Easy to reach"
+                ],
+                "photo": {
+                    "src": "/images/story-studio.jpg",
+                    "alt": "A bright room with people at work"
+                }
+            },
+            "values": {
+                "eyebrow": "How we work",
+                "title": "What we care about",
+                "intro": "Sample text: what customers can expect every time.",
+                "items": [
+                    {
+                        "title": "Listening first",
+                        "text": "We ask questions before we suggest anything."
+                    },
+                    {
+                        "title": "Doing it properly",
+                        "text": "We take the time a job needs."
+                    },
+                    {
+                        "title": "Keeping in touch",
+                        "text": "You always know what is happening and when."
+                    }
+                ]
+            },
+            "cta": {
+                "title": "Questions about us?",
+                "text": "Get in touch: we are happy to talk.",
+                "primary": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                }
+            }
+        },
+        "services": {
+            "header": {
+                "eyebrow": "Services",
+                "title": "What we offer",
+                "text": "Each service has its own page with the details."
+            },
+            "list": {
+                "eyebrow": "",
+                "title": "All services",
+                "intro": "",
+                "items": [
+                    {
+                        "title": "First consultation",
+                        "text": "A first meeting to hear what you need and explain how we can help, with no obligation to go further.",
+                        "href": "/services/first-consultation/"
+                    },
+                    {
+                        "title": "Regular appointments",
+                        "text": "Booked visits at a time that suits you, with the same person each time where we can.",
+                        "href": "/services/regular-appointments/"
+                    },
+                    {
+                        "title": "Advice and planning",
+                        "text": "Clear advice on your options and a written plan you can take away and think over.",
+                        "href": "/services/advice-and-planning/"
+                    }
+                ]
+            },
+            "cta": {
+                "title": "Not sure which one you need?",
+                "text": "Tell us what you are after and we will point you the right way.",
+                "primary": {
+                    "label": "Get in touch",
+                    "href": "/contact/"
+                }
+            }
+        },
+        "contact": {
+            "header": {
+                "eyebrow": "Contact",
+                "title": "Get in touch",
+                "text": "Call, write or drop by. We reply as soon as we can."
+            },
+            "details": {
+                "eyebrow": "Contact",
+                "title": "How to reach us",
+                "text": "Tell us a little about what you need and the best way to reach you.",
+                "map": "Open in maps",
+                "submitLabel": "Send message",
+                "successNote": "Thanks. Your message is on its way, and we reply as soon as we can."
+            }
+        }
+    },
+    "details": {
+        "serviceDefaults": {
+            "eyebrow": "Service",
+            "allLabel": "All services",
+            "includedTitle": "What it covers",
+            "cta": "Ask about {service}"
+        },
+        "services": [
+            {
+                "title": "First consultation",
+                "slug": "first-consultation",
+                "text": "A first meeting to hear what you need and explain how we can help, with no obligation to go further.",
+                "points": [
+                    "Sample point one",
+                    "Sample point two",
+                    "Sample point three"
+                ]
+            },
+            {
+                "title": "Regular appointments",
+                "slug": "regular-appointments",
+                "text": "Booked visits at a time that suits you, with the same person each time where we can.",
+                "points": [
+                    "Sample point one",
+                    "Sample point two",
+                    "Sample point three"
+                ]
+            },
+            {
+                "title": "Advice and planning",
+                "slug": "advice-and-planning",
+                "text": "Clear advice on your options and a written plan you can take away and think over.",
+                "points": [
+                    "Sample point one",
+                    "Sample point two",
+                    "Sample point three"
+                ]
+            }
+        ]
+    },
+    "posts": []
+}

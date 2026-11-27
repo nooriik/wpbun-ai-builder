@@ -1,0 +1,60 @@
+/* EmptyState and Spinner (block). */
+.wea-empty,
+.wea-loading {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 48px 16px;
+	text-align: center;
+}
+
+.wea-empty > svg {
+	color: var(--wea-faint);
+}
+
+.wea-empty__title {
+	margin: 8px 0 4px;
+	color: var(--wea-text);
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 24px;
+	letter-spacing: -0.01em;
+}
+
+.wea-empty__text {
+	margin-bottom: 24px;
+	color: var(--wea-body);
+}
+
+.wea-loading {
+	gap: 12px;
+	color: var(--wea-muted);
+}
+
+.wea-loading > svg {
+	color: var(--wea-link);
+}
+
+/* InsetPanel. */
+.wea-inset {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
+	margin: 12px 0 0;
+	padding: 12px 16px;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	background: var(--wea-subtle);
+}
+
+.wea-inset__title {
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wea-inset__text {
+	color: var(--wea-muted);
+}
+

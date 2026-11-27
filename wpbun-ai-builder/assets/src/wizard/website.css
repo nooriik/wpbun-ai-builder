@@ -1,0 +1,81 @@
+/* Round 10, Start from a website: the design WPBun captured (a preview of the page, the colours, corners and fonts). */
+.wwz-website__design {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wwz-website__subtitle {
+	margin: 0 0 10px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 20px;
+	color: var(--wea-text);
+}
+
+.wwz-website__look {
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+	margin-bottom: 10px;
+}
+
+.wwz-website__shot {
+	flex: 0 0 auto;
+	width: 180px;
+	max-height: 225px;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	object-fit: cover;
+	object-position: top;
+}
+
+.wwz-website__values {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.wwz-website__swatches {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+	margin: 0 0 8px;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.wwz-website__swatch {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	border: 1px solid var(--wea-line);
+	border-radius: 50%;
+}
+
+.wwz-website__clone {
+	margin-top: 20px;
+	padding-top: 20px;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wwz-website__permission {
+	margin: 12px 0;
+	padding: 10px 12px;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 500;
+}
+
+.wwz-website__clone .wea-switch,
+.wwz-website__design .wea-switch {
+	margin-top: 4px;
+	color: var(--wea-text);
+}
+
+@media (max-width: 600px) {
+	.wwz-website__look {
+		flex-direction: column;
+	}
+}

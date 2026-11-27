@@ -1,0 +1,134 @@
+/*
+ * The colours of a screen that is light or dark (Edit with AI, the setup wizard, the SEO panel), named by what they
+ * are for and given once: the light value, then the dark one where it differs. A screen's own names (--wea-* in
+ * edit-screen/themes.css, --wes-* in edit-seo/base.css) are these names, so a colour changes here and nowhere else.
+ * The SEO panel is dark unless it says light; the editor and the wizard are light unless they say dark.
+ */
+.wpbun-edit-ai,
+.wpbun-edit-seo[data-theme="light"] {
+	--wpbun-ui-surface: #ffffff;
+	--wpbun-ui-canvas: #f4f4f5;
+	--wpbun-ui-subtle: #f9fafb;
+	--wpbun-ui-seg: #fafafa;
+	--wpbun-ui-tile: #111827;
+	--wpbun-ui-tab-body: #e9edf2;
+	--wpbun-ui-hover: #f9fafb;
+	--wpbun-ui-hover-ghost: #f4f4f5;
+	--wpbun-ui-pressed: #f3f4f6;
+	--wpbun-ui-track: #e5e7eb;
+	--wpbun-ui-off: #d1d5db;
+	--wpbun-ui-off-text: #ffffff;
+	--wpbun-ui-text: var(--wpbun-text, #111827);
+	--wpbun-ui-text-2: #27272a;
+	--wpbun-ui-text-3: #3f3f46;
+	--wpbun-ui-text-4: #374151;
+	--wpbun-ui-body: var(--wpbun-body, #4b5563);
+	--wpbun-ui-muted: var(--wpbun-muted, #6b7280);
+	--wpbun-ui-label: #71717a;
+	--wpbun-ui-faint: #9ca3af;
+	--wpbun-ui-sep: #d1d5db;
+	--wpbun-ui-link: var(--wpbun-brand, #0057a5);
+	--wpbun-ui-brand: var(--wpbun-brand, #0057a5);
+	--wpbun-ui-focus: var(--wpbun-brand, #0057a5);
+	--wpbun-ui-line: var(--wpbun-line, #e5e7eb);
+	--wpbun-ui-line-soft: #f0f0f2;
+	--wpbun-ui-line-button: #e4e4e7;
+	--wpbun-ui-line-field: var(--wpbun-line-field, #d4d4d8);
+	--wpbun-ui-field: #ffffff;
+	--wpbun-ui-field-focus: #3d8bd9;
+	--wpbun-ui-field-ring: #e7f4ff;
+	--wpbun-ui-tint: #f0f7ff;
+	--wpbun-ui-bubble: #dbeeff;
+	--wpbun-ui-pick-line: #bfdbfe;
+	--wpbun-ui-pick-hover: #dbeafe;
+	--wpbun-ui-ok-bg: var(--wpbun-ok-bg);
+	--wpbun-ui-ok-text: var(--wpbun-ok-text);
+	--wpbun-ui-ok: var(--wpbun-ok);
+	--wpbun-ui-bad-bg: var(--wpbun-bad-bg);
+	--wpbun-ui-bad-text: var(--wpbun-bad-text);
+	--wpbun-ui-bad: var(--wpbun-bad);
+	--wpbun-ui-warn-bg: var(--wpbun-warn-bg);
+	--wpbun-ui-warn-text: var(--wpbun-warn-text);
+	--wpbun-ui-warn: var(--wpbun-warn);
+	--wpbun-ui-ai: #7c3aed;
+	--wpbun-ui-avatar: #f5f3ff;
+	--wpbun-ui-main: var(--wpbun-brand, #0057a5);
+	--wpbun-ui-main-hover: var(--wpbun-brand-hover, #004a8c);
+	--wpbun-ui-main-pressed: var(--wpbun-brand-pressed, #003f78);
+	--wpbun-ui-main-text: #ffffff;
+	--wpbun-ui-overlay: rgb(17 24 39 / 0.5);
+	--wpbun-ui-veil: rgb(255 255 255 / 0.9);
+	--wpbun-ui-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+	--wpbun-ui-shadow-pop: 0 4px 12px rgba(0, 0, 0, 0.08);
+	--wpbun-ui-shadow-dialog: 0 16px 48px rgba(0, 0, 0, 0.16);
+	--wpbun-ui-select-line: #0057a5;
+	--wpbun-ui-select-bg: rgba(0, 87, 165, 0.08);
+	--wpbun-ui-select-text: #0057a5;
+	--wpbun-ui-chip-edge: linear-gradient(135deg, #0057a5, #7c3aed 55%, #ec4899);
+	--wpbun-ui-shimmer: linear-gradient(90deg, #374151 0%, #374151 35%, #7c3aed 45%, #be185d 50%, #0057a5 55%, #374151 65%, #374151 100%);
+	--wpbun-ui-shimmer-base: #374151;
+	--wpbun-ui-skeleton: linear-gradient(90deg, #f4f4f5 0%, #ede9fe 40%, #fce7f3 50%, #e0f2fe 60%, #f4f4f5 100%);
+	--wpbun-ui-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23111827' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+.wpbun-edit-ai[data-theme="dark"],
+.wpbun-edit-seo {
+	--wpbun-ui-surface: var(--wpbun-dark-panel, #1f1f1f);
+	--wpbun-ui-canvas: var(--wpbun-dark-page, #191919);
+	--wpbun-ui-subtle: var(--wpbun-dark-raised, #303030);
+	--wpbun-ui-seg: var(--wpbun-dark-raised, #303030);
+	--wpbun-ui-tile: var(--wpbun-dark-raised, #303030);
+	--wpbun-ui-tab-body: var(--wpbun-dark-page, #191919);
+	--wpbun-ui-hover: var(--wpbun-dark-hover, rgb(255 255 255 / 0.1));
+	--wpbun-ui-hover-ghost: var(--wpbun-dark-hover, rgb(255 255 255 / 0.1));
+	--wpbun-ui-pressed: var(--wpbun-dark-pressed, rgb(255 255 255 / 0.15));
+	--wpbun-ui-track: var(--wpbun-dark-track, rgb(255 255 255 / 0.15));
+	--wpbun-ui-off: var(--wpbun-dark-track, rgb(255 255 255 / 0.15));
+	--wpbun-ui-off-text: var(--wpbun-dark-faint, rgb(255 255 255 / 0.4));
+	--wpbun-ui-text: var(--wpbun-dark-text, rgb(255 255 255 / 0.93));
+	--wpbun-ui-text-2: var(--wpbun-dark-text, rgb(255 255 255 / 0.93));
+	--wpbun-ui-text-3: var(--wpbun-dark-text, rgb(255 255 255 / 0.93));
+	--wpbun-ui-text-4: var(--wpbun-dark-text, rgb(255 255 255 / 0.93));
+	--wpbun-ui-body: var(--wpbun-dark-body, #c2c2c2);
+	--wpbun-ui-muted: var(--wpbun-dark-muted, rgb(255 255 255 / 0.57));
+	--wpbun-ui-label: var(--wpbun-dark-muted, rgb(255 255 255 / 0.57));
+	--wpbun-ui-faint: var(--wpbun-dark-faint, rgb(255 255 255 / 0.4));
+	--wpbun-ui-sep: var(--wpbun-dark-separator, rgb(255 255 255 / 0.2));
+	--wpbun-ui-link: var(--wpbun-dark-link, #9dc8f7);
+	--wpbun-ui-focus: var(--wpbun-dark-focus, #3d8bd9);
+	--wpbun-ui-line: var(--wpbun-dark-line, rgb(255 255 255 / 0.12));
+	--wpbun-ui-line-soft: var(--wpbun-dark-line, rgb(255 255 255 / 0.12));
+	--wpbun-ui-line-button: var(--wpbun-dark-line, rgb(255 255 255 / 0.12));
+	--wpbun-ui-line-field: var(--wpbun-dark-line-strong, rgb(255 255 255 / 0.2));
+	--wpbun-ui-field: var(--wpbun-dark-raised, #303030);
+	--wpbun-ui-field-ring: var(--wpbun-dark-tint, hsl(210 55.9% 24.6%));
+	--wpbun-ui-tint: var(--wpbun-dark-tint, hsl(210 55.9% 24.6%));
+	--wpbun-ui-bubble: var(--wpbun-dark-tint, hsl(210 55.9% 24.6%));
+	--wpbun-ui-pick-hover: var(--wpbun-dark-hover, rgb(255 255 255 / 0.1));
+	--wpbun-ui-ok-bg: var(--wpbun-dark-ok-bg, hsl(121.463 53.2468% 15.098%));
+	--wpbun-ui-ok-text: var(--wpbun-dark-ok-text, hsl(118.421 50.6667% 70.5882%));
+	--wpbun-ui-ok: var(--wpbun-dark-ok-text, hsl(118.421 50.6667% 70.5882%));
+	--wpbun-ui-bad-bg: var(--wpbun-dark-bad-bg, hsl(359.221 66.9565% 22.549%));
+	--wpbun-ui-bad-text: var(--wpbun-dark-bad-text, hsl(0 98.4% 75.1%));
+	--wpbun-ui-bad: var(--wpbun-dark-bad-text, hsl(0 98.4% 75.1%));
+	--wpbun-ui-warn-bg: var(--wpbun-dark-warn-bg, hsl(35.2941 100% 13.3333%));
+	--wpbun-ui-warn-text: var(--wpbun-dark-warn-text, hsl(41.2174 96.6387% 53.3333%));
+	--wpbun-ui-warn: var(--wpbun-dark-warn-text, hsl(41.2174 96.6387% 53.3333%));
+	--wpbun-ui-ai: var(--wpbun-dark-ai, #c6bdfa);
+	--wpbun-ui-avatar: hsl(250 25.3% 19.4%);
+	--wpbun-ui-main: var(--wpbun-dark-main, #ffffff);
+	--wpbun-ui-main-hover: var(--wpbun-dark-main-hover, #e5e5e5);
+	--wpbun-ui-main-pressed: var(--wpbun-dark-main-pressed, #d4d4d4);
+	--wpbun-ui-main-text: var(--wpbun-dark-main-text, #191919);
+	--wpbun-ui-overlay: var(--wpbun-dark-overlay, rgb(0 0 0 / 0.65));
+	--wpbun-ui-veil: var(--wpbun-dark-panel, #1f1f1f);
+	--wpbun-ui-shadow-dialog: var(--wpbun-dark-shadow-dialog, 0 20px 50px rgb(0 0 0 / 0.6));
+	--wpbun-ui-select-line: var(--wpbun-dark-select-line, #60a5fa);
+	--wpbun-ui-select-bg: var(--wpbun-dark-select-bg, rgba(96, 165, 250, 0.16));
+	--wpbun-ui-select-text: var(--wpbun-dark-select-text, #93c5fd);
+	--wpbun-ui-chip-edge: linear-gradient(135deg, #3b82f6, #8b5cf6 55%, #ec4899);
+	--wpbun-ui-shimmer: linear-gradient(90deg, #c2c2c2 0%, #c2c2c2 35%, #c6bdfa 45%, #f472b6 50%, #9dc8f7 55%, #c2c2c2 65%, #c2c2c2 100%);
+	--wpbun-ui-shimmer-base: #c2c2c2;
+	--wpbun-ui-skeleton: linear-gradient(90deg, #303030 0%, #35304a 40%, #40303a 50%, #2c3a4a 60%, #303030 100%);
+	--wpbun-ui-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23ededed' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}

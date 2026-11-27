@@ -1,0 +1,117 @@
+/* ------------------------------------------------------------------ History: TabPanel and the rows of HistoryTab */
+
+.wea-panel--history .wea-panel__body {
+	padding: 12px;
+}
+
+.wea-panel--history .wea-banner {
+	margin-bottom: 12px;
+}
+
+/* MICRO_LABEL: the day a group of versions belongs to. */
+.wpbun-edit-ai .wea-day {
+	margin: 16px 4px 8px;
+	color: var(--wea-body);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 16px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.wpbun-edit-ai .wea-day:first-child,
+.wpbun-edit-ai .wea-banner + .wea-day {
+	margin-top: 0;
+}
+
+/* DetailCard, frame. */
+.wea-cardbox {
+	overflow: hidden;
+	border: 1px solid var(--wea-line);
+	border-radius: 12px;
+	background: var(--wea-surface);
+}
+
+.wea-version {
+	padding: 12px;
+}
+
+.wea-version__line {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+/* The sentences of a version, opened under its row: in line with the summary, past the tile. */
+.wea-version__changes {
+	margin: 8px 0 0 42px;
+	padding: 0;
+	color: var(--wea-body);
+	list-style: none;
+	overflow-wrap: anywhere;
+}
+
+.wea-version + .wea-version {
+	border-top: 1px solid var(--wea-line);
+}
+
+.wea-version:hover {
+	background: var(--wea-hover);
+}
+
+/* The version the page is at: the neutral surface of a selected row, and its small "Current" badge. No fill colour. */
+.wea-version.is-current,
+.wea-version.is-current:hover {
+	background: var(--wea-subtle);
+}
+
+/* The tile of a row: who or what made the version. Neutral: a 1px outline and the body colour, whatever the kind. */
+.wea-version__who {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	align-self: flex-start;
+	width: 32px;
+	height: 32px;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	background: var(--wea-surface);
+	color: var(--wea-body);
+}
+
+.wea-version__main {
+	min-width: 0;
+	flex: 1;
+}
+
+.wea-version__summary {
+	display: -webkit-box;
+	overflow: hidden;
+	color: var(--wea-text);
+	font-weight: 500;
+	overflow-wrap: anywhere;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.wea-version__meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+	color: var(--wea-muted);
+}
+
+.wea-version__meta .wea-badge {
+	height: 20px;
+	padding: 0 6px;
+}
+
+.wea-version__actions {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 2px;
+}
+

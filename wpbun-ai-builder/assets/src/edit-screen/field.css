@@ -1,0 +1,47 @@
+.wea-form > * + * {
+	margin-top: 16px;
+}
+
+.wea-field {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wea-field + .wea-field,
+.wea-library + .wea-field {
+	margin-top: 16px;
+}
+
+.wea-field__label {
+	color: var(--wea-label);
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.wpbun-edit-ai .wea-field__error {
+	margin-top: 12px;
+	color: var(--wea-bad);
+	font-size: 14px;
+}
+
+/* AddPageModal: a setting row with its switch. */
+.wea-setting {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 12px;
+	border-radius: 8px;
+	background: var(--wea-canvas);
+}
+
+.wea-setting__title {
+	color: var(--wea-text);
+	font-weight: 500;
+}
+
+.wea-setting__text {
+	color: var(--wea-muted);
+}
+

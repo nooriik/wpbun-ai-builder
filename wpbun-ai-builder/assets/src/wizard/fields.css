@@ -1,0 +1,237 @@
+/* ------------------------------------------------------------------ cards and fields */
+
+.wwz-card {
+	padding: 24px;
+	border: 1px solid var(--wea-line);
+	border-radius: 12px;
+	background: var(--wwz-card);
+	box-shadow: var(--wea-shadow-sm);
+}
+
+.wwz-card--quiet {
+	padding: 16px 20px;
+	background: transparent;
+	box-shadow: none;
+}
+
+.wwz-card > * + * {
+	margin-top: 16px;
+}
+
+.wpbun-wizard .wwz-card__title {
+	color: var(--wea-text);
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 24px;
+}
+
+.wpbun-wizard .wwz-card__title + .wwz-card__text {
+	margin-top: 4px;
+}
+
+.wpbun-wizard .wwz-card__text {
+	color: var(--wea-muted);
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.wwz-card--quiet > * + * {
+	margin-top: 4px;
+}
+
+.wwz-field {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.wwz-card > .wwz-field + .wwz-field {
+	margin-top: 20px;
+}
+
+.wpbun-wizard .wwz-label {
+	color: var(--wea-text);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+}
+
+.wpbun-wizard .wwz-label + .wwz-help {
+	margin-top: -4px;
+}
+
+.wwz-row {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.wwz-row--three {
+	grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 2fr);
+}
+
+.wpbun-wizard .wwz-select {
+	color-scheme: inherit;
+}
+
+/* Language and Country: the editor's dropdown (wizard.js, dropdown()), as tall as the other fields. */
+.wpbun-wizard .wwz-picker {
+	height: 36px;
+}
+
+.wpbun-wizard .wwz-picker__panel .wea-picker__search {
+	width: 100%;
+}
+
+.wpbun-wizard [aria-invalid="true"] {
+	border-color: var(--wea-bad) !important;
+}
+
+.wwz-count {
+	align-self: flex-end;
+	color: var(--wea-muted);
+	font-size: 12px;
+	font-variant-numeric: tabular-nums;
+}
+
+/* Choices drawn as radio inputs (logo, colours): the look of SegmentedControl. */
+.wwz-seg {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	padding: 4px;
+	border: 1px solid var(--wea-line);
+	border-radius: 8px;
+	background: var(--wea-seg);
+}
+
+.wwz-seg__option {
+	position: relative;
+	display: inline-flex;
+	cursor: pointer;
+}
+
+.wwz-seg__option input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.wwz-seg__option span {
+	padding: 6px 12px;
+	border-radius: 6px;
+	color: var(--wea-muted);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	white-space: nowrap;
+}
+
+.wwz-seg__option:hover span {
+	color: var(--wea-text);
+}
+
+.wwz-seg__option input:checked + span {
+	background: var(--wea-surface);
+	box-shadow: var(--wea-shadow-sm);
+	color: var(--wea-text);
+}
+
+.wpbun-wizard[data-theme="dark"] .wwz-seg__option input:checked + span {
+	background: var(--wpbun-dark-hover-strong, #474747);
+}
+
+.wwz-seg__option input:focus-visible + span {
+	outline: 2px solid var(--wea-focus);
+	outline-offset: 2px;
+}
+
+/* The logo. */
+.wwz-logo {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.wwz-logo__tile {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	width: 96px;
+	height: 96px;
+	overflow: hidden;
+	border: 1px solid var(--wea-line);
+	border-radius: 12px;
+	background: var(--wea-subtle);
+}
+
+.wwz-logo__tile--light {
+	background: #ffffff;
+}
+
+.wwz-logo__tile canvas,
+.wwz-logo__tile img {
+	width: 80px;
+	height: 80px;
+	object-fit: contain;
+}
+
+.wwz-logo__side {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+
+/* Round 10, Start from a website: the address and its button on one line, what was found under them. */
+.wwz-website__row {
+	display: flex;
+	gap: 8px;
+	align-items: stretch;
+}
+
+.wwz-website__row .wea-input {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.wwz-website__row .wea-btn {
+	flex: 0 0 auto;
+	white-space: nowrap;
+}
+
+.wwz-website__status {
+	margin: 8px 0 0;
+	font-size: 13px;
+	color: var(--wea-muted);
+}
+
+.wwz-website__status.is-bad {
+	color: var(--wea-bad);
+}
+
+.wwz-website__found {
+	padding-top: 12px;
+	border-top: 1px solid var(--wea-line);
+}
+
+.wwz-website__line {
+	margin: 0 0 6px;
+	font-size: 13px;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+	.wwz-website__row {
+		flex-direction: column;
+	}
+}

@@ -1,0 +1,104 @@
+/*
+ * The setup wizard (assets/wizard.js, WPBun_AI_Builder_Wizard_Screen).
+ *
+ * wizard.css starts with the parts it shares with Edit with AI (assets/src/ui/): the same colour names (--wea-*,
+ * light, and their dark twins under [data-theme="dark"]), the same buttons, fields, switch, banner and dialog. The
+ * wizard's own parts only lay out the flow: the top bar with the step list, one step at a time in the middle, its foot at the bottom.
+ * Nothing here names a colour of its own except the template previews, which are pictures of light pages.
+ *
+ * Everything is under body.wpbun-wizard-open or .wpbun-wizard, so no other admin screen is touched.
+ */
+
+/* ------------------------------------------------------------------ the window */
+
+/* The page behind the wizard has the wizard's colour from the first paint (the theme is on the body). */
+html:has(body.wpbun-wizard-open.wpbun-wizard-dark),
+body.wpbun-wizard-open.wpbun-wizard-dark {
+	color-scheme: dark;
+	background: #191919;
+}
+
+html:has(body.wpbun-wizard-open.wpbun-wizard-light),
+body.wpbun-wizard-open.wpbun-wizard-light {
+	color-scheme: light;
+	background: #f9fafb;
+}
+
+body.wpbun-wizard-open {
+	overflow: hidden;
+}
+
+body.wpbun-wizard-open #adminmenumain,
+body.wpbun-wizard-open #wpadminbar,
+body.wpbun-wizard-open #wpfooter,
+body.wpbun-wizard-open .notice,
+body.wpbun-wizard-open .update-nag,
+body.wpbun-wizard-open .updated,
+body.wpbun-wizard-open .error,
+body.wpbun-wizard-open #screen-meta,
+body.wpbun-wizard-open #screen-meta-links {
+	display: none;
+}
+
+html.wp-toolbar:has(body.wpbun-wizard-open) {
+	padding-top: 0;
+}
+
+body.wpbun-wizard-open #wpcontent,
+body.wpbun-wizard-open #wpbody-content {
+	margin: 0;
+	padding: 0;
+}
+
+/* The media library opens above the wizard. */
+body.wpbun-wizard-open .media-modal {
+	z-index: 160100;
+}
+
+body.wpbun-wizard-open .media-modal-backdrop {
+	z-index: 160000;
+}
+
+.wpbun-wizard {
+	/* The app's grey-50 page: muted text (#6b7280) stays above 4.5:1 on it, as it does not on zinc-100. */
+	--wwz-page: #f9fafb;
+	--wwz-card: var(--wea-surface);
+	--wwz-top: 64px;
+	--wea-r: 8px;
+
+	display: flex;
+	flex-direction: column;
+	background: var(--wwz-page);
+}
+
+.wpbun-wizard[data-theme="dark"] {
+	--wwz-page: var(--wpbun-dark-page, #191919);
+	--wwz-card: var(--wpbun-dark-panel, #1f1f1f);
+}
+
+.wpbun-wizard .wwz-icon {
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.75;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.wwz-skip {
+	position: absolute;
+	top: 8px;
+	left: 8px;
+	z-index: 10;
+	padding: 8px 12px;
+	border-radius: 8px;
+	background: var(--wea-main);
+	color: var(--wea-main-text);
+	font-weight: 500;
+	text-decoration: none;
+	transform: translateY(-200%);
+}
+
+.wwz-skip:focus {
+	transform: none;
+}
+

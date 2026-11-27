@@ -1,0 +1,188 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Local service: Volt",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "brand",
+                    "name": "Brand",
+                    "color": "#1a6fe0"
+                },
+                {
+                    "slug": "brand-dark",
+                    "name": "Brand dark",
+                    "color": "#0b5cbf"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Accent",
+                    "color": "#fdd835"
+                },
+                {
+                    "slug": "accent-dark",
+                    "name": "Accent dark",
+                    "color": "#f2c40f"
+                },
+                {
+                    "slug": "button",
+                    "name": "Button",
+                    "color": "#fdd835"
+                },
+                {
+                    "slug": "button-ink",
+                    "name": "Button ink",
+                    "color": "#0f172a"
+                },
+                {
+                    "slug": "button-hover",
+                    "name": "Button hover",
+                    "color": "#f2c40f"
+                },
+                {
+                    "slug": "button-light",
+                    "name": "Button light",
+                    "color": "#fdd835"
+                },
+                {
+                    "slug": "button-light-ink",
+                    "name": "Button light ink",
+                    "color": "#0f172a"
+                },
+                {
+                    "slug": "button-light-hover",
+                    "name": "Button light hover",
+                    "color": "#f2c40f"
+                },
+                {
+                    "slug": "ink",
+                    "name": "Ink",
+                    "color": "#0f172a"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Muted",
+                    "color": "#5b6472"
+                },
+                {
+                    "slug": "cream",
+                    "name": "Cream",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Surface",
+                    "color": "#ffffff"
+                },
+                {
+                    "slug": "soft",
+                    "name": "Soft",
+                    "color": "#f5f6f7"
+                },
+                {
+                    "slug": "night",
+                    "name": "Night",
+                    "color": "#0b1528"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Heading",
+                    "fontFamily": "\"Inter Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+                },
+                {
+                    "slug": "body",
+                    "name": "Body",
+                    "fontFamily": "\"Inter Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+                }
+            ]
+        },
+        "spacing": {
+            "spacingSizes": [
+                {
+                    "slug": "20",
+                    "name": "Space 1",
+                    "size": "4px"
+                },
+                {
+                    "slug": "30",
+                    "name": "Space 2",
+                    "size": "8px"
+                },
+                {
+                    "slug": "40",
+                    "name": "Space 3",
+                    "size": "16px"
+                },
+                {
+                    "slug": "50",
+                    "name": "Space 4",
+                    "size": "24px"
+                },
+                {
+                    "slug": "60",
+                    "name": "Space 5",
+                    "size": "48px"
+                },
+                {
+                    "slug": "70",
+                    "name": "Space 6",
+                    "size": "72px"
+                },
+                {
+                    "slug": "80",
+                    "name": "Space 7",
+                    "size": "112px"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "sm": "8px",
+                "md": "12px",
+                "lg": "16px",
+                "xl": "24px",
+                "pill": "999px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--cream)",
+            "text": "var(--wp--preset--color--ink)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--brand-dark)"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--button)",
+                    "text": "var(--wp--preset--color--button-ink)"
+                },
+                "border": {
+                    "radius": "var(--wp--custom--radius--pill)"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--button-hover)"
+                    }
+                }
+            }
+        }
+    }
+}

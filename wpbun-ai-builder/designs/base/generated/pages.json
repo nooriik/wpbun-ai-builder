@@ -1,0 +1,113 @@
+{
+    "source": "hand-written",
+    "pages": {
+        "index": {
+            "route": "/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "hero-statement",
+                    "key": "home.hero"
+                },
+                {
+                    "component": "service-list",
+                    "key": "home.services",
+                    "id": "services"
+                },
+                {
+                    "component": "highlights",
+                    "key": "home.highlights"
+                },
+                {
+                    "component": "statement",
+                    "key": "home.statement"
+                },
+                {
+                    "component": "steps",
+                    "key": "home.steps"
+                },
+                {
+                    "component": "faq",
+                    "key": "home.faq",
+                    "id": "questions"
+                },
+                {
+                    "component": "cta-band",
+                    "key": "home.cta"
+                }
+            ]
+        },
+        "about": {
+            "route": "/about/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "page-header",
+                    "key": "about.header"
+                },
+                {
+                    "component": "about-split",
+                    "key": "about.story"
+                },
+                {
+                    "component": "feature-grid",
+                    "key": "about.values"
+                },
+                {
+                    "component": "cta-band",
+                    "key": "about.cta"
+                }
+            ]
+        },
+        "services/index": {
+            "route": "/services/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "page-header",
+                    "key": "services.header"
+                },
+                {
+                    "component": "service-list",
+                    "key": "services.list"
+                },
+                {
+                    "component": "cta-band",
+                    "key": "services.cta"
+                }
+            ]
+        },
+        "services/[slug]": {
+            "route": "/services/[slug]/",
+            "dynamic": true,
+            "sections": [
+                {
+                    "component": "page-header",
+                    "key": "service.header"
+                },
+                {
+                    "component": "about-split",
+                    "key": "service.detail"
+                },
+                {
+                    "component": "cta-band",
+                    "key": "service.cta"
+                }
+            ]
+        },
+        "contact": {
+            "route": "/contact/",
+            "dynamic": false,
+            "sections": [
+                {
+                    "component": "page-header",
+                    "key": "contact.header"
+                },
+                {
+                    "component": "contact-details",
+                    "key": "contact.details"
+                }
+            ]
+        }
+    }
+}

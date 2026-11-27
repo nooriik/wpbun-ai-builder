@@ -1,0 +1,26 @@
+Photos of the base design (assets/images/)
+
+Every photo comes from Pexels and is used under the Pexels License (free to use and modify, attribution not
+required): https://www.pexels.com/license/
+Each file was cropped and resized from the original. They are the same files other WPBun designs ship; the name in
+brackets is the design they were prepared for, whose CREDITS.md in resources/builder-templates/ has the full note.
+
+A site started from scratch gets these by the kind of business (design.json, scratch.photos); nothing is downloaded
+when a site is built. The owner replaces them with photos of their own place and work.
+
+File | What it shows | Photographer | Source page
+feature-peaks.jpg | Alpine peaks in pink morning light | Ahmet Yüksek | https://www.pexels.com/photo/breathtaking-sunrise-over-misty-alpine-mountains-34095239/ (hr-fern)
+why-valley.jpg | Blue mountain ridges over a misty valley | Juliano Ferreira | https://www.pexels.com/photo/mountain-ranges-in-a-foggy-morning-9467294/ (hr-fern)
+solution-dawn.jpg | Layered violet hills under a pastel dawn sky | Tyler Lastovich | https://www.pexels.com/photo/scenic-view-of-mountains-during-dawn-1671630/ (hr-fern)
+story-studio.jpg | Five colleagues with laptops in a bright office | Karola G | https://www.pexels.com/photo/a-team-at-the-room-looking-at-the-laptop-7876755/ (hr-fern)
+food-counter.jpg | A café counter with stools by the window | Maria Orlova | https://www.pexels.com/photo/interior-of-stylish-cafe-with-wooden-counter-and-stools-placed-near-window-4913351/ (cafe-cappuccino, gallery-bar.jpg)
+food-room.jpg | A rustic café room in daylight | Artem Yellow | https://www.pexels.com/photo/cozy-rustic-cafe-interior-with-natural-light-36532019/ (cafe-cappuccino, gallery-room.jpg)
+food-croissant.jpg | A croissant and a cup of coffee on a table | Amar Preciado | https://www.pexels.com/photo/a-croissant-and-a-cup-of-coffee-on-a-table-13119734/ (cafe-cappuccino, pause-croissant.jpg)
+food-lattes.jpg | Hands holding two lattes on a wooden table | Victor Freitas | https://www.pexels.com/photo/person-holding-cup-of-coffees-on-table-832823/ (cafe-cappuccino, pause-lattes.jpg)
+food-saucer.jpg | A latte on a saucer beside a spoon | Andrea Piacquadio | https://www.pexels.com/photo/coffee-latte-on-saucer-beside-spoon-948358/ (cafe-cappuccino, gallery-saucer.jpg)
+home-evening.jpg | A stone-fronted house at dusk with its lights on | Curtis Adams | https://www.pexels.com/photo/charming-stone-facade-house-at-dusk-36777965/ (local-service-volt, house-evening.jpg)
+home-living.jpg | A living room with a table lamp beside leather sofas | KoolShooters | https://www.pexels.com/photo/photo-of-brown-sofas-in-a-living-room-6246210/ (local-service-volt, home-interior.jpg)
+home-kitchen.jpg | A grey kitchen island under three glass pendant lights | Ksenia Chernaya | https://www.pexels.com/photo/a-beautiful-kitchen-6021560/ (local-service-volt, kitchen-island.jpg)
+home-pendants.jpg | A bright kitchen with pendant lights over a marble island | Curtis Adams | https://www.pexels.com/photo/a-kitchen-with-an-island-4800175/ (local-service-volt, kitchen-lighting.jpg)
+home-shop.jpg | A shop front at night with its windows lit | Avenu3 | https://www.pexels.com/photo/stylish-boutique-window-display-at-night-37118432/ (local-service-volt, shop-front.jpg)
+care-visit.jpg | A clinician in grey-blue scrubs showing a tablet to a woman on a grey sofa | Cedric Fauntleroy | https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266931/ (health-pulse, about-team.jpg)

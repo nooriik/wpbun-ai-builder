@@ -1,0 +1,59 @@
+/* Head and tabs: the screen's .wea-panel__head and .wea-seg. */
+.wes-head {
+	flex: 0 0 auto;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--wes-line);
+}
+
+.wes-head .wea-panel__title:focus {
+	outline: none;
+}
+
+.wes-tabs {
+	display: grid;
+	margin-top: 12px;
+}
+
+.wpbun-edit-seo .wea-seg__option[aria-selected="true"] {
+	background: var(--wes-panel);
+	box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+	color: var(--wes-text);
+}
+
+.wpbun-edit-seo .wea-seg__option:focus-visible {
+	outline: 2px solid var(--wes-focus);
+	outline-offset: 1px;
+}
+
+.wes-body {
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.wpbun-edit-seo .wea-panel__body.wes-body {
+	padding: 16px;
+}
+
+.wes-foot {
+	align-items: center;
+	gap: 8px;
+}
+
+.wpbun-edit-seo .wes-foot .wea-btn {
+	flex: 0 0 auto;
+}
+
+.wes-foot__state {
+	flex: 1 1 auto;
+	min-width: 0;
+	color: var(--wes-muted);
+}
+
+.wes-foot__state[data-dirty="true"] {
+	color: var(--wes-warn-text);
+}
+

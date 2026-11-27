@@ -1,0 +1,43 @@
+/* The pages of the site */
+.wes-table {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.wes-pages {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.wes-pages th,
+.wes-pages td {
+	padding: 8px 8px 8px 0;
+	border-top: 1px solid var(--wes-line);
+	text-align: left;
+	vertical-align: top;
+	font-weight: 400;
+}
+
+.wes-pages th {
+	border-top: 0;
+	color: var(--wes-muted);
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.wes-pages__score {
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.wes-pages__first {
+	color: var(--wes-muted);
+	font-size: 12px;
+}
+
+@media (max-width: 520px) {
+	.wes-pages th:nth-child(3),
+	.wes-pages td:nth-child(3) {
+		display: none;
+	}
+}

@@ -1,0 +1,35 @@
+.wpbun-edit-ai .wea-log:focus-visible,
+.wpbun-edit-ai .wea-row:focus-visible,
+.wpbun-edit-ai .wea-disclosure:focus-visible,
+.wpbun-edit-ai .wea-menu__item:focus-visible,
+.wpbun-edit-ai .wea-library__option:focus-visible {
+	outline-offset: -2px;
+}
+
+.wpbun-edit-ai .wea-panel__title:focus-visible {
+	outline: none;
+}
+
+.wpbun-edit-ai__loading,
+.wea-fail {
+	margin: 20vh auto 0;
+	padding: 24px;
+	max-width: 440px;
+	text-align: center;
+	color: var(--wea-muted);
+}
+
+.wea-fail p {
+	margin-bottom: 16px;
+}
+
+@keyframes wea-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.wea-spin {
+	animation: wea-spin 1s linear infinite;
+}
+

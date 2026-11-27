@@ -1,0 +1,117 @@
+/* ------------------------------------------------------------------ the middle */
+
+.wwz-main {
+	position: relative;
+	min-height: 0;
+	flex: 1 1 auto;
+	overflow-y: auto;
+	scroll-padding-bottom: 96px;
+}
+
+.wwz-main:focus {
+	outline: none;
+}
+
+.wwz-banner {
+	max-width: 880px;
+	margin: 16px auto 0;
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.wwz-step {
+	display: flex;
+	flex-direction: column;
+	min-height: calc(100vh - var(--wwz-top));
+	min-height: calc(100dvh - var(--wwz-top));
+	max-width: 880px;
+	margin: 0 auto;
+	padding: 40px 24px 0;
+}
+
+.wwz-step[data-step="template"],
+.wwz-step--wide {
+	max-width: 1180px;
+}
+
+.wwz-step > * + * {
+	margin-top: 20px;
+}
+
+.wwz-head > * + * {
+	margin-top: 8px;
+}
+
+.wpbun-wizard .wwz-title {
+	color: var(--wea-text);
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 32px;
+	letter-spacing: -0.01em;
+}
+
+.wpbun-wizard .wwz-title--big {
+	font-size: 30px;
+	line-height: 38px;
+}
+
+.wpbun-wizard .wwz-title:focus {
+	outline: none;
+}
+
+.wpbun-wizard .wwz-lead {
+	max-width: 640px;
+	color: var(--wea-body);
+	font-size: 15px;
+	line-height: 24px;
+}
+
+.wpbun-wizard .wwz-note {
+	color: var(--wea-muted);
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.wpbun-wizard .wwz-help {
+	color: var(--wea-muted);
+	font-size: 13px;
+	line-height: 18px;
+}
+
+.wpbun-wizard .wwz-error {
+	color: var(--wea-bad);
+	font-size: 13px;
+	font-weight: 500;
+	line-height: 18px;
+}
+
+/* The foot: Back and Continue, always in reach at the bottom of the window. */
+.wwz-foot {
+	position: sticky;
+	bottom: 0;
+	z-index: 5;
+	margin: auto -24px 0;
+	padding-top: 24px;
+}
+
+.wwz-step > .wwz-foot {
+	margin-top: auto;
+}
+
+.wwz-foot__inner {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 16px 24px;
+	border-top: 1px solid var(--wea-line);
+	background: var(--wwz-page);
+}
+
+.wwz-foot__space {
+	flex: 1 1 auto;
+}
+
+.wwz-next {
+	min-width: 132px;
+}
+

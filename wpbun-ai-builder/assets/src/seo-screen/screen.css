@@ -1,0 +1,118 @@
+/*
+ * WPBun AI Builder > SEO: the place the SEO panel of Edit with AI (assets/edit-seo.js) is mounted in wp-admin, light.
+ * The panel's controls come from the shared parts of assets/src/ui/ listed before this file in bundles.json; here are
+ * the three panel rules that live in edit-screen.css (the field label, the group label, the foot), and the card the
+ * panel sits in.
+ */
+
+/* ui/root.css makes .wpbun-edit-ai a full window (Edit with AI, the setup); here it is a card in the page. */
+.wbseo .wbseo-panel.wpbun-edit-ai {
+	position: relative;
+	inset: auto;
+	z-index: auto;
+	max-width: 760px;
+	overflow: hidden;
+	border: 1px solid var(--wpbun-line);
+	border-radius: var(--wpbun-radius-card);
+	background: #fff;
+	color: var(--wea-body);
+	font-family: var(--wpbun-font);
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.wbseo .wpbun-edit-seo .wea-panel__head {
+	padding: 20px 24px 8px;
+}
+
+.wbseo .wpbun-edit-seo .wea-panel__body {
+	padding: 8px 16px 16px;
+}
+
+.wbseo .wea-field__label {
+	color: #141b38;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.wbseo .wea-group {
+	margin: 16px 8px 4px;
+	color: var(--wea-muted);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 16px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+/* The score and status badge (StatusBadge of edit-screen.css): a solid fill with white text. */
+.wbseo .wea-badge {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	height: 24px;
+	padding: 0 8px;
+	border-radius: 4px;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+/* Discard and Save at the end of the card, not stretched across it. */
+.wbseo .wea-panel__foot {
+	position: sticky;
+	bottom: 0;
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	padding: 16px 24px;
+	border-top: 1px solid var(--wea-line);
+	background: #f9fafb;
+}
+
+@media (max-width: 600px) {
+	.wbseo .wpbun-edit-seo .wea-panel__head {
+		padding: 16px 16px 8px;
+	}
+
+	.wbseo .wpbun-edit-seo .wea-panel__body {
+		padding: 8px 8px 12px;
+	}
+
+	.wbseo .wea-panel__foot {
+		padding: 12px 16px;
+	}
+}
+
+/* The screen's own head already says SEO: the panel's title is kept for screen readers only. */
+.wbseo .wes-head .wea-panel__title {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+}
+
+.wbseo .wpbun-edit-seo .wes-head {
+	padding-top: 16px;
+}
+
+/* Links in the panel, as in the app: no underline until hovered (wp-admin underlines every link). */
+.wbseo .wpbun-edit-seo a {
+	text-decoration: none;
+}
+
+.wbseo .wpbun-edit-seo a:hover {
+	text-decoration: underline;
+}
+
+/* Another SEO plugin is active: the screen's own warning Alert (Seo_Screen::other_plugin_notice()) says so above the
+ * panel, so the panel's line on it is not shown twice here. Edit with AI keeps its line. */
+.wbseo .wbseo-panel [data-wes="other-plugin"] {
+	display: none;
+}
